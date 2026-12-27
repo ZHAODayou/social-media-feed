@@ -1,0 +1,189 @@
+#!/usr/bin/env python3
+"""Build static aggregator data bundle (site/data.js) and RSS 2.0 feed (site/feed.xml)."""
+
+from __future__ import annotations
+
+import html
+import json
+from datetime import datetime, timezone
+from email.utils import format_datetime
+from pathlib import Path
+from typing import Any
+from urllib.parse import urljoin
+import xml.etree.ElementTree as ET
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA_DIR = ROOT / "data"
+SITE_DIR = ROOT / "site"
+
+PLATFORM_LABELS = {
+    "weibo": "微博",
+    "xiaohongshu": "小红书",
+    "instagram": "Instagram",
+    "x": "X",
+}
+
+
+def parse_iso_dt(value: str) -> datetime:
+    if not value:
+        return datetime.now(timezone.utc)
+    try:
+        dt = datetime.fromisoformat(value.replace("Z", "+00:00"))
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        return dt
+    except ValueError:
+        return datetime.now(timezone.utc)
+
+
+def load_json(path: Path, default: Any) -> Any:
+    if not path.exists():
+        return default
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def build_rss_html(post: dict[str, Any], base_url: str) -> str:
+    parts: list[str] = []
+    title = (post.get("title") or "").strip()
+    text = (post.get("text") or "").strip()
+    if title:
+        parts.append(f"<h3>{html.escape(title)}</h3>")
+    if text:
+        body = html.escape(text).replace("\n", "<br>")
+        parts.append(f"<p>{body}</p>")
+
+    media = post.get("media") or []
+    for item in media:
+        if isinstance(item, str):
+            src = item
+            alt = ""
+            mtype = "image"
+        else:
+            src = item.get("local") or item.get("url") or ""
+            alt = item.get("alt") or ""
+            mtype = item.get("type") or "image"
+        if not src:
+            continue
+        if not src.startswith(("http://", "https://")) and base_url and "<YOUR_" not in base_url:
+            src = urljoin(base_url.rstrip("/") + "/", src.lstrip("./"))
+        if mtype == "video":
+            parts.append(f'<p><a href="{html.escape(src)}">查看视频</a></p>')
+        else:
+            parts.append(
+                f'<p><img src="{html.escape(src)}" alt="{html.escape(alt)}" style="max-width:100%;border-radius:8px;" /></p>'
+            )
+
+    quoted = post.get("quoted")
+    if isinstance(quoted, dict) and quoted.get("text"):
+        q_name = html.escape(quoted.get("author_name") or "")
+        q_handle = html.escape(quoted.get("author_handle") or "")
+        q_text = html.escape(quoted.get("text") or "").replace("\n", "<br>")
+        parts.append(
+            f'<blockquote style="border-left:3px solid #ccc;padding-left:10px;color:#555;">'
+            f"<strong>{q_name}</strong> {q_handle}<br>{q_text}</blockquote>"
+        )
+
+    origin = post.get("url") or ""
+    if origin:
+        platform = PLATFORM_LABELS.get(post.get("platform", ""), post.get("platform", ""))
+        parts.append(
+            f'<p><a href="{html.escape(origin)}">查看{html.escape(platform)}原帖 →</a></p>'
+        )
+    return "\n".join(parts)
+
+
+def generate_rss(site_cfg: dict[str, Any], posts: list[dict[str, Any]]) -> str:
+    base_url = (site_cfg.get("base_url") or "").rstrip("/")
+    link_url = base_url if base_url and "<YOUR_" not in base_url else "https://example.com"
+
+    ET.register_namespace("content", "http://purl.org/rss/1.0/modules/content/")
+    ET.register_namespace("atom", "http://www.w3.org/2005/Atom")
+
+    rss = ET.Element("rss", {"version": "2.0"})
+    channel = ET.SubElement(rss, "channel")
+
+    ET.SubElement(channel, "title").text = site_cfg.get("title", "多平台博主订阅聚合")
+    ET.SubElement(channel, "link").text = link_url
+    ET.SubElement(channel, "description").text = site_cfg.get(
+        "description", "聚合微博、小红书、Instagram、X 关注博主的最新帖子。"
+    )
+    ET.SubElement(channel, "language").text = "zh-CN"
+    ET.SubElement(channel, "lastBuildDate").text = format_datetime(datetime.now(timezone.utc))
+
+    if base_url and "<YOUR_" not in base_url:
+        ET.SubElement(
+            channel,
+            "{http://www.w3.org/2005/Atom}link",
+            {
+                "href": f"{base_url}/feed.xml",
+                "rel": "self",
+                "type": "application/rss+xml",
+            },
+        )
+
+    for post in posts:
+        item = ET.SubElement(channel, "item")
+        platform = PLATFORM_LABELS.get(post.get("platform", ""), post.get("platform", ""))
+        author_name = (post.get("author") or {}).get("name") or "未知博主"
+        raw_title = (post.get("title") or "").strip()
+        if not raw_title:
+            first_line = ((post.get("text") or "").strip().splitlines() or ["新帖子"])[0]
+            raw_title = first_line[:60] + ("…" if len(first_line) > 60 else "")
+
+        ET.SubElement(item, "title").text = f"[{platform}] {author_name}: {raw_title}"
+        post_url = post.get("url") or link_url
+        ET.SubElement(item, "link").text = post_url
+
+        guid = ET.SubElement(item, "guid", {"isPermaLink": "false"})
+        guid.text = str(post.get("id") or post_url)
+
+        ET.SubElement(item, "author").text = f"{author_name} ({platform})"
+        ET.SubElement(item, "category").text = platform
+        ET.SubElement(item, "pubDate").text = format_datetime(parse_iso_dt(post.get("created_at", "")))
+
+        content_html = build_rss_html(post, base_url)
+        ET.SubElement(item, "description").text = content_html
+        ET.SubElement(item, "{http://purl.org/rss/1.0/modules/content/}encoded").text = content_html
+
+    ET.indent(rss, space="  ")
+    return '<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(rss, encoding="unicode") + "\n"
+
+
+def main() -> None:
+    SITE_DIR.mkdir(parents=True, exist_ok=True)
+    bloggers_cfg = load_json(DATA_DIR / "bloggers.json", {"site": {}, "bloggers": []})
+    posts = load_json(DATA_DIR / "posts.json", [])
+
+    # Sort newest first
+    posts_sorted = sorted(
+        posts,
+        key=lambda p: parse_iso_dt(p.get("created_at", "")),
+        reverse=True,
+    )
+
+    payload = {
+        "generated_at": datetime.now(timezone.utc).astimezone().isoformat(timespec="seconds"),
+        "site": bloggers_cfg.get("site", {}),
+        "bloggers": bloggers_cfg.get("bloggers", []),
+        "posts": posts_sorted,
+    }
+
+    data_js_path = SITE_DIR / "data.js"
+    data_js_content = (
+        "// Auto-generated by scripts/build.py — do not edit manually.\n"
+        f"window.__FEED_DATA__ = {json.dumps(payload, ensure_ascii=False, indent=2)};\n"
+    )
+    data_js_path.write_text(data_js_content, encoding="utf-8")
+
+    feed_xml_path = SITE_DIR / "feed.xml"
+    feed_xml_path.write_text(
+        generate_rss(bloggers_cfg.get("site", {}), posts_sorted),
+        encoding="utf-8",
+    )
+
+    print(f"Built {data_js_path.relative_to(ROOT)} ({len(posts_sorted)} posts)")
+    print(f"Built {feed_xml_path.relative_to(ROOT)}")
+
+
+if __name__ == "__main__":
+    main()

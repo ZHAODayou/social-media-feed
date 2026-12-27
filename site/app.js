@@ -1,0 +1,486 @@
+(() => {
+  const data = window.__FEED_DATA__ || { site: {}, bloggers: [], posts: [] };
+  const state = {
+    platform: "all",
+    authorId: "all",
+    query: "",
+    layout: localStorage.getItem("feed-layout") || "timeline",
+    theme:
+      localStorage.getItem("feed-theme") ||
+      (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"),
+  };
+
+  const PLATFORM_NAMES = {
+    weibo: "微博",
+    xiaohongshu: "小红书",
+    instagram: "Instagram",
+    x: "X",
+  };
+
+  const escapeHtml = (str = "") =>
+    String(str)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#39;");
+
+  const formatRichText = (text = "") => {
+    let safe = escapeHtml(text);
+    // #topic# (Weibo) or #hashtag (X / IG / XHS)
+    safe = safe.replace(
+      /(#[^#\s<>]{1,32}#|#[^\s#<>,.!?;:]+)/g,
+      '<span class="tag-highlight">$1</span>'
+    );
+    // @mentions
+    safe = safe.replace(
+      /(@[A-Za-z0-9_\u4e00-\u9fa5-]{1,30})/g,
+      '<span class="tag-highlight">$1</span>'
+    );
+    return safe;
+  };
+
+  const formatCount = (n) => {
+    const num = Number(n || 0);
+    if (!num) return "0";
+    if (num >= 10000) return (num / 10000).toFixed(1).replace(/\.0$/, "") + "万";
+    if (num >= 1000) return (num / 1000).toFixed(1).replace(/\.0$/, "") + "k";
+    return String(num);
+  };
+
+  const formatTime = (iso) => {
+    if (!iso) return "";
+    const d = new Date(iso);
+    if (Number.isNaN(d.getTime())) return iso;
+    const diffMs = Date.now() - d.getTime();
+    const diffMin = Math.floor(diffMs / 60000);
+    if (diffMin >= 0 && diffMin < 60) return `${Math.max(1, diffMin)} 分钟前`;
+    const diffHr = Math.floor(diffMin / 60);
+    if (diffHr >= 0 && diffHr < 24) return `${diffHr} 小时前`;
+    const pad = (x) => String(x).padStart(2, "0");
+    return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())} ${pad(d.getHours())}:${pad(d.getMinutes())}`;
+  };
+
+  const getMediaSrc = (item) => {
+    if (!item) return "";
+    if (typeof item === "string") return item;
+    return item.local || item.url || "";
+  };
+
+  const renderAvatar = (author, platformClass) => {
+    const src = author?.avatar_local || author?.avatar || "";
+    const name = author?.name || "?";
+    if (src) {
+      return `<img class="avatar" src="${escapeHtml(src)}" alt="${escapeHtml(name)}" loading="lazy" />`;
+    }
+    return `<span class="avatar avatar-${escapeHtml(platformClass)}">${escapeHtml(name.slice(0, 1).toUpperCase())}</span>`;
+  };
+
+  const renderWeiboCard = (post) => {
+    const a = post.author || {};
+    const m = post.metrics || {};
+    const imgs = (post.media || []).filter((x) => (x.type || "image") === "image");
+    const gridHtml = imgs.length
+      ? `<div class="weibo-grid count-${Math.min(imgs.length, 9)}">
+          ${imgs
+            .slice(0, 9)
+            .map((it) => {
+              const src = escapeHtml(getMediaSrc(it));
+              return `<img src="${src}" alt="${escapeHtml(it.alt || "")}" loading="lazy" data-lightbox="${src}" />`;
+            })
+            .join("")}
+        </div>`
+      : "";
+
+    return `
+      <article class="card card-weibo" data-id="${escapeHtml(post.id)}">
+        <div class="weibo-header">
+          <div class="weibo-author">
+            ${renderAvatar(a, "weibo")}
+            <div>
+              <div class="weibo-name">
+                <a href="${escapeHtml(a.profile_url || post.url || "#")}" target="_blank" rel="noopener noreferrer">${escapeHtml(a.name || "微博用户")}</a>
+                ${a.verified ? '<span class="weibo-v" title="认证">V</span>' : ""}
+              </div>
+              <div class="weibo-meta">${escapeHtml(formatTime(post.created_at))}${post.source ? ` · 来自 ${escapeHtml(post.source)}` : ""}</div>
+            </div>
+          </div>
+          <a class="platform-badge badge-weibo" href="${escapeHtml(post.url || "#")}" target="_blank" rel="noopener noreferrer">微博 ↗</a>
+        </div>
+        <div class="weibo-body">${formatRichText(post.text || "")}</div>
+        ${gridHtml}
+        <div class="weibo-footer">
+          <span>↗ 转发 ${formatCount(m.reposts)}</span>
+          <span>💬 评论 ${formatCount(m.comments)}</span>
+          <span>👍 赞 ${formatCount(m.likes)}</span>
+        </div>
+      </article>
+    `;
+  };
+
+  const renderXhsCard = (post) => {
+    const a = post.author || {};
+    const m = post.metrics || {};
+    const imgs = (post.media || []).filter((x) => (x.type || "image") === "image");
+    const coverHtml = imgs.length
+      ? `<div class="xhs-cover">
+          <img src="${escapeHtml(getMediaSrc(imgs[0]))}" alt="${escapeHtml(post.title || "")}" loading="lazy" />
+          ${imgs.length > 1 ? `<span class="xhs-multi-badge">${imgs.length} 图</span>` : ""}
+        </div>`
+      : `<div class="xhs-cover xhs-cover-empty">
+          <h3>${escapeHtml(post.title || "小红书笔记")}</h3>
+          <p>${escapeHtml(post.text || "")}</p>
+        </div>`;
+
+    return `
+      <article class="card card-xiaohongshu" data-xhs-id="${escapeHtml(post.id)}">
+        ${coverHtml}
+        <div class="xhs-info">
+          <h3 class="xhs-title">${escapeHtml(post.title || (post.text || "").slice(0, 48))}</h3>
+          <div class="xhs-bottom">
+            <span class="xhs-author">
+              ${renderAvatar(a, "xhs")}
+              <span>${escapeHtml(a.name || "小红书用户")}</span>
+            </span>
+            <span class="xhs-likes">♥ ${formatCount(m.likes)}</span>
+          </div>
+        </div>
+      </article>
+    `;
+  };
+
+  const renderIgCard = (post) => {
+    const a = post.author || {};
+    const m = post.metrics || {};
+    const imgs = (post.media || []).filter((x) => (x.type || "image") === "image");
+    const mediaHtml = imgs.length
+      ? `<div class="ig-media" data-carousel-idx="0" data-media-count="${imgs.length}">
+          <img src="${escapeHtml(getMediaSrc(imgs[0]))}" alt="${escapeHtml(imgs[0].alt || "")}" loading="lazy" data-lightbox="${escapeHtml(getMediaSrc(imgs[0]))}" />
+          ${
+            imgs.length > 1
+              ? `<button class="carousel-btn prev" type="button" data-dir="-1" aria-label="上一张">‹</button>
+                 <button class="carousel-btn next" type="button" data-dir="1" aria-label="下一张">›</button>
+                 <div class="carousel-dots">${imgs.map((_, i) => `<span class="${i === 0 ? "active" : ""}"></span>`).join("")}</div>`
+              : ""
+          }
+        </div>`
+      : `<div class="ig-media-empty">${formatRichText(post.text || "")}</div>`;
+
+    return `
+      <article class="card card-instagram" data-id="${escapeHtml(post.id)}">
+        <div class="ig-header">
+          <div class="ig-author">
+            <span class="ig-ring">${renderAvatar(a, "ig")}</span>
+            <div>
+              <div class="ig-username">${escapeHtml(a.name || a.handle || "instagram")}</div>
+              <div class="ig-location">${escapeHtml(post.location || formatTime(post.created_at))}</div>
+            </div>
+          </div>
+          <a class="platform-badge badge-instagram" href="${escapeHtml(post.url || "#")}" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+        </div>
+        ${mediaHtml}
+        <div class="ig-actions">
+          <div class="ig-actions-left">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 2 11 13"></path><path d="m22 2-7 20-4-9-9-4 20-7z"></path></svg>
+          </div>
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m19 21-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>
+        </div>
+        <div class="ig-body">
+          <p class="ig-likes">${formatCount(m.likes)} 次赞</p>
+          ${imgs.length ? `<p class="ig-caption"><strong>${escapeHtml(a.name || "")}</strong> ${formatRichText(post.text || "")}</p>` : ""}
+          <div class="ig-time">${escapeHtml(formatTime(post.created_at))} · 评论 ${formatCount(m.comments)}</div>
+        </div>
+      </article>
+    `;
+  };
+
+  const renderXCard = (post) => {
+    const a = post.author || {};
+    const m = post.metrics || {};
+    const imgs = (post.media || []).filter((x) => (x.type || "image") === "image");
+    const gridHtml = imgs.length
+      ? `<div class="x-media-grid count-${Math.min(imgs.length, 4)}">
+          ${imgs
+            .slice(0, 4)
+            .map((it) => {
+              const src = escapeHtml(getMediaSrc(it));
+              return `<img src="${src}" alt="${escapeHtml(it.alt || "")}" loading="lazy" data-lightbox="${src}" />`;
+            })
+            .join("")}
+        </div>`
+      : "";
+
+    const quoteHtml =
+      post.quoted && post.quoted.text
+        ? `<div class="x-quote">
+            <div class="x-quote-header"><strong>${escapeHtml(post.quoted.author_name || "")}</strong> <span class="x-handle">${escapeHtml(post.quoted.author_handle || "")}</span></div>
+            <div>${formatRichText(post.quoted.text)}</div>
+          </div>`
+        : "";
+
+    return `
+      <article class="card card-x" data-id="${escapeHtml(post.id)}">
+        <div class="x-layout">
+          ${renderAvatar(a, "x")}
+          <div class="x-content">
+            <div class="x-header">
+              <div class="x-author-line">
+                <span class="x-name">${escapeHtml(a.name || "X User")}</span>
+                ${
+                  a.verified
+                    ? '<span class="x-verified" title="已认证"><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor"><path d="M22.5 12.5c0-1.58-.875-2.95-2.148-3.6.154-.435.238-.905.238-1.4 0-2.21-1.71-3.998-3.818-3.998-.47 0-.92.084-1.336.25C14.818 2.415 13.51 1.5 12 1.5s-2.816.917-3.437 2.25c-.415-.165-.866-.25-1.336-.25-2.11 0-3.818 1.79-3.818 4 0 .494.083.964.237 1.4-1.272.65-2.147 2.018-2.147 3.6 0 1.495.782 2.798 1.942 3.486-.02.17-.032.34-.032.514 0 2.21 1.708 4 3.818 4 .47 0 .92-.086 1.335-.25.62 1.334 1.926 2.25 3.437 2.25 1.512 0 2.818-.916 3.437-2.25.415.163.865.248 1.336.248 2.11 0 3.818-1.79 3.818-4 0-.174-.012-.344-.033-.513 1.158-.687 1.943-1.99 1.943-3.484zm-6.616-3.334l-4.334 6.5c-.145.217-.382.334-.625.334-.143 0-.288-.04-.416-.126l-.115-.094-2.415-2.415c-.293-.293-.293-.768 0-1.06s.768-.294 1.06 0l1.77 1.767 3.825-5.74c.23-.345.696-.436 1.04-.207.346.23.44.696.21 1.04z"></path></svg></span>'
+                    : ""
+                }
+                <span class="x-handle">${escapeHtml(a.handle || "")}</span>
+                <span class="x-time">· ${escapeHtml(formatTime(post.created_at))}</span>
+              </div>
+              <a class="platform-badge badge-x" href="${escapeHtml(post.url || "#")}" target="_blank" rel="noopener noreferrer">X ↗</a>
+            </div>
+            <div class="x-text">${formatRichText(post.text || "")}</div>
+            ${quoteHtml}
+            ${gridHtml}
+            <div class="x-footer">
+              <span>💬 ${formatCount(m.comments)}</span>
+              <span>↻ ${formatCount(m.reposts)}</span>
+              <span>♡ ${formatCount(m.likes)}</span>
+              <span>🔖 ${formatCount(m.bookmarks)}</span>
+            </div>
+          </div>
+        </div>
+      </article>
+    `;
+  };
+
+  const renderCard = (post) => {
+    switch (post.platform) {
+      case "weibo":
+        return renderWeiboCard(post);
+      case "xiaohongshu":
+        return renderXhsCard(post);
+      case "instagram":
+        return renderIgCard(post);
+      case "x":
+      default:
+        return renderXCard(post);
+    }
+  };
+
+  const applyTheme = () => {
+    document.documentElement.setAttribute("data-theme", state.theme);
+    localStorage.setItem("feed-theme", state.theme);
+  };
+
+  const renderBloggers = () => {
+    const container = document.getElementById("blogger-chips");
+    const bloggers = (data.bloggers || []).filter(
+      (b) => state.platform === "all" || b.platform === state.platform
+    );
+    if (!bloggers.length) {
+      container.innerHTML = "";
+      return;
+    }
+    container.innerHTML = [
+      `<button class="chip ${state.authorId === "all" ? "active" : ""}" data-author="all" type="button">全部博主</button>`,
+      ...bloggers.map(
+        (b) =>
+          `<button class="chip ${state.authorId === b.id ? "active" : ""}" data-author="${escapeHtml(b.id)}" type="button">${escapeHtml(b.name)} (${PLATFORM_NAMES[b.platform] || b.platform})</button>`
+      ),
+    ].join("");
+  };
+
+  const renderFeed = () => {
+    const feedEl = document.getElementById("feed");
+    const emptyEl = document.getElementById("empty-state");
+    feedEl.className = state.layout === "masonry" ? "feed-masonry" : "feed-timeline";
+
+    const q = state.query.trim().toLowerCase();
+    const filtered = (data.posts || []).filter((p) => {
+      if (state.platform !== "all" && p.platform !== state.platform) return false;
+      if (state.authorId !== "all" && p.author?.id !== state.authorId) return false;
+      if (q) {
+        const hay = [
+          p.title,
+          p.text,
+          p.author?.name,
+          p.author?.handle,
+          ...(p.tags || []),
+        ]
+          .join(" ")
+          .toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+
+    if (!filtered.length) {
+      feedEl.innerHTML = "";
+      emptyEl.hidden = false;
+      return;
+    }
+    emptyEl.hidden = true;
+    feedEl.innerHTML = filtered.map(renderCard).join("");
+  };
+
+  const openXhsModal = (post) => {
+    const modal = document.getElementById("xhs-modal");
+    const content = document.getElementById("xhs-dialog-content");
+    const a = post.author || {};
+    const m = post.metrics || {};
+    const imgs = (post.media || []).filter((x) => (x.type || "image") === "image");
+
+    const mediaSide = imgs.length
+      ? `<div class="xhs-dialog-media"><img src="${escapeHtml(getMediaSrc(imgs[0]))}" alt="${escapeHtml(post.title || "")}" /></div>`
+      : `<div class="xhs-dialog-media"><div class="media-placeholder">暂无配图</div></div>`;
+
+    const tagsHtml = (post.tags || [])
+      .map((t) => `<span>#${escapeHtml(t)}</span>`)
+      .join("");
+
+    content.innerHTML = `
+      ${mediaSide}
+      <div class="xhs-dialog-body">
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
+          <div style="display:flex;align-items:center;gap:8px;">
+            ${renderAvatar(a, "xhs")}
+            <div>
+              <div style="font-weight:700;font-size:14px;">${escapeHtml(a.name || "")}</div>
+              <div style="font-size:12px;color:var(--text-muted);">${escapeHtml(formatTime(post.created_at))}${post.location ? ` · ${escapeHtml(post.location)}` : ""}</div>
+            </div>
+          </div>
+          <a class="platform-badge badge-xhs" href="${escapeHtml(post.url || "#")}" target="_blank" rel="noopener noreferrer">原帖 ↗</a>
+        </div>
+        <h2>${escapeHtml(post.title || "小红书笔记")}</h2>
+        <div class="xhs-dialog-text">${formatRichText(post.text || "")}</div>
+        ${tagsHtml ? `<div class="xhs-dialog-tags">${tagsHtml}</div>` : ""}
+        <div style="margin-top:auto;padding-top:12px;border-top:1px solid var(--border);display:flex;gap:18px;font-size:13px;color:var(--text-muted);">
+          <span>♥ 赞 ${formatCount(m.likes)}</span>
+          <span>★ 收藏 ${formatCount(m.bookmarks)}</span>
+          <span>💬 评论 ${formatCount(m.comments)}</span>
+        </div>
+      </div>
+    `;
+    modal.hidden = false;
+  };
+
+  // Init metadata
+  if (data.site?.title) {
+    document.title = data.site.title;
+    document.getElementById("site-title").textContent = data.site.title;
+  }
+  const updatedText = data.generated_at
+    ? `最后更新：${formatTime(data.generated_at)} · 共 ${(data.posts || []).length} 条帖子`
+    : `共 ${(data.posts || []).length} 条帖子`;
+  document.getElementById("site-updated").textContent = updatedText;
+
+  const hasDemo = (data.posts || []).some((p) => p.is_demo);
+  document.getElementById("demo-banner").hidden = !hasDemo;
+
+  // Bind controls
+  document.getElementById("platform-tabs").addEventListener("click", (e) => {
+    const btn = e.target.closest("button[data-platform]");
+    if (!btn) return;
+    state.platform = btn.dataset.platform;
+    state.authorId = "all";
+    document.querySelectorAll("#platform-tabs .tab").forEach((el) => {
+      el.classList.toggle("active", el === btn);
+    });
+    renderBloggers();
+    renderFeed();
+  });
+
+  document.getElementById("blogger-chips").addEventListener("click", (e) => {
+    const btn = e.target.closest("button[data-author]");
+    if (!btn) return;
+    state.authorId = btn.dataset.author;
+    document.querySelectorAll("#blogger-chips .chip").forEach((el) => {
+      el.classList.toggle("active", el === btn);
+    });
+    renderFeed();
+  });
+
+  document.getElementById("search-input").addEventListener("input", (e) => {
+    state.query = e.target.value;
+    renderFeed();
+  });
+
+  document.getElementById("layout-toggle").addEventListener("click", () => {
+    state.layout = state.layout === "timeline" ? "masonry" : "timeline";
+    localStorage.setItem("feed-layout", state.layout);
+    renderFeed();
+  });
+
+  document.getElementById("theme-toggle").addEventListener("click", () => {
+    state.theme = state.theme === "dark" ? "light" : "dark";
+    applyTheme();
+  });
+
+  // Delegated clicks inside feed
+  document.getElementById("feed").addEventListener("click", (e) => {
+    // Carousel button (IG)
+    const cBtn = e.target.closest(".carousel-btn");
+    if (cBtn) {
+      e.stopPropagation();
+      const mediaBox = cBtn.closest(".ig-media");
+      const article = cBtn.closest("article[data-id]");
+      const post = (data.posts || []).find((p) => p.id === article?.dataset.id);
+      if (!post) return;
+      const imgs = (post.media || []).filter((x) => (x.type || "image") === "image");
+      let idx = Number(mediaBox.dataset.carouselIdx || 0);
+      idx = (idx + Number(cBtn.dataset.dir) + imgs.length) % imgs.length;
+      mediaBox.dataset.carouselIdx = String(idx);
+      const imgEl = mediaBox.querySelector("img");
+      const src = getMediaSrc(imgs[idx]);
+      imgEl.src = src;
+      imgEl.dataset.lightbox = src;
+      mediaBox.querySelectorAll(".carousel-dots span").forEach((dot, i) => {
+        dot.classList.toggle("active", i === idx);
+      });
+      return;
+    }
+
+    // Lightbox image
+    const lbImg = e.target.closest("img[data-lightbox]");
+    if (lbImg) {
+      e.stopPropagation();
+      document.getElementById("lightbox-img").src = lbImg.dataset.lightbox;
+      document.getElementById("lightbox").hidden = false;
+      return;
+    }
+
+    // Xiaohongshu card detail modal
+    const xhsCard = e.target.closest("article[data-xhs-id]");
+    if (xhsCard) {
+      const post = (data.posts || []).find((p) => p.id === xhsCard.dataset.xhsId);
+      if (post) openXhsModal(post);
+    }
+  });
+
+  // Close modals
+  const closeLightbox = () => {
+    document.getElementById("lightbox").hidden = true;
+  };
+  const closeXhsModal = () => {
+    document.getElementById("xhs-modal").hidden = true;
+  };
+
+  document.getElementById("lightbox-close").addEventListener("click", closeLightbox);
+  document.getElementById("lightbox").addEventListener("click", (e) => {
+    if (e.target.id === "lightbox") closeLightbox();
+  });
+  document.getElementById("xhs-modal-close").addEventListener("click", closeXhsModal);
+  document.getElementById("xhs-modal").addEventListener("click", (e) => {
+    if (e.target.id === "xhs-modal") closeXhsModal();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") {
+      closeLightbox();
+      closeXhsModal();
+    }
+  });
+
+  applyTheme();
+  renderBloggers();
+  renderFeed();
+})();
