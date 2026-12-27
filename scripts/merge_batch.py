@@ -24,6 +24,11 @@ def normalize_time(raw: str) -> str:
     # Already ISO-ish
     if re.match(r"^\d{4}-\d{2}-\d{2}T", s):
         return s
+    # "2026-12-26"
+    m = re.match(r"^(\d{4})-(\d{2})-(\d{2})$", s)
+    if m:
+        y, mo, d = map(int, m.groups())
+        return datetime(y, mo, d, 12, 0, tzinfo=CST).isoformat()
     # "2026-12-26 19:24"
     m = re.match(r"^(\d{4})-(\d{2})-(\d{2})\s+(\d{1,2}):(\d{2})$", s)
     if m:
