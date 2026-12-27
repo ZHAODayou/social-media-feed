@@ -339,19 +339,62 @@
     feedEl.innerHTML = filtered.map(renderCard).join("");
   };
 
+  let xhsCarouselState = null;
+
+  const setXhsSlide = (newIdx) => {
+    if (!xhsCarouselState || !xhsCarouselState.imgs.length) return;
+    const total = xhsCarouselState.imgs.length;
+    const idx = ((newIdx % total) + total) % total;
+    xhsCarouselState.idx = idx;
+    const src = getMediaSrc(xhsCarouselState.imgs[idx]);
+    const mainImg = document.getElementById("xhs-carousel-img");
+    if (mainImg) mainImg.src = src;
+    const counter = document.getElementById("xhs-carousel-counter");
+    if (counter) counter.textContent = `${idx + 1} / ${total}`;
+    document.querySelectorAll(".xhs-thumb").forEach((el, i) => {
+      el.classList.toggle("active", i === idx);
+    });
+  };
+
   const openXhsModal = (post) => {
     const modal = document.getElementById("xhs-modal");
     const content = document.getElementById("xhs-dialog-content");
     const a = post.author || {};
     const m = post.metrics || {};
     const imgs = (post.media || []).filter((x) => (x.type || "image") === "image");
+    xhsCarouselState = { imgs, idx: 0 };
 
     const mediaSide = imgs.length
-      ? `<div class="xhs-dialog-media"><img src="${escapeHtml(getMediaSrc(imgs[0]))}" alt="${escapeHtml(post.title || "")}" /></div>`
+      ? `<div class="xhs-dialog-media">
+          <div class="xhs-carousel-stage">
+            <img id="xhs-carousel-img" src="${escapeHtml(getMediaSrc(imgs[0]))}" alt="${escapeHtml(post.title || "")}" style="cursor:zoom-in;" />
+            ${
+              imgs.length > 1
+                ? `<button type="button" class="carousel-btn prev" id="xhs-prev" aria-label="上一张">‹</button>
+                   <button type="button" class="carousel-btn next" id="xhs-next" aria-label="下一张">›</button>
+                   <span class="xhs-carousel-counter" id="xhs-carousel-counter">1 / ${imgs.length}</span>`
+                : ""
+            }
+          </div>
+          ${
+            imgs.length > 1
+              ? `<div class="xhs-thumbs">
+                  ${imgs
+                    .map(
+                      (img, i) =>
+                        `<button type="button" class="xhs-thumb ${i === 0 ? "active" : ""}" data-xhs-idx="${i}" aria-label="第 ${i + 1} 张">
+                          <img src="${escapeHtml(getMediaSrc(img))}" alt="" loading="lazy" />
+                        </button>`
+                    )
+                    .join("")}
+                </div>`
+              : ""
+          }
+        </div>`
       : `<div class="xhs-dialog-media"><div class="media-placeholder">暂无配图</div></div>`;
 
     const tagsHtml = (post.tags || [])
-      .map((t) => `<span>#${escapeHtml(t)}</span>`)
+      .map((t) => `<span>${escapeHtml(String(t).startsWith("#") ? t : `#${t}`)}</span>`)
       .join("");
 
     content.innerHTML = `
@@ -378,6 +421,21 @@
       </div>
     `;
     modal.hidden = false;
+
+    const prevBtn = document.getElementById("xhs-prev");
+    const nextBtn = document.getElementById("xhs-next");
+    if (prevBtn) prevBtn.addEventListener("click", () => setXhsSlide(xhsCarouselState.idx - 1));
+    if (nextBtn) nextBtn.addEventListener("click", () => setXhsSlide(xhsCarouselState.idx + 1));
+    content.querySelectorAll(".xhs-thumb").forEach((btn) => {
+      btn.addEventListener("click", () => setXhsSlide(Number(btn.dataset.xhsIdx)));
+    });
+    const mainImg = document.getElementById("xhs-carousel-img");
+    if (mainImg) {
+      mainImg.addEventListener("click", () => {
+        document.getElementById("lightbox-img").src = mainImg.src;
+        document.getElementById("lightbox").hidden = false;
+      });
+    }
   };
 
   // Init metadata
@@ -498,6 +556,9 @@
     if (e.key === "Escape") {
       closeLightbox();
       closeXhsModal();
+    } else if (!document.getElementById("xhs-modal").hidden && document.getElementById("lightbox").hidden) {
+      if (e.key === "ArrowLeft") setXhsSlide(xhsCarouselState.idx - 1);
+      else if (e.key === "ArrowRight") setXhsSlide(xhsCarouselState.idx + 1);
     }
   });
 
