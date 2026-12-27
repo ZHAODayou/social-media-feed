@@ -76,9 +76,10 @@
       "name": "oooooohmygosh",
       "handle": "1078771139",
       "profile_url": "https://www.xiaohongshu.com/user/profile/5fd8b1a1000000000101c3c7",
-      "avatar": "",
+      "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/643f8e58c89c8a00012e84c3.jpg?imageView2/2/w/60/format/webp|imageMogr2/strip",
       "verified": false,
-      "enabled": true
+      "enabled": true,
+      "avatar_url": "https://sns-avatar-qc.xhscdn.com/avatar/643f8e58c89c8a00012e84c3.jpg?imageView2/2/w/60/format/webp|imageMogr2/strip"
     },
     {
       "id": "xhs-5bda7505266fa700011a47ce",
@@ -86,9 +87,10 @@
       "name": "重塑雕像的权利",
       "handle": "Tontomirr",
       "profile_url": "https://www.xiaohongshu.com/user/profile/5bda7505266fa700011a47ce",
-      "avatar": "",
+      "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/5bda7505266fa700011a47ce.jpg?imageView2/2/w/60/format/webp|imageMogr2/strip",
       "verified": true,
-      "enabled": true
+      "enabled": true,
+      "avatar_url": "https://sns-avatar-qc.xhscdn.com/avatar/5bda7505266fa700011a47ce.jpg?imageView2/2/w/60/format/webp|imageMogr2/strip"
     },
     {
       "id": "xhs-6a1ea228000000000d034c01",
@@ -96,9 +98,10 @@
       "name": "AlanQuah",
       "handle": "95859550175",
       "profile_url": "https://www.xiaohongshu.com/user/profile/6a1ea228000000000d034c01",
-      "avatar": "",
+      "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo320tjl1pons6g5qguk8k3ej01tkgerv0?imageView2/2/w/60/format/webp|imageMogr2/strip",
       "verified": false,
-      "enabled": true
+      "enabled": true,
+      "avatar_url": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo320tjl1pons6g5qguk8k3ej01tkgerv0?imageView2/2/w/60/format/webp|imageMogr2/strip"
     },
     {
       "id": "xhs-68772d7a000000000e02a3db",
