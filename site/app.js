@@ -1,14 +1,49 @@
 (() => {
   const data = window.__FEED_DATA__ || { site: {}, bloggers: [], posts: [] };
+  const loadInitialFilter = () => {
+    const validPlatforms = new Set(["all", "weibo", "xiaohongshu", "instagram", "x"]);
+    const params = new URLSearchParams(window.location.hash.replace(/^#/, ""));
+    const p = params.get("platform") || localStorage.getItem("feed-platform") || "all";
+    const a = params.get("author") || localStorage.getItem("feed-author") || "all";
+    const platform = validPlatforms.has(p) ? p : "all";
+    const validAuthor =
+      a === "all" || (data.bloggers || []).some((b) => b.id === a && (platform === "all" || b.platform === platform));
+    return { platform, authorId: validAuthor ? a : "all" };
+  };
+
+  const initialFilter = loadInitialFilter();
   const state = {
-    platform: "all",
-    authorId: "all",
+    platform: initialFilter.platform,
+    authorId: initialFilter.authorId,
     query: "",
     layout: localStorage.getItem("feed-layout") || "timeline",
     theme:
       localStorage.getItem("feed-theme") ||
       (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"),
   };
+
+  const persistFilterState = () => {
+    localStorage.setItem("feed-platform", state.platform);
+    localStorage.setItem("feed-author", state.authorId);
+    const params = new URLSearchParams();
+    if (state.platform !== "all") params.set("platform", state.platform);
+    if (state.authorId !== "all") params.set("author", state.authorId);
+    const nextHash = params.toString() ? `#${params.toString()}` : "";
+    if (window.location.hash !== nextHash) {
+      history.replaceState(null, "", nextHash || window.location.pathname + window.location.search);
+    }
+  };
+
+  const isNewPost = (post) => {
+    if (!post?.created_at) return false;
+    const t = new Date(post.created_at).getTime();
+    if (Number.isNaN(t)) return false;
+    const diff = Date.now() - t;
+    return diff >= 0 && diff <= 24 * 3600 * 1000;
+  };
+
+  const renderNewBadge = (post, extraClass = "") =>
+    isNewPost(post) ? `<span class="new-badge ${extraClass}">NEW</span>` : "";
 
   const PLATFORM_NAMES = {
     weibo: "微博",
@@ -116,7 +151,10 @@
               <div class="weibo-meta">${escapeHtml(formatTime(post.created_at))}${post.source ? ` · 来自 ${escapeHtml(post.source)}` : ""}</div>
             </div>
           </div>
-          <a class="platform-badge badge-weibo" href="${escapeHtml(post.url || "#")}" target="_blank" rel="noopener noreferrer">微博 ↗</a>
+          <div style="display:flex;align-items:center;gap:6px;">
+            ${renderNewBadge(post)}
+            <a class="platform-badge badge-weibo" href="${escapeHtml(post.url || "#")}" target="_blank" rel="noopener noreferrer">微博 ↗</a>
+          </div>
         </div>
         <div class="weibo-body">${formatRichText(post.text || "")}</div>
         ${gridHtml}
@@ -135,10 +173,12 @@
     const imgs = (post.media || []).filter((x) => (x.type || "image") === "image");
     const coverHtml = imgs.length
       ? `<div class="xhs-cover">
+          ${renderNewBadge(post, "xhs-new-badge")}
           <img src="${escapeHtml(getMediaSrc(imgs[0]))}" alt="${escapeHtml(post.title || "")}" loading="lazy" />
           ${imgs.length > 1 ? `<span class="xhs-multi-badge">${imgs.length} 图</span>` : ""}
         </div>`
       : `<div class="xhs-cover xhs-cover-empty">
+          ${renderNewBadge(post, "xhs-new-badge")}
           <h3>${escapeHtml(post.title || "小红书笔记")}</h3>
           <p>${escapeHtml(post.text || "")}</p>
         </div>`;
@@ -192,7 +232,10 @@
               <div class="ig-location">${escapeHtml(post.location || formatTime(post.created_at))}</div>
             </div>
           </div>
-          <a class="platform-badge badge-instagram" href="${escapeHtml(post.url || "#")}" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+          <div style="display:flex;align-items:center;gap:6px;">
+            ${renderNewBadge(post)}
+            <a class="platform-badge badge-instagram" href="${escapeHtml(post.url || "#")}" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+          </div>
         </div>
         ${mediaHtml}
         <div class="ig-actions">
@@ -252,7 +295,10 @@
                 <span class="x-handle">${escapeHtml(a.handle || "")}</span>
                 <span class="x-time">· ${escapeHtml(formatTime(post.created_at))}</span>
               </div>
-              <a class="platform-badge badge-x" href="${escapeHtml(post.url || "#")}" target="_blank" rel="noopener noreferrer">X ↗</a>
+              <div style="display:flex;align-items:center;gap:6px;">
+                ${renderNewBadge(post)}
+                <a class="platform-badge badge-x" href="${escapeHtml(post.url || "#")}" target="_blank" rel="noopener noreferrer">X ↗</a>
+              </div>
             </div>
             <div class="x-text">${formatRichText(post.text || "")}</div>
             ${quoteHtml}
@@ -452,6 +498,10 @@
   document.getElementById("demo-banner").hidden = !hasDemo;
 
   // Bind controls
+  document.querySelectorAll("#platform-tabs .tab").forEach((el) => {
+    el.classList.toggle("active", el.dataset.platform === state.platform);
+  });
+
   document.getElementById("platform-tabs").addEventListener("click", (e) => {
     const btn = e.target.closest("button[data-platform]");
     if (!btn) return;
@@ -460,6 +510,8 @@
     document.querySelectorAll("#platform-tabs .tab").forEach((el) => {
       el.classList.toggle("active", el === btn);
     });
+    persistFilterState();
+    sessionStorage.setItem("feed-scroll-y", "0");
     renderBloggers();
     renderFeed();
   });
@@ -471,6 +523,8 @@
     document.querySelectorAll("#blogger-chips .chip").forEach((el) => {
       el.classList.toggle("active", el === btn);
     });
+    persistFilterState();
+    sessionStorage.setItem("feed-scroll-y", "0");
     renderFeed();
   });
 
@@ -608,6 +662,7 @@
       topbarEl.classList.toggle("is-floating", currentY > 24 && hiddenOffset < maxHide);
 
       backToTopBtn.classList.toggle("visible", currentY > 420);
+      sessionStorage.setItem("feed-scroll-y", String(Math.round(currentY)));
     };
 
     window.addEventListener(
@@ -630,6 +685,12 @@
   }
 
   applyTheme();
+  persistFilterState();
   renderBloggers();
   renderFeed();
+
+  const savedScrollY = Number(sessionStorage.getItem("feed-scroll-y") || 0);
+  if (savedScrollY > 0) {
+    requestAnimationFrame(() => window.scrollTo(0, savedScrollY));
+  }
 })();

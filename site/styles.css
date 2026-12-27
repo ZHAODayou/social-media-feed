@@ -96,6 +96,28 @@ a {
   background: var(--surface-alt);
 }
 
+.new-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #ff4d4f, #f97316);
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  line-height: 1.3;
+  flex-shrink: 0;
+}
+
+.xhs-new-badge {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 2;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.22);
+}
+
 .topbar-inner {
   max-width: 1080px;
   margin: 0 auto;
