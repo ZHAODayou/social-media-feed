@@ -562,6 +562,73 @@
     }
   });
 
+  // Progressive scroll-driven hide/reveal for topbar + back-to-top button
+  const topbarEl = document.querySelector(".topbar");
+  const searchInputEl = document.getElementById("search-input");
+  const backToTopBtn = document.createElement("button");
+  backToTopBtn.type = "button";
+  backToTopBtn.className = "back-to-top";
+  backToTopBtn.title = "回到顶部";
+  backToTopBtn.setAttribute("aria-label", "回到顶部");
+  backToTopBtn.innerHTML =
+    '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m18 15-6-6-6 6"/></svg>';
+  document.body.appendChild(backToTopBtn);
+  backToTopBtn.addEventListener("click", () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+
+  if (topbarEl) {
+    let lastScrollY = Math.max(0, window.scrollY || 0);
+    let hiddenOffset = 0;
+    let ticking = false;
+
+    const updateTopbarOnScroll = () => {
+      ticking = false;
+      const currentY = Math.max(0, window.scrollY || 0);
+      const delta = currentY - lastScrollY;
+      lastScrollY = currentY;
+
+      const maxHide = topbarEl.offsetHeight || 120;
+      const isSearching = document.activeElement === searchInputEl;
+
+      if (currentY <= 8 || isSearching) {
+        hiddenOffset = 0;
+      } else if (delta > 0) {
+        // Scrolling down: progressively hide
+        hiddenOffset = Math.min(maxHide, hiddenOffset + delta);
+      } else if (delta < 0) {
+        // Scrolling up (direction reversed): progressively reveal
+        hiddenOffset = Math.max(0, hiddenOffset + delta);
+      }
+
+      const ratio = maxHide > 0 ? hiddenOffset / maxHide : 0;
+      topbarEl.style.transform = `translate3d(0, -${hiddenOffset.toFixed(1)}px, 0)`;
+      topbarEl.style.opacity = String(Math.max(0, 1 - ratio * 0.85).toFixed(3));
+      topbarEl.style.pointerEvents = ratio > 0.95 ? "none" : "";
+      topbarEl.classList.toggle("is-floating", currentY > 24 && hiddenOffset < maxHide);
+
+      backToTopBtn.classList.toggle("visible", currentY > 420);
+    };
+
+    window.addEventListener(
+      "scroll",
+      () => {
+        if (!ticking) {
+          ticking = true;
+          requestAnimationFrame(updateTopbarOnScroll);
+        }
+      },
+      { passive: true }
+    );
+
+    searchInputEl?.addEventListener("focus", () => {
+      hiddenOffset = 0;
+      topbarEl.style.transform = "translate3d(0, 0, 0)";
+      topbarEl.style.opacity = "1";
+      topbarEl.style.pointerEvents = "";
+    });
+  }
+
   applyTheme();
   renderBloggers();
   renderFeed();
