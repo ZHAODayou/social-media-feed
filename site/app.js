@@ -67,6 +67,17 @@
     return item.local || item.url || "";
   };
 
+  const normalizePostUrl = (post) => {
+    const raw = post?.url || "#";
+    if (post?.platform === "xiaohongshu") {
+      const m = raw.match(
+        /^https?:\/\/www\.xiaohongshu\.com\/user\/profile\/[^/]+\/([a-f0-9]+)(\?.*)?$/
+      );
+      if (m) return `https://www.xiaohongshu.com/explore/${m[1]}${m[2] || ""}`;
+    }
+    return raw;
+  };
+
   const renderAvatar = (author, platformClass) => {
     const src = author?.avatar_local || author?.avatar || "";
     const name = author?.name || "?";
@@ -354,7 +365,7 @@
               <div style="font-size:12px;color:var(--text-muted);">${escapeHtml(formatTime(post.created_at))}${post.location ? ` · ${escapeHtml(post.location)}` : ""}</div>
             </div>
           </div>
-          <a class="platform-badge badge-xhs" href="${escapeHtml(post.url || "#")}" target="_blank" rel="noopener noreferrer">原帖 ↗</a>
+          <a class="platform-badge badge-xhs" href="${escapeHtml(normalizePostUrl(post))}" target="_blank" rel="noopener noreferrer">原帖 ↗</a>
         </div>
         <h2>${escapeHtml(post.title || "小红书笔记")}</h2>
         <div class="xhs-dialog-text">${formatRichText(post.text || "")}</div>

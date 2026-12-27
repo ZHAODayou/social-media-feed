@@ -17,6 +17,19 @@ CST = timezone(timedelta(hours=8))
 NOW = datetime(2026, 12, 27, 2, 45, tzinfo=CST)
 
 
+def normalize_xhs_url(url: str) -> str:
+    if not url:
+        return url
+    m = re.match(
+        r"^https?://www\.xiaohongshu\.com/user/profile/[^/]+/([a-f0-9]+)(\?.*)?$",
+        url.strip(),
+    )
+    if m:
+        note_id, query = m.group(1), m.group(2) or ""
+        return f"https://www.xiaohongshu.com/explore/{note_id}{query}"
+    return url
+
+
 def normalize_time(raw: str) -> str:
     if not raw:
         return NOW.isoformat()
@@ -156,7 +169,7 @@ def merge_batch(batch_path: Path) -> None:
                 "text": raw_post.get("text") or "",
                 "tags": raw_post.get("tags") or [],
                 "media": media,
-                "url": raw_post.get("url") or profile_url,
+                "url": normalize_xhs_url(raw_post.get("url") or profile_url) if platform == "xiaohongshu" else (raw_post.get("url") or profile_url),
                 "metrics": {
                     "likes": int(raw_post.get("likes") or 0),
                     "comments": int(raw_post.get("comments") or 0),
