@@ -5,7 +5,7 @@ from __future__ import annotations
 
 import html
 import json
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from email.utils import format_datetime
 from pathlib import Path
 from typing import Any
@@ -149,10 +149,63 @@ def generate_rss(site_cfg: dict[str, Any], posts: list[dict[str, Any]]) -> str:
     return '<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(rss, encoding="unicode") + "\n"
 
 
+RETENTION_DAYS = 30
+
+
+def prune_old_posts_and_media(
+    posts: list[dict[str, Any]], bloggers: list[dict[str, Any]], retention_days: int = RETENTION_DAYS
+) -> tuple[list[dict[str, Any]], int, int]:
+    cutoff = datetime.now(timezone.utc) - timedelta(days=retention_days)
+    kept = [p for p in posts if parse_iso_dt(p.get("created_at", "")) >= cutoff]
+    pruned_posts = len(posts) - len(kept)
+
+    # Collect still-referenced local media paths (relative to SITE_DIR)
+    referenced: set[Path] = set()
+    for b in bloggers:
+        for key in ("avatar", "avatar_local"):
+            val = b.get(key) or ""
+            if val.startswith("assets/media/"):
+                referenced.add((SITE_DIR / val).resolve())
+    for p in kept:
+        a = p.get("author") or {}
+        for key in ("avatar", "avatar_local"):
+            val = a.get(key) or ""
+            if val.startswith("assets/media/"):
+                referenced.add((SITE_DIR / val).resolve())
+        for item in p.get("media") or []:
+            if isinstance(item, dict):
+                val = item.get("local") or ""
+                if val.startswith("assets/media/"):
+                    referenced.add((SITE_DIR / val).resolve())
+
+    pruned_media = 0
+    media_root = SITE_DIR / "assets" / "media"
+    if media_root.exists():
+        for img_dir in media_root.glob("*/images"):
+            if not img_dir.is_dir():
+                continue
+            for f in img_dir.iterdir():
+                if f.is_file() and f.resolve() not in referenced:
+                    f.unlink()
+                    pruned_media += 1
+
+    return kept, pruned_posts, pruned_media
+
+
 def main() -> None:
     SITE_DIR.mkdir(parents=True, exist_ok=True)
     bloggers_cfg = load_json(DATA_DIR / "bloggers.json", {"site": {}, "bloggers": []})
     posts = load_json(DATA_DIR / "posts.json", [])
+
+    posts, pruned_posts, pruned_media = prune_old_posts_and_media(
+        posts, bloggers_cfg.get("bloggers", [])
+    )
+    if pruned_posts > 0:
+        (DATA_DIR / "posts.json").write_text(
+            json.dumps(posts, ensure_ascii=False, indent=2) + "\n",
+            encoding="utf-8",
+        )
+        print(f"Pruned {pruned_posts} posts older than {RETENTION_DAYS} days (removed {pruned_media} orphaned media files)")
 
     # Sort newest first
     posts_sorted = sorted(

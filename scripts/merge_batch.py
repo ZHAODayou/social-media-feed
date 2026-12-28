@@ -14,7 +14,8 @@ ROOT = Path(__file__).resolve().parent.parent
 BLOGGERS_PATH = ROOT / "data" / "bloggers.json"
 POSTS_PATH = ROOT / "data" / "posts.json"
 CST = timezone(timedelta(hours=8))
-NOW = datetime(2026, 12, 27, 2, 45, tzinfo=CST)
+NOW = datetime.now(CST)
+RETENTION_DAYS = 30
 
 
 def normalize_xhs_url(url: str) -> str:
@@ -150,6 +151,16 @@ def merge_batch(batch_path: Path) -> None:
                     entry["local"] = existing_media_map[img_url]
                 media.append(entry)
 
+            created_iso = normalize_time(str(raw_post.get("created_at") or ""))
+            try:
+                created_dt = datetime.fromisoformat(created_iso.replace("Z", "+00:00"))
+                if created_dt.tzinfo is None:
+                    created_dt = created_dt.replace(tzinfo=CST)
+                if created_dt < NOW - timedelta(days=RETENTION_DAYS):
+                    continue
+            except ValueError:
+                pass
+
             norm_post: dict[str, Any] = {
                 "id": pid,
                 "platform": platform,
@@ -162,7 +173,7 @@ def merge_batch(batch_path: Path) -> None:
                     "profile_url": profile_url,
                     "verified": verified,
                 },
-                "created_at": normalize_time(str(raw_post.get("created_at") or "")),
+                "created_at": created_iso,
                 "source": raw_post.get("source") or "",
                 "location": raw_post.get("location") or "",
                 "title": raw_post.get("title") or "",
