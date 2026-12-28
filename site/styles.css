@@ -463,23 +463,53 @@ a {
 
 .weibo-quote {
   margin: 0 0 12px;
-  padding: 10px 12px;
-  border-radius: 8px;
+  padding: 12px 14px;
+  border-radius: 10px;
   background: var(--surface-alt);
+  border: 1px solid var(--border);
   border-left: 3px solid var(--weibo);
   font-size: 13.5px;
-  line-height: 1.55;
+  line-height: 1.6;
+}
+
+.weibo-quote-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
 }
 
 .weibo-quote-author {
-  font-weight: 600;
+  font-weight: 700;
   color: #eb7350;
-  margin-bottom: 4px;
+  text-decoration: none;
+}
+
+.weibo-quote-author:hover {
+  text-decoration: underline;
+}
+
+.weibo-quote-link {
+  font-size: 12px;
+  color: var(--text-muted);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.weibo-quote-link:hover {
+  color: #eb7350;
 }
 
 .weibo-quote-text {
   white-space: pre-wrap;
   color: var(--text);
+}
+
+.weibo-quote-meta {
+  margin-top: 8px;
+  font-size: 11.5px;
+  color: var(--text-muted);
 }
 
 .weibo-link-card {

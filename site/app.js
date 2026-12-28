@@ -174,10 +174,36 @@
 
     const quoteHtml =
       post.quoted && post.quoted.text
-        ? `<div class="weibo-quote">
-            ${post.quoted.author_name ? `<div class="weibo-quote-author">@${escapeHtml(post.quoted.author_name)}</div>` : ""}
-            <div class="weibo-quote-text">${formatRichText(post.quoted.text)}</div>
-          </div>`
+        ? (() => {
+            const q = post.quoted;
+            const qAuthor = q.author_name
+              ? q.author_url
+                ? `<a class="weibo-quote-author" href="${escapeHtml(q.author_url)}" target="_blank" rel="noopener noreferrer">@${escapeHtml(q.author_name)}</a>`
+                : `<span class="weibo-quote-author">@${escapeHtml(q.author_name)}</span>`
+              : "";
+            const qTime = q.created_at ? `<span class="weibo-quote-time">${escapeHtml(formatTime(q.created_at))}</span>` : "";
+            const qLink = q.url
+              ? `<a class="weibo-quote-link" href="${escapeHtml(q.url)}" target="_blank" rel="noopener noreferrer">原微博 ↗</a>`
+              : "";
+            const qImgs = Array.isArray(q.images) ? q.images : [];
+            const qMediaHtml = qImgs.length
+              ? `<div class="weibo-grid count-${Math.min(qImgs.length, 9)}" style="margin-top:8px;margin-bottom:4px;">
+                  ${qImgs
+                    .slice(0, 9)
+                    .map((it) => {
+                      const src = escapeHtml(getMediaSrc(it));
+                      return `<img src="${src}" alt="" loading="lazy" data-lightbox="${src}" />`;
+                    })
+                    .join("")}
+                </div>`
+              : "";
+            return `<div class="weibo-quote">
+              ${qAuthor || qLink ? `<div class="weibo-quote-header">${qAuthor}${qLink}</div>` : ""}
+              <div class="weibo-quote-text">${formatRichText(q.text)}</div>
+              ${qMediaHtml}
+              ${qTime ? `<div class="weibo-quote-meta">${qTime}</div>` : ""}
+            </div>`;
+          })()
         : "";
 
     return `
