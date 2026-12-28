@@ -12,7 +12,7 @@
       "handle": "1918541453",
       "profile_url": "https://weibo.com/u/1918541453",
       "avatar": "https://tvax3.sinaimg.cn/crop.0.0.1080.1080.1024/725a9e8dly8gcobmfspeyj20u00u0gqn.jpg?KID=imgbed,tva&Expires=1798321152&ssig=cmFUVAbsrz",
-      "verified": true,
+      "verified": false,
       "enabled": true,
       "avatar_url": "https://tvax3.sinaimg.cn/crop.0.0.1080.1080.1024/725a9e8dly8gcobmfspeyj20u00u0gqn.jpg?KID=imgbed,tva&Expires=1798321152&ssig=cmFUVAbsrz"
     },
@@ -170,7 +170,7 @@
     {
       "id": "ig-unknowncomicbooks",
       "platform": "instagram",
-      "name": "Unknown Comic Books",
+      "name": "unknowncomicbooks",
       "handle": "@unknowncomicbooks",
       "profile_url": "https://www.instagram.com/unknowncomicbooks/",
       "avatar": "",
@@ -335,11 +335,11 @@
     {
       "id": "ig-nasa",
       "platform": "instagram",
-      "name": "NASA",
+      "name": "nasa",
       "handle": "@nasa",
       "profile_url": "https://www.instagram.com/nasa/",
       "avatar": "https://scontent-hkg4-1.cdninstagram.com/v/t51.2885-19/29090066_159271188110124_1152068159029641216_n.jpg?_nc_cat=1&ig_cache_key=GBLhuwEsG5c225AAAAAAAADj9-wPbkULAAAB0j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=mdc0KV-0DIAQ7kNvwFPoqa_&_nc_oc=AdrN7wg8iHTtEfFksjbtQjTWTIAC1P5_09DDRZAkd7DJ6Lxa_Yn6WBwwsiWsckVwaMo&_nc_zt=24&_nc_ht=scontent-hkg4-1.cdninstagram.com&_nc_ss=7b7a8&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQZ-Kiwtm9Esm_0gR5imsuvc_fCIY5disBaIXLLNTAVWcg&oe=6B367BE9",
-      "verified": true,
+      "verified": false,
       "enabled": true,
       "avatar_url": "https://scontent-hkg4-1.cdninstagram.com/v/t51.2885-19/29090066_159271188110124_1152068159029641216_n.jpg?_nc_cat=1&ig_cache_key=GBLhuwEsG5c225AAAAAAAADj9-wPbkULAAAB0j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=mdc0KV-0DIAQ7kNvwFPoqa_&_nc_oc=AdrN7wg8iHTtEfFksjbtQjTWTIAC1P5_09DDRZAkd7DJ6Lxa_Yn6WBwwsiWsckVwaMo&_nc_zt=24&_nc_ht=scontent-hkg4-1.cdninstagram.com&_nc_ss=7b7a8&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQZ-Kiwtm9Esm_0gR5imsuvc_fCIY5disBaIXLLNTAVWcg&oe=6B367BE9"
     },
@@ -394,7 +394,7 @@
       "handle": "@mingchikuo",
       "profile_url": "https://x.com/mingchikuo",
       "avatar": "",
-      "verified": true,
+      "verified": false,
       "enabled": true
     },
     {
