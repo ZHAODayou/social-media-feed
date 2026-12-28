@@ -4234,10 +4234,11 @@
       "id": "weibo-1645776681",
       "name": "LoneSchicksal",
       "handle": "1645776681",
-      "avatar": "",
-      "avatar_url": "",
+      "avatar": "assets/media/weibo/avatars/543f3777c6fd5506.jpg",
+      "avatar_url": "https://tvax2.sinaimg.cn/crop.0.0.1080.1080.1024/62188f29ly8gejuopz6zqj20u00u0abm.jpg?KID=imgbed,tva&Expires=1798441508&ssig=pxuQeDtxIe",
       "profile_url": "https://weibo.com/u/1645776681",
-      "verified": false
+      "verified": false,
+      "avatar_local": "assets/media/weibo/avatars/543f3777c6fd5506.jpg"
     },
     "created_at": "2026-12-28T11:00:00+08:00",
     "source": "Derek's iPhone 16 Pro Max",
@@ -4261,10 +4262,11 @@
       "id": "weibo-1645776681",
       "name": "LoneSchicksal",
       "handle": "1645776681",
-      "avatar": "",
-      "avatar_url": "",
+      "avatar": "assets/media/weibo/avatars/543f3777c6fd5506.jpg",
+      "avatar_url": "https://tvax2.sinaimg.cn/crop.0.0.1080.1080.1024/62188f29ly8gejuopz6zqj20u00u0abm.jpg?KID=imgbed,tva&Expires=1798441508&ssig=pxuQeDtxIe",
       "profile_url": "https://weibo.com/u/1645776681",
-      "verified": false
+      "verified": false,
+      "avatar_local": "assets/media/weibo/avatars/543f3777c6fd5506.jpg"
     },
     "created_at": "2026-12-28T10:06:00+08:00",
     "source": "Derek's iPhone 16 Pro Max",
@@ -4293,24 +4295,31 @@
       "id": "weibo-1645776681",
       "name": "LoneSchicksal",
       "handle": "1645776681",
-      "avatar": "",
-      "avatar_url": "",
+      "avatar": "assets/media/weibo/avatars/543f3777c6fd5506.jpg",
+      "avatar_url": "https://tvax2.sinaimg.cn/crop.0.0.1080.1080.1024/62188f29ly8gejuopz6zqj20u00u0abm.jpg?KID=imgbed,tva&Expires=1798441508&ssig=pxuQeDtxIe",
       "profile_url": "https://weibo.com/u/1645776681",
-      "verified": false
+      "verified": false,
+      "avatar_local": "assets/media/weibo/avatars/543f3777c6fd5506.jpg"
     },
-    "created_at": "2026-12-28T09:06:00+08:00",
+    "created_at": "2026-12-28T09:12:00+08:00",
     "source": "微博网页版",
     "location": "",
     "title": "",
-    "text": "裘小龙︱上海最后的“帝王” 杰夫要我为《洛杉矶时报书评》写一篇书评，评乔纳森·考夫曼（Jonathan Kaufman）的新著，《上海最后的...",
+    "text": "裘小龙︱上海最后的“帝王”",
     "tags": [],
     "media": [],
     "url": "https://weibo.com/1645776681/RxZT6F38E",
     "metrics": {
-      "likes": 0,
-      "comments": 13,
-      "reposts": 8,
+      "likes": 13,
+      "comments": 0,
+      "reposts": 9,
       "bookmarks": 0
+    },
+    "link_card": {
+      "title": "裘小龙︱上海最后的“帝王”",
+      "summary": "杰夫要我为《洛杉矶时报书评》写一篇书评，评乔纳森·考夫曼（Jonathan Kaufman）的新著，《上海最后的...",
+      "url": "https://www.thepaper.cn/newsDetail_forward_10026995",
+      "domain": "www.thepaper.cn"
     }
   },
   {
@@ -4382,6 +4391,12 @@
       "comments": 511,
       "reposts": 635,
       "bookmarks": 0
+    },
+    "link_card": {
+      "title": "微博正文",
+      "summary": "查看引用的原微博",
+      "url": "https://weibo.com/2109928873/4684885182123791",
+      "domain": "weibo.com"
     }
   },
   {

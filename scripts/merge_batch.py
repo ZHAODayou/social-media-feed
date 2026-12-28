@@ -181,6 +181,10 @@ def merge_batch(batch_path: Path) -> None:
                 norm_post["author"]["avatar_local"] = existing["author"]["avatar_local"]
             if raw_post.get("quoted"):
                 norm_post["quoted"] = raw_post["quoted"]
+            if raw_post.get("link_card"):
+                norm_post["link_card"] = raw_post["link_card"]
+            if raw_post.get("link_cards"):
+                norm_post["link_cards"] = raw_post["link_cards"]
 
             if pid in post_index:
                 updated += 1

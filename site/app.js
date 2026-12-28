@@ -138,6 +138,48 @@
         </div>`
       : "";
 
+    const linkCards = Array.isArray(post.link_cards)
+      ? post.link_cards
+      : post.link_card
+        ? [post.link_card]
+        : [];
+    const linkCardsHtml = linkCards
+      .filter((lc) => lc && (lc.url || lc.title))
+      .map((lc) => {
+        const href = escapeHtml(lc.url || post.url || "#");
+        const title = escapeHtml(lc.title || lc.domain || lc.url || "查看链接");
+        const summary = lc.summary ? `<div class="weibo-link-summary">${escapeHtml(lc.summary)}</div>` : "";
+        let domain = lc.domain || "";
+        if (!domain && lc.url) {
+          try {
+            domain = new URL(lc.url).hostname.replace(/^www\./, "");
+          } catch (_) {
+            domain = "";
+          }
+        }
+        const thumbSrc = lc.thumbnail_local || lc.thumbnail || "";
+        const thumbHtml = thumbSrc
+          ? `<img class="weibo-link-thumb" src="${escapeHtml(thumbSrc)}" alt="${title}" loading="lazy" />`
+          : `<div class="weibo-link-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></div>`;
+        return `<a class="weibo-link-card" href="${href}" target="_blank" rel="noopener noreferrer">
+          ${thumbHtml}
+          <div class="weibo-link-info">
+            <div class="weibo-link-title">${title}</div>
+            ${summary}
+            ${domain ? `<div class="weibo-link-domain">${escapeHtml(domain)} ↗</div>` : ""}
+          </div>
+        </a>`;
+      })
+      .join("");
+
+    const quoteHtml =
+      post.quoted && post.quoted.text
+        ? `<div class="weibo-quote">
+            ${post.quoted.author_name ? `<div class="weibo-quote-author">@${escapeHtml(post.quoted.author_name)}</div>` : ""}
+            <div class="weibo-quote-text">${formatRichText(post.quoted.text)}</div>
+          </div>`
+        : "";
+
     return `
       <article class="card card-weibo" data-id="${escapeHtml(post.id)}">
         <div class="weibo-header">
@@ -157,6 +199,8 @@
           </div>
         </div>
         <div class="weibo-body">${formatRichText(post.text || "")}</div>
+        ${quoteHtml}
+        ${linkCardsHtml}
         ${gridHtml}
         <div class="weibo-footer">
           <span>↗ 转发 ${formatCount(m.reposts)}</span>
