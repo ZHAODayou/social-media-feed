@@ -1,0 +1,17 @@
+{
+  "name": "多平台博主订阅聚合",
+  "short_name": "订阅聚合",
+  "description": "聚合微博、小红书、Instagram、X 关注博主的最新帖子，支持 RSS 订阅。",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b1120",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

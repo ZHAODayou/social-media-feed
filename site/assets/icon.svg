@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#0b1120" />
+    </linearGradient>
+    <linearGradient id="ig" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#feda75" />
+      <stop offset="45%" stop-color="#d62976" />
+      <stop offset="100%" stop-color="#962fbf" />
+    </linearGradient>
+    <linearGradient id="ring" x1="14" y1="14" x2="50" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.06" />
+    </linearGradient>
+  </defs>
+
+  <!-- Squircle base -->
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bg)" />
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="15.25" stroke="url(#ring)" stroke-width="1.5" />
+
+  <!-- Subtle converging feed arcs -->
+  <path d="M21 21 L32 32 M43 21 L32 32 M21 43 L32 32 M43 43 L32 32" stroke="#94a3b8" stroke-opacity="0.32" stroke-width="2.2" stroke-linecap="round" />
+  <circle cx="32" cy="32" r="14" stroke="#e2e8f0" stroke-opacity="0.14" stroke-width="1.5" stroke-dasharray="3 3" />
+
+  <!-- 4 Platform Bento Nodes -->
+  <!-- Weibo (Amber) -->
+  <rect x="13" y="13" width="14" height="14" rx="5" fill="#ff8200" />
+  <!-- Xiaohongshu (Coral Red) -->
+  <rect x="37" y="13" width="14" height="14" rx="5" fill="#ff2442" />
+  <!-- Instagram (Gradient) -->
+  <rect x="13" y="37" width="14" height="14" rx="5" fill="url(#ig)" />
+  <!-- X (Sky / Slate White) -->
+  <rect x="37" y="37" width="14" height="14" rx="5" fill="#38bdf8" />
+
+  <!-- Central Aggregator Pulse (RSS/Hub core) -->
+  <circle cx="32" cy="32" r="6.5" fill="#0f172a" stroke="#f8fafc" stroke-width="2.2" />
+  <circle cx="32" cy="32" r="2.4" fill="#f8fafc" />
+</svg>
