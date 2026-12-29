@@ -2793,7 +2793,7 @@
       "verified": false,
       "avatar_local": "assets/media/weibo/avatars/543f3777c6fd5506.jpg"
     },
-    "created_at": "2026-12-28T10:06:00+08:00",
+    "created_at": "2026-12-28T09:59:00+08:00",
     "source": "Derek's iPhone 16 Pro Max",
     "location": "",
     "title": "",
@@ -2802,9 +2802,9 @@
     "media": [],
     "url": "https://weibo.com/1645776681/Ry0cl4nuK",
     "metrics": {
-      "likes": 322,
-      "comments": 0,
-      "reposts": 3,
+      "likes": 55,
+      "comments": 3,
+      "reposts": 10,
       "bookmarks": 0
     },
     "quoted": {
@@ -2813,7 +2813,15 @@
       "author_url": "https://weibo.com/u/1645776681",
       "url": "https://weibo.com/1645776681/RvRNIBXRw",
       "created_at": "2026-12-14T08:56:00+08:00",
-      "text": "渤海小吏最新的这一期很赞…"
+      "text": "渤海小吏最新的这一期很赞…",
+      "images": [
+        {
+          "type": "image",
+          "url": "https://wx1.sinaimg.cn/orj360/62188f29gy1ik04en9ipej210o27ok60.jpg",
+          "alt": "渤海小吏最新的这一期",
+          "local": "assets/media/weibo/images/bb2f641f7399a96b.jpg"
+        }
+      ]
     }
   },
   {
