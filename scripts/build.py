@@ -152,12 +152,36 @@ def generate_rss(site_cfg: dict[str, Any], posts: list[dict[str, Any]]) -> str:
 RETENTION_DAYS = 30
 
 
+def update_seen_ids(pruned: list[dict[str, Any]], max_per_blogger: int = 20) -> None:
+    if not pruned:
+        return
+    seen_path = DATA_DIR / "seen_ids.json"
+    seen: dict[str, list[str]] = load_json(seen_path, {})
+    for p in pruned:
+        bid = (p.get("author") or {}).get("id")
+        pid = p.get("id")
+        if not bid or not pid:
+            continue
+        lst = seen.setdefault(bid, [])
+        if pid not in lst:
+            lst.insert(0, pid)
+        seen[bid] = lst[:max_per_blogger]
+    seen_path.write_text(json.dumps(seen, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
 def prune_old_posts_and_media(
     posts: list[dict[str, Any]], bloggers: list[dict[str, Any]], retention_days: int = RETENTION_DAYS
 ) -> tuple[list[dict[str, Any]], int, int]:
     cutoff = datetime.now(timezone.utc) - timedelta(days=retention_days)
-    kept = [p for p in posts if parse_iso_dt(p.get("created_at", "")) >= cutoff]
-    pruned_posts = len(posts) - len(kept)
+    kept: list[dict[str, Any]] = []
+    pruned: list[dict[str, Any]] = []
+    for p in posts:
+        if parse_iso_dt(p.get("created_at", "")) >= cutoff:
+            kept.append(p)
+        else:
+            pruned.append(p)
+    pruned_posts = len(pruned)
+    update_seen_ids(pruned)
 
     # Collect still-referenced local media paths (relative to SITE_DIR)
     referenced: set[Path] = set()
