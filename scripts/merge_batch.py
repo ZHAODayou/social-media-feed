@@ -27,8 +27,9 @@ def normalize_xhs_url(url: str) -> str:
     )
     if m:
         note_id, query = m.group(1), m.group(2) or ""
+        query = re.sub(r"xsec_source=pc_user\b", "xsec_source=app_share", query)
         return f"https://www.xiaohongshu.com/explore/{note_id}{query}"
-    return url
+    return re.sub(r"xsec_source=pc_user\b", "xsec_source=app_share", url)
 
 
 MONTH_MAP = {
@@ -270,8 +271,37 @@ def merge_batch(batch_path: Path) -> None:
             }
             if existing and existing.get("author", {}).get("avatar_local"):
                 norm_post["author"]["avatar_local"] = existing["author"]["avatar_local"]
-            if raw_post.get("quoted"):
-                norm_post["quoted"] = raw_post["quoted"]
+            if raw_post.get("quoted") and isinstance(raw_post["quoted"], dict):
+                q = dict(raw_post["quoted"])
+                existing_q_map = {}
+                if existing and isinstance(existing.get("quoted"), dict):
+                    for qm in existing["quoted"].get("images") or []:
+                        if isinstance(qm, dict) and qm.get("url") and qm.get("local"):
+                            existing_q_map[qm["url"]] = qm["local"]
+                q_imgs_norm = []
+                for q_img in q.get("images") or []:
+                    if isinstance(q_img, str):
+                        q_url = q_img
+                        q_entry: dict[str, Any] = {"type": "image", "url": q_url}
+                    elif isinstance(q_img, dict):
+                        q_url = q_img.get("url") or ""
+                        q_entry = dict(q_img)
+                    else:
+                        continue
+                    if not q_url or q_url.startswith("blob:"):
+                        continue
+                    if q_url in existing_q_map and not q_entry.get("local"):
+                        q_entry["local"] = existing_q_map[q_url]
+                    q_imgs_norm.append(q_entry)
+                q["images"] = q_imgs_norm
+                if q.get("created_at"):
+                    q_iso = normalize_time(str(q["created_at"]), warn_context=f"{pid}.quoted")
+                    if q_iso:
+                        q["created_at"] = q_iso
+                q_text = (q.get("text") or "").strip()
+                if q_text.endswith(("...", "…", "展开")):
+                    print(f"[WARN] Post {pid} quoted.text may be truncated: {q_text[-30:]!r}", file=sys.stderr)
+                norm_post["quoted"] = q
             if raw_post.get("link_card"):
                 norm_post["link_card"] = raw_post["link_card"]
             if raw_post.get("link_cards"):

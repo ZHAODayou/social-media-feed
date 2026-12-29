@@ -6,12 +6,16 @@ from __future__ import annotations
 import hashlib
 import json
 import mimetypes
+import re
 import sys
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlparse
 from urllib.request import Request, urlopen
+
+CST = timezone(timedelta(hours=8))
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
@@ -89,12 +93,120 @@ def download_image(url: str, platform: str, subdir: str) -> str | None:
         return None
 
 
+def enrich_x_posts(posts: list[dict[str, Any]]) -> int:
+    """Backfill missing media, quoted tweet, or created_at for recent X posts via api.fxtwitter.com."""
+    cutoff = datetime.now(timezone.utc) - timedelta(days=3)
+    enriched = 0
+    for post in posts:
+        if post.get("platform") != "x":
+            continue
+        url = post.get("url") or ""
+        m = re.match(r"^https?://(?:x|twitter)\.com/([^/]+)/status/(\d+)", url)
+        if not m:
+            continue
+        has_media = bool(post.get("media"))
+        has_time = bool(post.get("created_at"))
+        has_quoted = bool(post.get("quoted"))
+        if has_media and has_time and has_quoted:
+            continue
+
+        # Only query recent posts (<= 3 days) or posts missing created_at
+        is_recent = not has_time
+        if has_time:
+            try:
+                dt = datetime.fromisoformat(str(post["created_at"]).replace("Z", "+00:00"))
+                if dt.tzinfo is None:
+                    dt = dt.replace(tzinfo=CST)
+                is_recent = dt >= cutoff
+            except ValueError:
+                is_recent = True
+        if not is_recent:
+            continue
+
+        user, status_id = m.group(1), m.group(2)
+        api_url = f"https://api.fxtwitter.com/{user}/status/{status_id}"
+        req = Request(api_url, headers={"User-Agent": USER_AGENT, "Accept": "application/json"})
+        try:
+            with urlopen(req, timeout=10) as resp:
+                data = json.loads(resp.read().decode("utf-8"))
+        except (HTTPError, URLError, TimeoutError, OSError, json.JSONDecodeError) as exc:
+            print(f"  [WARN] fxtwitter lookup failed for {post.get('id')}: {exc}", file=sys.stderr)
+            continue
+
+        tweet = data.get("tweet")
+        if not isinstance(tweet, dict):
+            continue
+
+        changed = False
+        if not has_time and tweet.get("created_timestamp"):
+            post["created_at"] = datetime.fromtimestamp(
+                int(tweet["created_timestamp"]), tz=CST
+            ).isoformat()
+            changed = True
+
+        if not has_media:
+            media_obj = tweet.get("media") or {}
+            new_media: list[dict[str, Any]] = []
+            for photo in media_obj.get("photos") or []:
+                if isinstance(photo, dict) and photo.get("url"):
+                    new_media.append({
+                        "type": "image",
+                        "url": photo["url"],
+                        "alt": photo.get("altText") or post.get("title") or "",
+                    })
+            for video in media_obj.get("videos") or []:
+                if isinstance(video, dict) and video.get("thumbnail_url"):
+                    new_media.append({
+                        "type": "image",
+                        "url": video["thumbnail_url"],
+                        "alt": "视频封面",
+                    })
+            if new_media:
+                post["media"] = new_media
+                changed = True
+
+        if not has_quoted and isinstance(tweet.get("quote"), dict):
+            qt = tweet["quote"]
+            q_author = qt.get("author") or {}
+            q_entry: dict[str, Any] = {
+                "author_name": q_author.get("name") or "",
+                "author_handle": f"@{q_author['screen_name']}" if q_author.get("screen_name") else "",
+                "url": qt.get("url") or "",
+                "text": qt.get("text") or "",
+            }
+            if qt.get("created_timestamp"):
+                q_entry["created_at"] = datetime.fromtimestamp(
+                    int(qt["created_timestamp"]), tz=CST
+                ).isoformat()
+            q_imgs = []
+            q_media = qt.get("media") or {}
+            for photo in q_media.get("photos") or []:
+                if isinstance(photo, dict) and photo.get("url"):
+                    q_imgs.append({"type": "image", "url": photo["url"]})
+            for video in q_media.get("videos") or []:
+                if isinstance(video, dict) and video.get("thumbnail_url"):
+                    q_imgs.append({"type": "image", "url": video["thumbnail_url"]})
+            if q_imgs:
+                q_entry["images"] = q_imgs
+            if q_entry["text"]:
+                post["quoted"] = q_entry
+                changed = True
+
+        if changed:
+            enriched += 1
+
+    return enriched
+
+
 def mirror_posts() -> None:
     if not POSTS_PATH.exists():
         print("No data/posts.json found.")
         return
 
     posts: list[dict[str, Any]] = json.loads(POSTS_PATH.read_text(encoding="utf-8"))
+    x_enriched = enrich_x_posts(posts)
+    if x_enriched:
+        print(f"Enriched {x_enriched} X post(s) via fxtwitter.")
     downloaded = 0
     failed = 0
     skipped = 0

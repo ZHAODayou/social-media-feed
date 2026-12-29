@@ -78,9 +78,19 @@ def build_rss_html(post: dict[str, Any], base_url: str) -> str:
         q_name = html.escape(quoted.get("author_name") or "")
         q_handle = html.escape(quoted.get("author_handle") or "")
         q_text = html.escape(quoted.get("text") or "").replace("\n", "<br>")
+        q_imgs_html = []
+        for q_item in quoted.get("images") or []:
+            q_src = q_item if isinstance(q_item, str) else (q_item.get("local") or q_item.get("url") or "")
+            if not q_src:
+                continue
+            if not q_src.startswith(("http://", "https://")) and base_url and "<YOUR_" not in base_url:
+                q_src = urljoin(base_url.rstrip("/") + "/", q_src.lstrip("./"))
+            q_imgs_html.append(
+                f'<p><img src="{html.escape(q_src)}" alt="" style="max-width:100%;border-radius:8px;" /></p>'
+            )
         parts.append(
             f'<blockquote style="border-left:3px solid #ccc;padding-left:10px;color:#555;">'
-            f"<strong>{q_name}</strong> {q_handle}<br>{q_text}</blockquote>"
+            f"<strong>{q_name}</strong> {q_handle}<br>{q_text}{''.join(q_imgs_html)}</blockquote>"
         )
 
     origin = post.get("url") or ""
