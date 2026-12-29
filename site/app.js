@@ -216,7 +216,7 @@
                 <a class="author-link" href="${escapeHtml(a.profile_url || post.url || "#")}" target="_blank" rel="noopener noreferrer">${escapeHtml(a.name || "微博用户")}</a>
                 ${a.verified ? '<span class="weibo-v" title="认证">V</span>' : ""}
               </div>
-              <div class="weibo-meta">${escapeHtml(formatTime(post.created_at))}${post.source ? ` · 来自 ${escapeHtml(post.source)}` : ""}</div>
+              <div class="weibo-meta">${[formatTime(post.created_at), post.source ? `来自 ${post.source}` : ""].filter(Boolean).map(escapeHtml).join(" · ")}</div>
             </div>
           </div>
           <div style="display:flex;align-items:center;gap:6px;">
@@ -319,7 +319,7 @@
         <div class="ig-body">
           <p class="ig-likes">${formatCount(m.likes)} 次赞</p>
           ${imgs.length ? `<p class="ig-caption"><strong>${escapeHtml(a.name || "")}</strong> ${formatRichText(post.text || "")}</p>` : ""}
-          <div class="ig-time">${escapeHtml(formatTime(post.created_at))} · 评论 ${formatCount(m.comments)}</div>
+          <div class="ig-time">${[formatTime(post.created_at), `评论 ${formatCount(m.comments)}`].filter(Boolean).map(escapeHtml).join(" · ")}</div>
         </div>
       </article>
     `;
@@ -363,7 +363,7 @@
                     : ""
                 }
                 <span class="x-handle">${escapeHtml(a.handle || "")}</span>
-                <span class="x-time">· ${escapeHtml(formatTime(post.created_at))}</span>
+                ${formatTime(post.created_at) ? `<span class="x-time">· ${escapeHtml(formatTime(post.created_at))}</span>` : ""}
               </div>
               <div style="display:flex;align-items:center;gap:6px;">
                 ${renderNewBadge(post)}

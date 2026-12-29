@@ -24,16 +24,16 @@ PLATFORM_LABELS = {
 }
 
 
-def parse_iso_dt(value: str) -> datetime:
+def parse_iso_dt(value: str) -> datetime | None:
     if not value:
-        return datetime.now(timezone.utc)
+        return None
     try:
         dt = datetime.fromisoformat(value.replace("Z", "+00:00"))
         if dt.tzinfo is None:
             dt = dt.replace(tzinfo=timezone.utc)
         return dt
     except ValueError:
-        return datetime.now(timezone.utc)
+        return None
 
 
 def load_json(path: Path, default: Any) -> Any:
@@ -139,7 +139,9 @@ def generate_rss(site_cfg: dict[str, Any], posts: list[dict[str, Any]]) -> str:
 
         ET.SubElement(item, "author").text = f"{author_name} ({platform})"
         ET.SubElement(item, "category").text = platform
-        ET.SubElement(item, "pubDate").text = format_datetime(parse_iso_dt(post.get("created_at", "")))
+        pub_dt = parse_iso_dt(post.get("created_at", ""))
+        if pub_dt is not None:
+            ET.SubElement(item, "pubDate").text = format_datetime(pub_dt)
 
         content_html = build_rss_html(post, base_url)
         ET.SubElement(item, "description").text = content_html
@@ -176,7 +178,8 @@ def prune_old_posts_and_media(
     kept: list[dict[str, Any]] = []
     pruned: list[dict[str, Any]] = []
     for p in posts:
-        if parse_iso_dt(p.get("created_at", "")) >= cutoff:
+        dt = parse_iso_dt(p.get("created_at", ""))
+        if dt is None or dt >= cutoff:
             kept.append(p)
         else:
             pruned.append(p)
@@ -231,10 +234,11 @@ def main() -> None:
         )
         print(f"Pruned {pruned_posts} posts older than {RETENTION_DAYS} days (removed {pruned_media} orphaned media files)")
 
-    # Sort newest first
+    # Sort newest first; posts without original publish time sort to the bottom
+    epoch_min = datetime.min.replace(tzinfo=timezone.utc)
     posts_sorted = sorted(
         posts,
-        key=lambda p: parse_iso_dt(p.get("created_at", "")),
+        key=lambda p: parse_iso_dt(p.get("created_at", "")) or epoch_min,
         reverse=True,
     )
 

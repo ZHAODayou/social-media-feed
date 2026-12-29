@@ -31,56 +31,131 @@ def normalize_xhs_url(url: str) -> str:
     return url
 
 
-def normalize_time(raw: str) -> str:
+MONTH_MAP = {
+    "jan": 1, "january": 1,
+    "feb": 2, "february": 2,
+    "mar": 3, "march": 3,
+    "apr": 4, "april": 4,
+    "may": 5,
+    "jun": 6, "june": 6,
+    "jul": 7, "july": 7,
+    "aug": 8, "august": 8,
+    "sep": 9, "sept": 9, "september": 9,
+    "oct": 10, "october": 10,
+    "nov": 11, "november": 11,
+    "dec": 12, "december": 12,
+}
+
+
+def _year_for_month_day(mo: int, d: int, now: datetime) -> int:
+    try:
+        candidate = datetime(now.year, mo, d, 12, 0, tzinfo=CST)
+    except ValueError:
+        return now.year
+    if candidate > now + timedelta(days=1):
+        return now.year - 1
+    return now.year
+
+
+def normalize_time(raw: str, warn_context: str = "") -> str:
     if not raw:
-        return NOW.isoformat()
+        return ""
     s = raw.strip()
+    if not s or s.lower() in ("null", "none", "n/a", "unknown"):
+        return ""
+
+    # Strip common Chinese prefixes like "编辑于 " / "发布于 "
+    s = re.sub(r"^(?:编辑于|发布于|发表于)\s*", "", s).strip()
+    # Strip trailing IP location / edited suffix (e.g. "04-17 北京", "12-28 上海 已编辑")
+    s = re.sub(r"\s+已编辑$", "", s).strip()
+
     # Already ISO-ish
     if re.match(r"^\d{4}-\d{2}-\d{2}T", s):
         return s
-    # "2026-12-26"
-    m = re.match(r"^(\d{4})-(\d{2})-(\d{2})$", s)
+    # "2026-12-26 19:24" or "2026-12-26 19:24:30" or "2026/12/26 19:24"
+    m = re.match(r"^(\d{4})[-/](\d{1,2})[-/](\d{1,2})\s+(\d{1,2}):(\d{2})(?::(\d{2}))?", s)
+    if m:
+        y, mo, d, h, mi = map(int, m.groups()[:5])
+        sec = int(m.group(6) or 0)
+        return datetime(y, mo, d, h, mi, sec, tzinfo=CST).isoformat()
+    # "26-12-28 09:12" (Weibo 2-digit year)
+    m = re.match(r"^(\d{2})-(\d{1,2})-(\d{1,2})\s+(\d{1,2}):(\d{2})(?::(\d{2}))?", s)
+    if m:
+        y, mo, d, h, mi = map(int, m.groups()[:5])
+        sec = int(m.group(6) or 0)
+        return datetime(2000 + y, mo, d, h, mi, sec, tzinfo=CST).isoformat()
+    # "2026-12-26" or "2026/12/26"
+    m = re.match(r"^(\d{4})[-/](\d{1,2})[-/](\d{1,2})(?:\s|$)", s)
     if m:
         y, mo, d = map(int, m.groups())
         return datetime(y, mo, d, 12, 0, tzinfo=CST).isoformat()
-    # "2026-12-26 19:24"
-    m = re.match(r"^(\d{4})-(\d{2})-(\d{2})\s+(\d{1,2}):(\d{2})$", s)
+    # "26-12-28" (Weibo 2-digit year date only)
+    m = re.match(r"^(\d{2})-(\d{1,2})-(\d{1,2})(?:\s|$)", s)
     if m:
-        y, mo, d, h, mi = map(int, m.groups())
-        return datetime(y, mo, d, h, mi, tzinfo=CST).isoformat()
+        y, mo, d = map(int, m.groups())
+        return datetime(2000 + y, mo, d, 12, 0, tzinfo=CST).isoformat()
     # "4:05 · 2026年12月18日"
     m = re.match(r"^(\d{1,2}):(\d{2})\s*[·•]\s*(\d{4})年(\d{1,2})月(\d{1,2})日", s)
     if m:
         h, mi, y, mo, d = map(int, m.groups())
         return datetime(y, mo, d, h, mi, tzinfo=CST).isoformat()
-    # "2026年12月22日"
-    m = re.match(r"^(\d{4})年(\d{1,2})月(\d{1,2})日", s)
+    # "2026年12月22日 14:30" or "2026年12月22日"
+    m = re.match(r"^(\d{4})年(\d{1,2})月(\d{1,2})日(?:\s+(\d{1,2}):(\d{2}))?", s)
     if m:
-        y, mo, d = map(int, m.groups())
-        return datetime(y, mo, d, 12, 0, tzinfo=CST).isoformat()
-    # "12月25日"
-    m = re.match(r"^(\d{1,2})月(\d{1,2})日$", s)
+        y, mo, d = map(int, m.groups()[:3])
+        h = int(m.group(4) or 12)
+        mi = int(m.group(5) or 0)
+        return datetime(y, mo, d, h, mi, tzinfo=CST).isoformat()
+    # "12月25日 14:30" or "12月25日"
+    m = re.match(r"^(\d{1,2})月(\d{1,2})日(?:\s+(\d{1,2}):(\d{2}))?", s)
     if m:
-        mo, d = map(int, m.groups())
-        return datetime(NOW.year, mo, d, 12, 0, tzinfo=CST).isoformat()
-    # "12-18"
-    m = re.match(r"^(\d{1,2})-(\d{1,2})$", s)
+        mo, d = map(int, m.groups()[:2])
+        h = int(m.group(3) or 12)
+        mi = int(m.group(4) or 0)
+        y = _year_for_month_day(mo, d, NOW)
+        return datetime(y, mo, d, h, mi, tzinfo=CST).isoformat()
+    # "12-18 09:12" or "12-18"
+    m = re.match(r"^(\d{1,2})-(\d{1,2})(?:\s+(\d{1,2}):(\d{2}))?(?:\s|$)", s)
     if m:
-        mo, d = map(int, m.groups())
-        return datetime(NOW.year, mo, d, 12, 0, tzinfo=CST).isoformat()
-    # "4小时" / "4小时前"
-    m = re.match(r"^(\d+)\s*(?:小时|h)", s)
+        mo, d = map(int, m.groups()[:2])
+        h = int(m.group(3) or 12)
+        mi = int(m.group(4) or 0)
+        y = _year_for_month_day(mo, d, NOW)
+        return datetime(y, mo, d, h, mi, tzinfo=CST).isoformat()
+    # "今天 09:15" / "昨天 18:20" / "前天 10:00"
+    m = re.match(r"^(今天|昨天|前天)(?:\s+(\d{1,2}):(\d{2}))?", s)
     if m:
-        return (NOW - timedelta(hours=int(m.group(1)))).isoformat()
+        offset = {"今天": 0, "昨天": 1, "前天": 2}[m.group(1)]
+        target = NOW - timedelta(days=offset)
+        h = int(m.group(2) or target.hour)
+        mi = int(m.group(3) or target.minute)
+        return datetime(target.year, target.month, target.day, h, mi, tzinfo=CST).isoformat()
+    # "刚刚" / "N秒前"
+    if s.startswith("刚刚") or re.match(r"^\d+\s*(?:秒|s)(?:前)?$", s, re.I):
+        return NOW.replace(microsecond=0).isoformat()
+    # "4小时" / "4小时前" / "4h"
+    m = re.match(r"^(\d+)\s*(?:小时|h(?:ours?|rs?)?)(?:前|\s+ago)?", s, re.I)
+    if m:
+        return (NOW - timedelta(hours=int(m.group(1)))).replace(microsecond=0).isoformat()
     # "15分钟" / "15m"
-    m = re.match(r"^(\d+)\s*(?:分钟|m)", s)
+    m = re.match(r"^(\d+)\s*(?:分钟|min(?:utes?|s?)?|m)(?:前|\s+ago)?$", s, re.I)
     if m:
-        return (NOW - timedelta(minutes=int(m.group(1)))).isoformat()
+        return (NOW - timedelta(minutes=int(m.group(1)))).replace(microsecond=0).isoformat()
     # "2天" / "2d"
-    m = re.match(r"^(\d+)\s*(?:天|d)", s)
+    m = re.match(r"^(\d+)\s*(?:天|d(?:ays?)?)(?:前|\s+ago)?", s, re.I)
     if m:
-        return (NOW - timedelta(days=int(m.group(1)))).isoformat()
-    return NOW.isoformat()
+        return (NOW - timedelta(days=int(m.group(1)))).replace(microsecond=0).isoformat()
+    # English month names: "December 28, 2026" / "Dec 28"
+    m = re.match(r"^([A-Za-z]+)\s+(\d{1,2})(?:,\s*(\d{4}))?", s)
+    if m and m.group(1).lower() in MONTH_MAP:
+        mo = MONTH_MAP[m.group(1).lower()]
+        d = int(m.group(2))
+        y = int(m.group(3)) if m.group(3) else _year_for_month_day(mo, d, NOW)
+        return datetime(y, mo, d, 12, 0, tzinfo=CST).isoformat()
+
+    ctx = f" ({warn_context})" if warn_context else ""
+    print(f"[WARN] Unrecognized created_at{ctx}: {raw!r} — leaving empty instead of scraping time.", file=sys.stderr)
+    return ""
 
 
 def merge_batch(batch_path: Path) -> None:
@@ -151,15 +226,20 @@ def merge_batch(batch_path: Path) -> None:
                     entry["local"] = existing_media_map[img_url]
                 media.append(entry)
 
-            created_iso = normalize_time(str(raw_post.get("created_at") or ""))
-            try:
-                created_dt = datetime.fromisoformat(created_iso.replace("Z", "+00:00"))
-                if created_dt.tzinfo is None:
-                    created_dt = created_dt.replace(tzinfo=CST)
-                if created_dt < NOW - timedelta(days=RETENTION_DAYS):
-                    continue
-            except ValueError:
-                pass
+            created_iso = normalize_time(str(raw_post.get("created_at") or ""), warn_context=pid)
+            if not created_iso and existing and existing.get("created_at"):
+                created_iso = existing["created_at"]
+            if not created_iso:
+                print(f"[WARN] Post {pid} has no original publish time (created_at left empty).", file=sys.stderr)
+            else:
+                try:
+                    created_dt = datetime.fromisoformat(created_iso.replace("Z", "+00:00"))
+                    if created_dt.tzinfo is None:
+                        created_dt = created_dt.replace(tzinfo=CST)
+                    if created_dt < NOW - timedelta(days=RETENTION_DAYS):
+                        continue
+                except ValueError:
+                    pass
 
             norm_post: dict[str, Any] = {
                 "id": pid,
