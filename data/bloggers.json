@@ -208,16 +208,6 @@
       "enabled": true
     },
     {
-      "id": "ig-premierleague",
-      "platform": "instagram",
-      "name": "Premier League",
-      "handle": "@premierleague",
-      "profile_url": "https://www.instagram.com/premierleague/",
-      "avatar": "",
-      "verified": true,
-      "enabled": true
-    },
-    {
       "id": "ig-hikari_kabashima",
       "platform": "instagram",
       "name": "hikari_kabashima",
