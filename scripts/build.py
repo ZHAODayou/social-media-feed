@@ -204,6 +204,13 @@ def prune_old_posts_and_media(
                 val = item.get("local") or ""
                 if val.startswith("assets/media/"):
                     referenced.add((SITE_DIR / val).resolve())
+        quoted = p.get("quoted")
+        if isinstance(quoted, dict):
+            for item in quoted.get("images") or []:
+                if isinstance(item, dict):
+                    val = item.get("local") or ""
+                    if val.startswith("assets/media/"):
+                        referenced.add((SITE_DIR / val).resolve())
 
     pruned_media = 0
     media_root = SITE_DIR / "assets" / "media"

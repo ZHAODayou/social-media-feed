@@ -628,97 +628,6 @@
     }
   },
   {
-    "id": "x-2135205434369941740",
-    "platform": "x",
-    "author": {
-      "id": "x-AppleMusic",
-      "name": "Apple Music",
-      "handle": "@AppleMusic",
-      "avatar": "assets/media/x/avatars/dc3f6ba234b5e6bd.jpg",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2112922715552448513/Wcyw-Tep_400x400.jpg",
-      "profile_url": "https://x.com/AppleMusic",
-      "verified": true,
-      "avatar_local": "assets/media/x/avatars/dc3f6ba234b5e6bd.jpg"
-    },
-    "created_at": "2026-12-22T12:00:00+08:00",
-    "source": "",
-    "location": "",
-    "title": "",
-    "text": "“The Distance”\nA true story, inspired by JAŸ-Z.\nNarrated by Rumi Carter.\nShot where it all began.\nDirected by Melina Matsoukas.\n\nWatch JAŸ-Z at the Apple Music Super Bowl Halftime Show, February 14. #AppleMusicHalftime @sc",
-    "tags": [],
-    "media": [],
-    "url": "https://x.com/AppleMusic/status/2135205434369941740",
-    "metrics": {
-      "likes": 6325,
-      "comments": 135,
-      "reposts": 2365,
-      "bookmarks": 947
-    }
-  },
-  {
-    "id": "x-2135012600551444837",
-    "platform": "x",
-    "author": {
-      "id": "x-AppleMusic",
-      "name": "Apple Music",
-      "handle": "@AppleMusic",
-      "avatar": "assets/media/x/avatars/dc3f6ba234b5e6bd.jpg",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2112922715552448513/Wcyw-Tep_400x400.jpg",
-      "profile_url": "https://x.com/AppleMusic",
-      "verified": true,
-      "avatar_local": "assets/media/x/avatars/dc3f6ba234b5e6bd.jpg"
-    },
-    "created_at": "2026-12-21T12:00:00+08:00",
-    "source": "",
-    "location": "",
-    "title": "",
-    "text": "Soundtrack your holiday with @DeltaGoodrem’s festive originals and classic covers 🎄 Christmas with Delta (Live at Apple Music Hall) is out now, only on Apple Music. apple.co/DeltaXmas",
-    "tags": [],
-    "media": [
-      {
-        "type": "image",
-        "url": "https://pbs.twimg.com/media/HaEWpPnaQAAYPGo?format=jpg&name=large",
-        "alt": "",
-        "local": "assets/media/x/images/427785e4c1f5a001.jpg"
-      }
-    ],
-    "url": "https://x.com/AppleMusic/status/2135012600551444837",
-    "metrics": {
-      "likes": 145,
-      "comments": 25,
-      "reposts": 31,
-      "bookmarks": 7
-    }
-  },
-  {
-    "id": "x-2133654785769578635",
-    "platform": "x",
-    "author": {
-      "id": "x-AppleMusic",
-      "name": "Apple Music",
-      "handle": "@AppleMusic",
-      "avatar": "assets/media/x/avatars/dc3f6ba234b5e6bd.jpg",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2112922715552448513/Wcyw-Tep_400x400.jpg",
-      "profile_url": "https://x.com/AppleMusic",
-      "verified": true,
-      "avatar_local": "assets/media/x/avatars/dc3f6ba234b5e6bd.jpg"
-    },
-    "created_at": "2026-12-18T04:05:00+08:00",
-    "source": "",
-    "location": "",
-    "title": "",
-    "text": "Of all the albums released this year, which one are you still playing on repeat?",
-    "tags": [],
-    "media": [],
-    "url": "https://x.com/AppleMusic/status/2133654785769578635",
-    "metrics": {
-      "likes": 3635,
-      "comments": 1835,
-      "reposts": 853,
-      "bookmarks": 266
-    }
-  },
-  {
     "id": "x-2136778658283217137",
     "platform": "x",
     "author": {
@@ -3377,10 +3286,18 @@
     },
     "quoted": {
       "author_name": "央视新闻",
-      "author_url": "https://weibo.com/n/央视新闻",
-      "url": "",
-      "created_at": "",
-      "text": "【#特朗普称对古巴军事行动目标已达成#】当地时间28日，美国总统特朗普在社交媒体上称，美国在古巴的军事行动目标已达成。"
+      "author_url": "https://weibo.com/u/2656274875",
+      "url": "https://weibo.com/2656274875/Ry8KouPwP",
+      "created_at": "2026-12-29T07:45:00+08:00",
+      "text": "【#特朗普称对古巴军事行动目标已达成#】#美国打击古巴##特朗普公开威胁古巴# 当地时间28日，美国总统特朗普在发布会上称，美国对古巴军事行动的目标已达成，所有目标建筑被摧毁。他同时表示，如果古巴对美国进行回击，古巴将遭遇“前所未见的武力”。美方已做好准备，随时可以行动。特朗普还称，美国国务卿鲁比奥在28日或29日安排了一些“可能会举行的会谈，至少是电话会谈”，会谈对象是古巴方面的高层人物。",
+      "images": [
+        {
+          "type": "image",
+          "url": "https://wx2.sinaimg.cn/orj480/002TLsr9ly1ikhe600kkmj61ib0uk4qp02.jpg",
+          "alt": "央视新闻视频封面",
+          "local": "assets/media/weibo/images/0e06c98619643b55.jpg"
+        }
+      ]
     }
   },
   {
@@ -3411,10 +3328,10 @@
     },
     "quoted": {
       "author_name": "张泰苏",
-      "author_url": "https://weibo.com/n/张泰苏",
-      "url": "",
-      "created_at": "",
-      "text": "对于美国在古巴的这轮操作，可以有如下几层解释..."
+      "author_url": "https://weibo.com/u/3912468185",
+      "url": "https://weibo.com/3912468185/Ry5h5o9oA",
+      "created_at": "2026-12-28T22:55:00+08:00",
+      "text": "对于美国在古巴的这轮操作，可以有如下几层解释：第一，考虑到军用无人机在伊朗和乌克兰所展现的巨大战术甚至战略价值，确实不能排除古巴真的在开发它，而美国也真的想炸掉相应设施的可能性。第二，话虽如此，考虑到特朗普政府这大半年以来对古巴政府的不停施压，它明显是真的希望古巴政权垮台的。这次的攻击（目前看来只是比较有限的攻击）只是这一方针的进一步推进。直接斩首似乎有点难度，否则白宫估计早就做了，但不排除之后会动手。第三，特朗普明显真的奉行某种门罗主义，坚信美洲（尤其是亚马逊雨林以北这一带）必须全部是美国的势力范围。既然如此，越是在中东陷入泥潭，在自家门口以武力震慑邻国的动力反而会越强。第四，这次事件也是白宫在联邦政府内进一步主张自己的军事行动权力的手段之一。下周民主党就将接手国会，白宫与国会之间就这一权力的归属必将有一番较力。选在这个节骨眼上炸古巴，未尝不是一种对内的示威。共和党在中期选举中大败亏输，特朗普所面临的政治界权压力即将大幅提升。以他一贯的做法，妥协之前肯定要先漫天要价。"
     }
   },
   {
@@ -3462,13 +3379,20 @@
     "title": "",
     "text": "现在我的数字人手部和眼睛都做得很好。感觉只要在互联网上留下足够多的信息，任何人都可以被高清数字修复",
     "tags": [],
-    "media": [],
+    "media": [
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2137423686299004928/img/PoLTzbywyat5pnKj.jpg",
+        "alt": "视频封面",
+        "local": "assets/media/x/images/d8b0ae9b9395e410.jpg"
+      }
+    ],
     "url": "https://x.com/turingou/status/2137423843669299414",
     "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "reposts": 0,
-      "bookmarks": 0
+      "likes": 434,
+      "comments": 34,
+      "reposts": 34,
+      "bookmarks": 269
     }
   },
   {
@@ -3543,13 +3467,20 @@
     "title": "",
     "text": "TFSource News! Mecha Invasion, Fans Toys, Site Restock, Winter Sale and More! news.tfw2005.com/2026/12/28/tfsource-news-mecha-invasion-fans-toys-site-restock-winter-sale-and-more-581195",
     "tags": [],
-    "media": [],
+    "media": [
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HapXJG0bkAAzWq0.jpg?name=orig",
+        "alt": "TFSource News banner",
+        "local": "assets/media/x/images/6d4c1d7e19fd868b.jpg"
+      }
+    ],
     "url": "https://x.com/tfw2005/status/2137616789639180668",
     "metrics": {
-      "likes": 0,
+      "likes": 11,
       "comments": 0,
-      "reposts": 0,
-      "bookmarks": 0
+      "reposts": 1,
+      "bookmarks": 2
     }
   },
   {
@@ -3572,60 +3503,6 @@
     "tags": [],
     "media": [],
     "url": "https://x.com/tfw2005/status/2137583027266150597",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "reposts": 0,
-      "bookmarks": 0
-    }
-  },
-  {
-    "id": "x-2137670093626921220",
-    "platform": "x",
-    "author": {
-      "id": "x-AppleMusic",
-      "name": "Apple Music",
-      "handle": "@AppleMusic",
-      "avatar": "",
-      "avatar_url": "",
-      "profile_url": "https://x.com/AppleMusic",
-      "verified": true
-    },
-    "created_at": "2026-12-28T22:00:40.000Z",
-    "source": "",
-    "location": "",
-    "title": "",
-    "text": "12月里，哪张专辑的发行最让你印象深刻？",
-    "tags": [],
-    "media": [],
-    "url": "https://x.com/AppleMusic/status/2137670093626921220",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "reposts": 0,
-      "bookmarks": 0
-    }
-  },
-  {
-    "id": "x-2137641907966841334",
-    "platform": "x",
-    "author": {
-      "id": "x-AppleMusic",
-      "name": "Apple Music",
-      "handle": "@AppleMusic",
-      "avatar": "",
-      "avatar_url": "",
-      "profile_url": "https://x.com/AppleMusic",
-      "verified": true
-    },
-    "created_at": "2026-12-28T20:08:40.000Z",
-    "source": "",
-    "location": "",
-    "title": "",
-    "text": "除夕夜就要到了。以下是观看 NYE 2027：Soulection 直播的方法。apple.co/NYE-27",
-    "tags": [],
-    "media": [],
-    "url": "https://x.com/AppleMusic/status/2137641907966841334",
     "metrics": {
       "likes": 0,
       "comments": 0,

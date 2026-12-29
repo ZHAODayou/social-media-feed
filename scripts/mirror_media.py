@@ -141,6 +141,30 @@ def mirror_posts() -> None:
             else:
                 failed += 1
 
+        # Mirror quoted post images (e.g. Weibo repost original images / video cover)
+        quoted = post.get("quoted")
+        if isinstance(quoted, dict):
+            q_imgs = quoted.get("images") or []
+            for idx, q_item in enumerate(q_imgs):
+                if isinstance(q_item, str):
+                    q_item = {"type": "image", "url": q_item}
+                    q_imgs[idx] = q_item
+                if not isinstance(q_item, dict):
+                    continue
+                remote_url = q_item.get("url") or ""
+                if not remote_url.startswith(("http://", "https://")):
+                    continue
+                local_existing = q_item.get("local") or ""
+                if local_existing and (ROOT / "site" / local_existing).exists():
+                    skipped += 1
+                    continue
+                local_path = download_image(remote_url, platform, "images")
+                if local_path:
+                    q_item["local"] = local_path
+                    downloaded += 1
+                else:
+                    failed += 1
+
     POSTS_PATH.write_text(
         json.dumps(posts, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
