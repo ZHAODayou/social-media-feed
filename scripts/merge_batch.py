@@ -159,6 +159,19 @@ def normalize_time(raw: str, warn_context: str = "") -> str:
     return ""
 
 
+def clean_ig_caption(text: str) -> str:
+    if not text:
+        return ""
+    s = text.strip()
+    m = re.match(
+        r'^(?:Instagram\s*用户\s*.+?|\d[\d.,KkMm]*\s*likes?,\s*\d[\d.,KkMm]*\s*comments?\s*-\s*.+?)\s*[:：]\s*"([\s\S]*)"\.?\s*$',
+        s,
+    )
+    if m:
+        return m.group(1).strip()
+    return s
+
+
 def merge_batch(batch_path: Path) -> None:
     batch: list[dict[str, Any]] = json.loads(batch_path.read_text(encoding="utf-8"))
     bloggers_cfg = json.loads(BLOGGERS_PATH.read_text(encoding="utf-8"))
@@ -258,7 +271,7 @@ def merge_batch(batch_path: Path) -> None:
                 "source": raw_post.get("source") or "",
                 "location": raw_post.get("location") or "",
                 "title": raw_post.get("title") or "",
-                "text": raw_post.get("text") or "",
+                "text": clean_ig_caption(raw_post.get("text") or "") if platform == "instagram" else (raw_post.get("text") or ""),
                 "tags": raw_post.get("tags") or [],
                 "media": media,
                 "url": normalize_xhs_url(raw_post.get("url") or profile_url) if platform == "xiaohongshu" else (raw_post.get("url") or profile_url),
@@ -307,6 +320,8 @@ def merge_batch(batch_path: Path) -> None:
             if raw_post.get("link_cards"):
                 norm_post["link_cards"] = raw_post["link_cards"]
 
+            if platform == "instagram" and not media:
+                print(f"[WARN] Instagram post {pid} has no media (check carousel Next button or og:image cover).", file=sys.stderr)
             if pid in post_index:
                 updated += 1
             else:
