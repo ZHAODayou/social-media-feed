@@ -11,12 +11,18 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import random
 import subprocess
 import sys
 import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+if hasattr(sys.stderr, "reconfigure"):
+    sys.stderr.reconfigure(encoding="utf-8", errors="replace")
 
 ROOT = Path(__file__).resolve().parent.parent
 TMP_DIR = ROOT / "tmp"
@@ -36,9 +42,13 @@ def log(msg: str) -> None:
 
 def run_step(cmd: list[str]) -> subprocess.CompletedProcess[str]:
     log(f"Running: {' '.join(cmd)}")
+    env = os.environ.copy()
+    env["PYTHONUTF8"] = "1"
+    env["PYTHONIOENCODING"] = "utf-8"
     proc = subprocess.run(
         cmd,
         cwd=str(ROOT),
+        env=env,
         text=True,
         encoding="utf-8",
         errors="replace",
