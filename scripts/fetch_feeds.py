@@ -426,12 +426,17 @@ def scrape_x_creator(page: Page, blogger: dict[str, Any], known: set[str]) -> tu
 
 
 def launch_context(playwright: Any, profile_dir: Path, headless: bool) -> BrowserContext:
+    args = ["--disable-blink-features=AutomationControlled"]
     kwargs: dict[str, Any] = {
         "headless": headless,
-        "viewport": {"width": 1280, "height": 860},
         "ignore_default_args": ["--enable-automation"],
-        "args": ["--disable-blink-features=AutomationControlled"],
+        "args": args,
     }
+    if headless:
+        kwargs["viewport"] = {"width": 1280, "height": 860}
+    else:
+        args.append("--start-maximized")
+        kwargs["no_viewport"] = True
     try:
         return playwright.chromium.launch_persistent_context(
             str(profile_dir), channel="chrome", **kwargs
