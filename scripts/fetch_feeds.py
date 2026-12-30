@@ -1,0 +1,545 @@
+#!/usr/bin/env python3
+"""Incremental Playwright scraper for Weibo, Xiaohongshu, Instagram, and X.
+
+Uses a persistent Chromium profile so login sessions survive across runs and
+background scheduled automations can run without an open Antigravity Hub window.
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import sys
+from pathlib import Path
+from typing import Any
+from urllib.parse import parse_qs, unquote, urlparse
+
+from playwright.sync_api import BrowserContext, Page, TimeoutError as PlaywrightTimeout, sync_playwright
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA_DIR = ROOT / "data"
+BLOGGERS_PATH = DATA_DIR / "bloggers.json"
+POSTS_PATH = DATA_DIR / "posts.json"
+SEEN_PATH = DATA_DIR / "seen_ids.json"
+DEFAULT_PROFILE_DIR = Path.home() / ".social_media_playwright_profile"
+
+
+def load_known_ids() -> tuple[list[dict[str, Any]], dict[str, set[str]]]:
+    bloggers = json.loads(BLOGGERS_PATH.read_text(encoding="utf-8")).get("bloggers", [])
+    posts = json.loads(POSTS_PATH.read_text(encoding="utf-8")) if POSTS_PATH.exists() else []
+    seen = json.loads(SEEN_PATH.read_text(encoding="utf-8")) if SEEN_PATH.exists() else {}
+
+    known: dict[str, set[str]] = {}
+    for p in posts:
+        aid = (p.get("author") or {}).get("id")
+        pid = p.get("id")
+        if aid and pid:
+            known.setdefault(aid, set()).add(pid)
+    for aid, pids in seen.items():
+        for pid in pids:
+            known.setdefault(aid, set()).add(pid)
+    return bloggers, known
+
+
+def is_login_or_captcha(url: str, title: str = "", body_hint: str = "") -> bool:
+    u = url.lower()
+    t = (title or "").lower()
+    if any(k in u for k in ("passport.weibo.com", "/accounts/login", "/i/flow/login", "/login")):
+        return True
+    if any(k in t for k in ("captcha", "verify", "安全验证", "人机验证")):
+        return True
+    return False
+
+
+def scrape_weibo_creator(page: Page, blogger: dict[str, Any], known: set[str]) -> tuple[list[dict[str, Any]], str | None]:
+    profile_url = blogger["profile_url"]
+    uid_match = re.search(r"/u/(\d+)", profile_url)
+    uid = uid_match.group(1) if uid_match else ""
+
+    page.goto(profile_url, wait_until="domcontentloaded", timeout=30000)
+    page.wait_for_timeout(2500)
+    if is_login_or_captcha(page.url, page.title()):
+        return [], f"Blocked/login required at {page.url}"
+
+    # Find top post links matching /<uid>/<mid>
+    cards = page.locator("article, div[class*='Feed_body'], div[class*='wbpro-scroller-item']")
+    card_count = cards.count()
+    candidates: list[tuple[str, str]] = []
+    seen_mids: set[str] = set()
+
+    for i in range(min(card_count, 10)):
+        card = cards.nth(i)
+        card_text = (card.text_content() or "")
+        if "置顶" in card_text[:60]:
+            continue
+        links = card.locator(f"a[href*='/{uid}/']" if uid else "a[href*='weibo.com/']")
+        for j in range(links.count()):
+            href = links.nth(j).get_attribute("href") or ""
+            m = re.search(r"(?:weibo\.com)?/(\d+)/([A-Za-z0-9]{6,})(?:\?|$)", href)
+            if not m:
+                continue
+            post_uid, mid = m.group(1), m.group(2)
+            if mid in seen_mids:
+                continue
+            seen_mids.add(mid)
+            full_url = f"https://weibo.com/{post_uid}/{mid}"
+            candidates.append((f"weibo-{mid}", full_url))
+            break
+        if len(candidates) >= 3:
+            break
+
+    # Fallback: scan all links on page if card selector missed
+    if not candidates:
+        all_links = page.locator(f"a[href*='/{uid}/']" if uid else "a[href*='weibo.com/']")
+        for j in range(min(all_links.count(), 40)):
+            href = all_links.nth(j).get_attribute("href") or ""
+            m = re.search(r"(?:weibo\.com)?/(\d+)/([A-Za-z0-9]{6,})(?:\?|$)", href)
+            if not m:
+                continue
+            post_uid, mid = m.group(1), m.group(2)
+            if mid in seen_mids:
+                continue
+            seen_mids.add(mid)
+            full_url = f"https://weibo.com/{post_uid}/{mid}"
+            candidates.append((f"weibo-{mid}", full_url))
+            if len(candidates) >= 3:
+                break
+
+    new_posts: list[dict[str, Any]] = []
+    for pid, post_url in candidates:
+        if pid in known:
+            continue
+        page.goto(post_url, wait_until="domcontentloaded", timeout=30000)
+        page.wait_for_timeout(2000)
+        if is_login_or_captcha(page.url, page.title()):
+            return new_posts, f"Blocked/login required at {page.url}"
+
+        # Expand truncated text if button exists
+        expand_btns = page.locator("span:has-text('展开'), a:has-text('展开')")
+        for k in range(min(expand_btns.count(), 3)):
+            try:
+                if expand_btns.nth(k).is_visible():
+                    expand_btns.nth(k).click(timeout=1500)
+                    page.wait_for_timeout(500)
+            except Exception:
+                pass
+
+        # Timestamp from permalink or head-info time link
+        created_at = ""
+        time_el = page.locator("a[class*='head-info_time'], a[href*='/" + pid.replace("weibo-", "") + "']").first
+        if time_el.count() > 0:
+            created_at = (time_el.get_attribute("title") or time_el.text_content() or "").strip()
+
+        # Main text
+        text = ""
+        text_el = page.locator("div[class*='detail_wbtext'], div[class*='wbpro-feed-content']").first
+        if text_el.count() > 0:
+            text = (text_el.text_content() or "").strip()
+
+        # Images (exclude avatars/emojis)
+        image_urls: list[str] = []
+        imgs = page.locator("img[src*='sinaimg.cn']")
+        for k in range(imgs.count()):
+            src = imgs.nth(k).get_attribute("src") or ""
+            if not src or any(x in src for x in ("face", "emoticon", "timeline_card_small", "crop.", "/50/", "/180/")):
+                continue
+            if "orj360" in src or "mw690" in src or "mw2000" in src or "wx" in src:
+                if src not in image_urls:
+                    image_urls.append(src)
+
+        # External link card (sinaurl?u=...)
+        link_card = None
+        ext_links = page.locator("a[href*='sinaurl?u='], a[href*='t.cn/']")
+        for k in range(ext_links.count()):
+            href = ext_links.nth(k).get_attribute("href") or ""
+            if "sinaurl?u=" in href:
+                qs = parse_qs(urlparse(href).query)
+                target = unquote((qs.get("u") or [""])[0])
+                if target:
+                    link_card = {
+                        "title": (ext_links.nth(k).text_content() or target).strip(),
+                        "summary": "",
+                        "url": target,
+                        "domain": urlparse(target).netloc,
+                    }
+                    break
+
+        post_obj: dict[str, Any] = {
+            "id": pid,
+            "url": post_url,
+            "created_at": created_at,
+            "text": text,
+            "image_urls": image_urls,
+        }
+        if link_card:
+            post_obj["link_card"] = link_card
+        new_posts.append(post_obj)
+
+    return new_posts, None
+
+
+def scrape_xhs_creator(page: Page, blogger: dict[str, Any], known: set[str]) -> tuple[list[dict[str, Any]], str | None]:
+    profile_url = blogger["profile_url"]
+    page.goto(profile_url, wait_until="domcontentloaded", timeout=30000)
+    page.wait_for_timeout(2000)
+    if is_login_or_captcha(page.url, page.title()):
+        return [], f"Blocked/login required at {page.url}"
+
+    links = page.locator("a[href*='/user/profile/']")
+    candidates: list[tuple[str, str]] = []
+    seen_notes: set[str] = set()
+
+    for i in range(links.count()):
+        el = links.nth(i)
+        href = el.get_attribute("href") or ""
+        m = re.search(r"/user/profile/[^/]+/([a-f0-9]+)(\?.*)?$", href)
+        if not m:
+            continue
+        note_id = m.group(1)
+        if note_id in seen_notes:
+            continue
+        # Check if parent card is pinned
+        try:
+            parent_text = el.locator("xpath=ancestor::section[1]").text_content() or ""
+            if "置顶" in parent_text[:40]:
+                continue
+        except Exception:
+            pass
+        seen_notes.add(note_id)
+        query = m.group(2) or ""
+        query = re.sub(r"xsec_source=pc_user\b", "xsec_source=app_share", query)
+        detail_url = f"https://www.xiaohongshu.com/explore/{note_id}{query}"
+        candidates.append((f"xhs-{note_id}", detail_url))
+        if len(candidates) >= 3:
+            break
+
+    new_posts: list[dict[str, Any]] = []
+    for pid, detail_url in candidates:
+        if pid in known:
+            continue
+        page.goto(detail_url, wait_until="domcontentloaded", timeout=30000)
+        page.wait_for_timeout(2000)
+        if is_login_or_captcha(page.url, page.title()):
+            return new_posts, f"Blocked/login required at {page.url}"
+
+        title = ""
+        if page.locator("#detail-title").count() > 0:
+            title = (page.locator("#detail-title").first.text_content() or "").strip()
+        desc = ""
+        if page.locator("#detail-desc").count() > 0:
+            desc = (page.locator("#detail-desc").first.text_content() or "").strip()
+
+        created_at = ""
+        date_el = page.locator(".bottom-container .date, .date").first
+        if date_el.count() > 0:
+            created_at = (date_el.text_content() or "").strip()
+
+        image_urls: list[str] = []
+        imgs = page.locator(".swiper-slide img, .media-container img, .note-slider-img")
+        for k in range(imgs.count()):
+            src = imgs.nth(k).get_attribute("src") or ""
+            if src and src.startswith("http") and src not in image_urls:
+                image_urls.append(src)
+        if not image_urls:
+            og_img = page.locator("meta[property='og:image']").first
+            if og_img.count() > 0:
+                c = og_img.get_attribute("content") or ""
+                if c:
+                    image_urls.append(c)
+
+        new_posts.append({
+            "id": pid,
+            "url": detail_url,
+            "created_at": created_at,
+            "title": title,
+            "text": desc,
+            "image_urls": image_urls,
+        })
+
+    return new_posts, None
+
+
+def scrape_ig_creator(page: Page, blogger: dict[str, Any], known: set[str]) -> tuple[list[dict[str, Any]], str | None]:
+    profile_url = blogger["profile_url"]
+    page.goto(profile_url, wait_until="domcontentloaded", timeout=30000)
+    page.wait_for_timeout(2000)
+    if is_login_or_captcha(page.url, page.title()):
+        return [], f"Blocked/login required at {page.url}"
+
+    links = page.locator("main a[href*='/p/'], main a[href*='/reel/']")
+    candidates: list[str] = []
+    seen_codes: set[str] = set()
+
+    for i in range(min(links.count(), 12)):
+        el = links.nth(i)
+        href = el.get_attribute("href") or ""
+        m = re.search(r"/(?:p|reel)/([A-Za-z0-9_-]+)/", href)
+        if not m:
+            continue
+        # Skip pinned posts (pinned icon inside link)
+        if el.locator("svg[aria-label*='Pinned'], svg[aria-label*='置顶']").count() > 0:
+            continue
+        code = m.group(1)
+        if code in seen_codes:
+            continue
+        seen_codes.add(code)
+        candidates.append(code)
+        if len(candidates) >= 3:
+            break
+
+    new_posts: list[dict[str, Any]] = []
+    for code in candidates:
+        pid = f"ig-{code}"
+        if pid in known:
+            continue
+        post_url = f"https://www.instagram.com/p/{code}/"
+        page.goto(post_url, wait_until="domcontentloaded", timeout=30000)
+        page.wait_for_timeout(2000)
+        if is_login_or_captcha(page.url, page.title()):
+            return new_posts, f"Blocked/login required at {page.url}"
+
+        created_at = ""
+        time_el = page.locator("time[datetime]").first
+        if time_el.count() > 0:
+            created_at = (time_el.get_attribute("datetime") or "").strip()
+
+        text = ""
+        og_title = page.locator("meta[property='og:title']").first
+        og_desc = page.locator("meta[property='og:description']").first
+        if og_title.count() > 0:
+            text = (og_title.get_attribute("content") or "").strip()
+        elif og_desc.count() > 0:
+            text = (og_desc.get_attribute("content") or "").strip()
+
+        avatar_url = ""
+        av_el = page.locator("main header img[src*='scontent']").first
+        if av_el.count() > 0:
+            avatar_url = av_el.get_attribute("src") or ""
+
+        image_urls: list[str] = []
+        for _ in range(12):
+            imgs = page.locator("main ul li img[src*='scontent'], article ul li img[src*='scontent']")
+            for k in range(imgs.count()):
+                src = imgs.nth(k).get_attribute("src") or ""
+                if src and src not in image_urls:
+                    image_urls.append(src)
+            next_btn = page.locator("button[aria-label='Next'], button[aria-label='下一步']").first
+            if next_btn.count() > 0 and next_btn.is_visible():
+                try:
+                    next_btn.click(timeout=1500)
+                    page.wait_for_timeout(600)
+                except Exception:
+                    break
+            else:
+                break
+
+        if not image_urls:
+            og_img = page.locator("meta[property='og:image']").first
+            if og_img.count() > 0:
+                c = og_img.get_attribute("content") or ""
+                if c:
+                    image_urls.append(c)
+
+        post_obj: dict[str, Any] = {
+            "id": pid,
+            "url": post_url,
+            "created_at": created_at,
+            "text": text,
+            "image_urls": image_urls,
+        }
+        if avatar_url:
+            post_obj["avatar_url"] = avatar_url
+        new_posts.append(post_obj)
+
+    return new_posts, None
+
+
+def scrape_x_creator(page: Page, blogger: dict[str, Any], known: set[str]) -> tuple[list[dict[str, Any]], str | None]:
+    profile_url = blogger["profile_url"]
+    page.goto(profile_url, wait_until="domcontentloaded", timeout=30000)
+    page.wait_for_timeout(2500)
+    if is_login_or_captcha(page.url, page.title()):
+        return [], f"Blocked/login required at {page.url}"
+
+    tweets = page.locator("article[data-testid='tweet']")
+    new_posts: list[dict[str, Any]] = []
+    checked = 0
+
+    for i in range(min(tweets.count(), 8)):
+        tw = tweets.nth(i)
+        ctx = tw.locator("[data-testid='socialContext']").first
+        if ctx.count() > 0:
+            ctx_text = (ctx.text_content() or "").lower()
+            if "pinned" in ctx_text or "置顶" in ctx_text:
+                continue
+
+        status_link = tw.locator("a[href*='/status/']").first
+        if status_link.count() == 0:
+            continue
+        href = status_link.get_attribute("href") or ""
+        m = re.search(r"/([^/]+)/status/(\d+)", href)
+        if not m:
+            continue
+        checked += 1
+        tid = m.group(2)
+        pid = f"x-{tid}"
+        if pid in known:
+            if checked >= 3:
+                break
+            continue
+
+        post_url = f"https://x.com/{m.group(1)}/status/{tid}"
+        created_at = ""
+        time_el = tw.locator("time[datetime]").first
+        if time_el.count() > 0:
+            created_at = (time_el.get_attribute("datetime") or "").strip()
+
+        text = ""
+        text_el = tw.locator("[data-testid='tweetText']").first
+        if text_el.count() > 0:
+            text = (text_el.text_content() or "").strip()
+
+        image_urls: list[str] = []
+        imgs = tw.locator("img[src*='pbs.twimg.com/media/']")
+        for k in range(imgs.count()):
+            src = imgs.nth(k).get_attribute("src") or ""
+            if src and src not in image_urls:
+                image_urls.append(src)
+        vids = tw.locator("video[poster]")
+        for k in range(vids.count()):
+            poster = vids.nth(k).get_attribute("poster") or ""
+            if poster and poster not in image_urls:
+                image_urls.append(poster)
+
+        new_posts.append({
+            "id": pid,
+            "url": post_url,
+            "created_at": created_at,
+            "text": text,
+            "image_urls": image_urls,
+        })
+        if checked >= 3:
+            break
+
+    return new_posts, None
+
+
+def run_login(profile_dir: Path) -> None:
+    profile_dir.mkdir(parents=True, exist_ok=True)
+    with sync_playwright() as p:
+        ctx = p.chromium.launch_persistent_context(
+            str(profile_dir),
+            headless=False,
+            viewport={"width": 1280, "height": 860},
+        )
+        urls = [
+            "https://weibo.com/",
+            "https://www.xiaohongshu.com/",
+            "https://www.instagram.com/",
+            "https://x.com/",
+        ]
+        for idx, u in enumerate(urls):
+            pg = ctx.pages[0] if idx == 0 and ctx.pages else ctx.new_page()
+            try:
+                pg.goto(u, wait_until="domcontentloaded", timeout=20000)
+            except Exception:
+                pass
+        print("Browser opened. Please log in to any platforms you need, then close the browser window.")
+        try:
+            ctx.pages[0].wait_for_event("close", timeout=0)
+        except Exception:
+            pass
+        ctx.close()
+
+
+def run_fetch(profile_dir: Path, output_path: Path, headless: bool) -> int:
+    profile_dir.mkdir(parents=True, exist_ok=True)
+    bloggers, known = load_known_ids()
+    enabled_bloggers = [b for b in bloggers if b.get("enabled", True)]
+
+    batch: list[dict[str, Any]] = []
+    counts = {"weibo": 0, "xiaohongshu": 0, "instagram": 0, "x": 0}
+    warnings: list[str] = []
+
+    with sync_playwright() as p:
+        ctx: BrowserContext = p.chromium.launch_persistent_context(
+            str(profile_dir),
+            headless=headless,
+            viewport={"width": 1280, "height": 860},
+        )
+        page = ctx.pages[0] if ctx.pages else ctx.new_page()
+
+        for b in enabled_bloggers:
+            bid = b["id"]
+            platform = b["platform"]
+            b_known = known.get(bid, set())
+            try:
+                if platform == "weibo":
+                    posts, err = scrape_weibo_creator(page, b, b_known)
+                elif platform == "xiaohongshu":
+                    posts, err = scrape_xhs_creator(page, b, b_known)
+                elif platform == "instagram":
+                    posts, err = scrape_ig_creator(page, b, b_known)
+                elif platform == "x":
+                    posts, err = scrape_x_creator(page, b, b_known)
+                else:
+                    continue
+            except PlaywrightTimeout:
+                warnings.append(f"{bid}: timeout")
+                continue
+            except Exception as exc:
+                warnings.append(f"{bid}: {exc}")
+                continue
+
+            if err:
+                warnings.append(f"{bid}: {err}")
+            if posts:
+                counts[platform] = counts.get(platform, 0) + len(posts)
+                avatar_url = b.get("avatar_url") or b.get("avatar") or ""
+                for post in posts:
+                    if not avatar_url and post.get("avatar_url"):
+                        avatar_url = post.pop("avatar_url")
+                    else:
+                        post.pop("avatar_url", None)
+                batch.append({
+                    "blogger_id": bid,
+                    "platform": platform,
+                    "display_name": b.get("name") or bid,
+                    "handle": b.get("handle") or "",
+                    "profile_url": b.get("profile_url") or "",
+                    "avatar_url": avatar_url,
+                    "verified": bool(b.get("verified", False)),
+                    "posts": posts,
+                })
+
+        ctx.close()
+
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    output_path.write_text(json.dumps(batch, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    total = sum(counts.values())
+    print(f"微博 {counts['weibo']} / 小红书 {counts['xiaohongshu']} / Instagram {counts['instagram']} / X {counts['x']} (total {total})")
+    if warnings:
+        print("Warnings:", file=sys.stderr)
+        for w in warnings:
+            print(f"  - {w}", file=sys.stderr)
+    return 0
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description="Incremental Playwright feed scraper.")
+    parser.add_argument("--login", action="store_true", help="Open headed browser to log in and save cookies.")
+    parser.add_argument("--headed", action="store_true", help="Run fetch with visible browser window.")
+    parser.add_argument("--profile-dir", type=Path, default=DEFAULT_PROFILE_DIR)
+    parser.add_argument("--output", type=Path, default=ROOT / "tmp" / "latest_batch.json")
+    args = parser.parse_args()
+
+    if args.login:
+        run_login(args.profile_dir)
+        return 0
+    return run_fetch(args.profile_dir, args.output, headless=not args.headed)
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
