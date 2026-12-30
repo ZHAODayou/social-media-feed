@@ -145,15 +145,16 @@ def scrape_weibo_creator(page: Page, blogger: dict[str, Any], known: set[str]) -
         if time_el.count() > 0:
             created_at = (time_el.get_attribute("title") or time_el.text_content() or "").strip()
 
-        # Main text
+        # Main text (strictly scoped to text element, never the outer container with video player)
         text = ""
-        text_el = page.locator("div[class*='detail_wbtext'], div[class*='wbpro-feed-content']").first
+        text_el = page.locator("div[class*='wbpro-feed-ogText'], div[class*='detail_wbtext']").first
         if text_el.count() > 0:
             text = (text_el.text_content() or "").strip()
 
-        # Images (exclude avatars/emojis)
+        # Images & video poster (strictly scoped to wbpro-feed-content, excluding sidebar/avatars/icons)
         image_urls: list[str] = []
-        imgs = page.locator("img[src*='sinaimg.cn']")
+        feed_content = page.locator("div[class*='wbpro-feed-content']").first
+        imgs = (feed_content if feed_content.count() > 0 else page).locator("img[src*='sinaimg.cn']")
         for k in range(imgs.count()):
             src = imgs.nth(k).get_attribute("src") or ""
             if not src or any(x in src for x in ("face", "emoticon", "timeline_card_small", "crop.", "/50/", "/180/")):
