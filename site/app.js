@@ -427,24 +427,32 @@
     const emptyEl = document.getElementById("empty-state");
     feedEl.className = state.layout === "masonry" ? "feed-masonry" : "feed-timeline";
 
+    const parseTs = (iso) => {
+      if (!iso) return -Infinity;
+      const t = new Date(iso).getTime();
+      return Number.isNaN(t) ? -Infinity : t;
+    };
+
     const q = state.query.trim().toLowerCase();
-    const filtered = (data.posts || []).filter((p) => {
-      if (state.platform !== "all" && p.platform !== state.platform) return false;
-      if (state.authorId !== "all" && p.author?.id !== state.authorId) return false;
-      if (q) {
-        const hay = [
-          p.title,
-          p.text,
-          p.author?.name,
-          p.author?.handle,
-          ...(p.tags || []),
-        ]
-          .join(" ")
-          .toLowerCase();
-        if (!hay.includes(q)) return false;
-      }
-      return true;
-    });
+    const filtered = (data.posts || [])
+      .filter((p) => {
+        if (state.platform !== "all" && p.platform !== state.platform) return false;
+        if (state.authorId !== "all" && p.author?.id !== state.authorId) return false;
+        if (q) {
+          const hay = [
+            p.title,
+            p.text,
+            p.author?.name,
+            p.author?.handle,
+            ...(p.tags || []),
+          ]
+            .join(" ")
+            .toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      })
+      .sort((a, b) => parseTs(b.created_at) - parseTs(a.created_at));
 
     if (!filtered.length) {
       feedEl.innerHTML = "";
