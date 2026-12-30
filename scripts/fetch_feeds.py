@@ -425,14 +425,27 @@ def scrape_x_creator(page: Page, blogger: dict[str, Any], known: set[str]) -> tu
     return new_posts, None
 
 
+def launch_context(playwright: Any, profile_dir: Path, headless: bool) -> BrowserContext:
+    kwargs: dict[str, Any] = {
+        "headless": headless,
+        "viewport": {"width": 1280, "height": 860},
+        "ignore_default_args": ["--enable-automation"],
+        "args": ["--disable-blink-features=AutomationControlled"],
+    }
+    try:
+        return playwright.chromium.launch_persistent_context(
+            str(profile_dir), channel="chrome", **kwargs
+        )
+    except Exception:
+        return playwright.chromium.launch_persistent_context(
+            str(profile_dir), **kwargs
+        )
+
+
 def run_login(profile_dir: Path) -> None:
     profile_dir.mkdir(parents=True, exist_ok=True)
     with sync_playwright() as p:
-        ctx = p.chromium.launch_persistent_context(
-            str(profile_dir),
-            headless=False,
-            viewport={"width": 1280, "height": 860},
-        )
+        ctx = launch_context(p, profile_dir, headless=False)
         urls = [
             "https://weibo.com/",
             "https://www.xiaohongshu.com/",
@@ -463,11 +476,7 @@ def run_fetch(profile_dir: Path, output_path: Path, headless: bool) -> int:
     warnings: list[str] = []
 
     with sync_playwright() as p:
-        ctx: BrowserContext = p.chromium.launch_persistent_context(
-            str(profile_dir),
-            headless=headless,
-            viewport={"width": 1280, "height": 860},
-        )
+        ctx: BrowserContext = launch_context(p, profile_dir, headless=headless)
         page = ctx.pages[0] if ctx.pages else ctx.new_page()
 
         for b in enabled_bloggers:
