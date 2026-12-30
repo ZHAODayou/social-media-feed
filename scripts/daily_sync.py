@@ -9,9 +9,12 @@ Runs directly from the scheduled sidecar without spawning an LLM conversation:
 
 from __future__ import annotations
 
+import argparse
 import json
+import random
 import subprocess
 import sys
+import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -53,6 +56,17 @@ def run_step(cmd: list[str]) -> subprocess.CompletedProcess[str]:
 
 
 def main() -> int:
+    parser = argparse.ArgumentParser(description="Zero-token daily social media sync orchestrator.")
+    parser.add_argument("--no-delay", action="store_true", help="Skip the random ±10m (0-1200s) startup delay.")
+    parser.add_argument("--max-delay", type=int, default=1200, help="Max random startup delay in seconds (default: 1200).")
+    args = parser.parse_args()
+
+    if not args.no_delay and args.max_delay > 0:
+        delay = random.randint(0, args.max_delay)
+        run_at = (datetime.now(CST) + timedelta(seconds=delay)).strftime("%H:%M:%S")
+        log(f"Scheduled wakeup: sleeping {delay}s (~{delay / 60:.1f}m), will start at {run_at}")
+        time.sleep(delay)
+
     py = sys.executable
     log("=== Starting zero-token daily sync ===")
 
