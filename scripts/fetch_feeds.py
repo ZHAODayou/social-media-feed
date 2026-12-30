@@ -63,37 +63,42 @@ def scrape_weibo_creator(page: Page, blogger: dict[str, Any], known: set[str]) -
     if is_login_or_captcha(page.url, page.title()):
         return [], f"Blocked/login required at {page.url}"
 
-    # Find top post links matching /<uid>/<mid>
-    cards = page.locator("article, div[class*='Feed_body'], div[class*='wbpro-scroller-item']")
-    card_count = cards.count()
+    # Find top post links matching /<uid>/<mid> (scroll if needed to load >2 posts)
     candidates: list[tuple[str, str]] = []
     seen_mids: set[str] = set()
+    hit_known = False
 
-    for i in range(min(card_count, 25)):
-        card = cards.nth(i)
-        card_text = (card.text_content() or "")
-        if "置顶" in card_text[:60]:
-            continue
-        links = card.locator(f"a[href*='/{uid}/']" if uid else "a[href*='weibo.com/']")
-        hit_known = False
-        for j in range(links.count()):
-            href = links.nth(j).get_attribute("href") or ""
-            m = re.search(r"(?:weibo\.com)?/(\d+)/([A-Za-z0-9]{6,})(?:\?|$)", href)
-            if not m:
+    for _scroll in range(4):
+        cards = page.locator("article, div[class*='Feed_body'], div[class*='wbpro-scroller-item']")
+        card_count = cards.count()
+        for i in range(min(card_count, 30)):
+            card = cards.nth(i)
+            card_text = (card.text_content() or "")
+            if "置顶" in card_text[:60]:
                 continue
-            post_uid, mid = m.group(1), m.group(2)
-            if mid in seen_mids:
-                continue
-            seen_mids.add(mid)
-            pid = f"weibo-{mid}"
-            if pid in known:
-                hit_known = True
+            links = card.locator(f"a[href*='/{uid}/']" if uid else "a[href*='weibo.com/']")
+            for j in range(links.count()):
+                href = links.nth(j).get_attribute("href") or ""
+                m = re.search(r"(?:weibo\.com)?/(\d+)/([A-Za-z0-9]{6,})(?:\?|$)", href)
+                if not m:
+                    continue
+                post_uid, mid = m.group(1), m.group(2)
+                if mid in seen_mids:
+                    continue
+                seen_mids.add(mid)
+                pid = f"weibo-{mid}"
+                if pid in known:
+                    hit_known = True
+                    break
+                full_url = f"https://weibo.com/{post_uid}/{mid}"
+                candidates.append((pid, full_url))
                 break
-            full_url = f"https://weibo.com/{post_uid}/{mid}"
-            candidates.append((pid, full_url))
-            break
+            if hit_known or len(candidates) >= MAX_POSTS_PER_CREATOR:
+                break
         if hit_known or len(candidates) >= MAX_POSTS_PER_CREATOR:
             break
+        page.mouse.wheel(0, 2200)
+        page.wait_for_timeout(1200)
 
     # Fallback: scan all links on page if card selector missed
     if not candidates and not seen_mids:
