@@ -354,16 +354,54 @@ def scrape_xhs_creator(page: Page, blogger: dict[str, Any], known: set[str]) -> 
             created_at = (date_el.text_content() or "").strip()
 
         image_urls: list[str] = []
-        imgs = page.locator(".swiper-slide img, .media-container img, .note-slider-img")
-        for k in range(imgs.count()):
-            src = imgs.nth(k).get_attribute("src") or ""
-            if src and src.startswith("http") and src not in image_urls:
-                image_urls.append(src)
+        note_id = pid.replace("xhs-", "", 1)
+        try:
+            state_imgs = page.evaluate(
+                """(nid) => {
+                    const st = window.__INITIAL_STATE__;
+                    const map = st?.note?.noteDetailMap;
+                    if (!map) return [];
+                    const entry = map[nid] || Object.values(map).find(v => v?.note?.noteId === nid);
+                    const list = entry?.note?.imageList || [];
+                    const out = [];
+                    for (const im of list) {
+                        const dft = (im.infoList || []).find(x => x.imageScene === 'WB_DFT')?.url;
+                        const u = im.urlDefault || dft || im.url || im.urlPre || '';
+                        if (u) out.push(u.replace(/^http:\\/\\//, 'https://'));
+                    }
+                    return out;
+                }""",
+                note_id,
+            )
+            for u in state_imgs or []:
+                if u.startswith("http") and "picasso-static.xiaohongshu.com" not in u and u not in image_urls:
+                    image_urls.append(u)
+        except Exception:
+            pass
+
+        if not image_urls:
+            imgs = page.locator(".swiper-slide img, .media-container img, .note-slider-img")
+            for k in range(imgs.count()):
+                src = imgs.nth(k).get_attribute("src") or ""
+                if src.startswith("//"):
+                    src = "https:" + src
+                if src and src.startswith("http") and "picasso-static.xiaohongshu.com" not in src and src not in image_urls:
+                    image_urls.append(src)
+        if not image_urls:
+            vid = page.locator("video[poster]").first
+            if vid.count() > 0:
+                poster = vid.get_attribute("poster") or ""
+                if poster.startswith("//"):
+                    poster = "https:" + poster
+                if poster.startswith("http") and "picasso-static.xiaohongshu.com" not in poster:
+                    image_urls.append(poster)
         if not image_urls:
             og_img = page.locator("meta[property='og:image']").first
             if og_img.count() > 0:
                 c = og_img.get_attribute("content") or ""
-                if c:
+                if c.startswith("//"):
+                    c = "https:" + c
+                if c.startswith("http") and "picasso-static.xiaohongshu.com" not in c and "fe-platform" not in c:
                     image_urls.append(c)
 
         new_posts.append({
