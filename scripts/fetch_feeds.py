@@ -151,12 +151,18 @@ def scrape_weibo_creator(page: Page, blogger: dict[str, Any], known: set[str]) -
         if text_el.count() > 0:
             text = (text_el.text_content() or "").strip()
 
-        # Images & video poster (strictly scoped to wbpro-feed-content, excluding sidebar/avatars/icons)
+        # Images & video poster (strictly scoped to wbpro-feed-content, excluding retweet/sidebar/avatars/icons)
         image_urls: list[str] = []
         feed_content = page.locator("div[class*='wbpro-feed-content']").first
         imgs = (feed_content if feed_content.count() > 0 else page).locator("img[src*='sinaimg.cn']")
         for k in range(imgs.count()):
-            src = imgs.nth(k).get_attribute("src") or ""
+            img_el = imgs.nth(k)
+            try:
+                if img_el.locator("xpath=ancestor::div[contains(@class, 'retweet')]").count() > 0:
+                    continue
+            except Exception:
+                pass
+            src = img_el.get_attribute("src") or ""
             if not src or any(x in src for x in ("face", "emoticon", "timeline_card_small", "crop.", "/50/", "/180/")):
                 continue
             if "orj360" in src or "mw690" in src or "mw2000" in src or "wx" in src:
@@ -180,6 +186,91 @@ def scrape_weibo_creator(page: Page, blogger: dict[str, Any], known: set[str]) -
                     }
                     break
 
+        # Repost / quoted post extraction
+        quoted = None
+        rt_box = page.locator("div[class*='retweet']").first
+        if rt_box.count() > 0:
+            rt_expand = rt_box.locator("span:has-text('展开'), a:has-text('展开')")
+            for k in range(min(rt_expand.count(), 2)):
+                try:
+                    if rt_expand.nth(k).is_visible():
+                        rt_expand.nth(k).click(timeout=1500)
+                        page.wait_for_timeout(500)
+                except Exception:
+                    pass
+
+            q_author_name = ""
+            q_author_url = ""
+            re_text_el = rt_box.locator("div[class*='wbpro-feed-reText']").first
+            if re_text_el.count() > 0:
+                a_el = re_text_el.locator("a").first
+                if a_el.count() > 0:
+                    raw_aname = (a_el.text_content() or "").strip()
+                    if raw_aname.startswith("@"):
+                        q_author_name = raw_aname.lstrip("@").strip()
+                        ahref = a_el.get_attribute("href") or ""
+                        if ahref:
+                            q_author_url = ahref if ahref.startswith("http") else f"https:{ahref}" if ahref.startswith("//") else f"https://weibo.com{ahref}"
+                q_text = (re_text_el.text_content() or "").strip()
+                if q_author_name and q_text.startswith(f"@{q_author_name}"):
+                    q_text = q_text[len(f"@{q_author_name}"):].strip()
+            else:
+                q_text = ""
+
+            q_url = ""
+            q_created = ""
+            bar_links = rt_box.locator("div[class*='_retweetBar_'] a, div[class*='retweetBar'] a, a[href]")
+            for k in range(bar_links.count()):
+                bh = bar_links.nth(k).get_attribute("href") or ""
+                bm = re.search(r"(?:weibo\.com)?/(\d+)/([A-Za-z0-9]{6,})(?:\?|$)", bh)
+                if bm:
+                    q_url = f"https://weibo.com/{bm.group(1)}/{bm.group(2)}"
+                    q_created = (bar_links.nth(k).get_attribute("title") or bar_links.nth(k).text_content() or "").strip()
+                    break
+
+            q_images: list[str] = []
+            q_imgs = rt_box.locator("img[src*='sinaimg.cn']")
+            for k in range(q_imgs.count()):
+                q_src = q_imgs.nth(k).get_attribute("src") or ""
+                if not q_src or any(x in q_src for x in ("face", "emoticon", "timeline_card_small", "crop.", "/50/", "/180/")):
+                    continue
+                if "orj360" in q_src or "mw690" in q_src or "mw2000" in q_src or "wx" in q_src:
+                    if q_src not in q_images:
+                        q_images.append(q_src)
+
+            # If truncated or missing media, fetch the quoted original post directly
+            if q_url and (q_text.endswith(("...", "…", "展开")) or not q_images):
+                try:
+                    page.goto(q_url, wait_until="domcontentloaded", timeout=30000)
+                    page.wait_for_timeout(1800)
+                    q_og = page.locator("div[class*='wbpro-feed-ogText'], div[class*='detail_wbtext']").first
+                    if q_og.count() > 0:
+                        full_qt = (q_og.text_content() or "").strip()
+                        if len(full_qt) >= len(q_text.rstrip(".…展开 ")):
+                            q_text = full_qt
+                    q_fc = page.locator("div[class*='wbpro-feed-content']").first
+                    if q_fc.count() > 0 and not q_images:
+                        orig_imgs = q_fc.locator("img[src*='sinaimg.cn']")
+                        for k in range(orig_imgs.count()):
+                            q_src = orig_imgs.nth(k).get_attribute("src") or ""
+                            if not q_src or any(x in q_src for x in ("face", "emoticon", "timeline_card_small", "crop.", "/50/", "/180/")):
+                                continue
+                            if "orj360" in q_src or "mw690" in q_src or "mw2000" in q_src or "wx" in q_src:
+                                if q_src not in q_images:
+                                    q_images.append(q_src)
+                except Exception:
+                    pass
+
+            if q_text or q_images or q_url:
+                quoted = {
+                    "author_name": q_author_name,
+                    "author_url": q_author_url,
+                    "url": q_url,
+                    "created_at": q_created,
+                    "text": q_text,
+                    "images": q_images,
+                }
+
         post_obj: dict[str, Any] = {
             "id": pid,
             "url": post_url,
@@ -187,6 +278,8 @@ def scrape_weibo_creator(page: Page, blogger: dict[str, Any], known: set[str]) -
             "text": text,
             "image_urls": image_urls,
         }
+        if quoted:
+            post_obj["quoted"] = quoted
         if link_card:
             post_obj["link_card"] = link_card
         new_posts.append(post_obj)
