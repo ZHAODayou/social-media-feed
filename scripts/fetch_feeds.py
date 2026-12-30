@@ -200,36 +200,43 @@ def scrape_xhs_creator(page: Page, blogger: dict[str, Any], known: set[str]) -> 
     if is_login_or_captcha(page.url, page.title()):
         return [], f"Blocked/login required at {page.url}"
 
-    links = page.locator("a[href*='/user/profile/']")
     candidates: list[tuple[str, str]] = []
     seen_notes: set[str] = set()
+    hit_known = False
 
-    for i in range(links.count()):
-        el = links.nth(i)
-        href = el.get_attribute("href") or ""
-        m = re.search(r"/user/profile/[^/]+/([a-f0-9]+)(\?.*)?$", href)
-        if not m:
-            continue
-        note_id = m.group(1)
-        if note_id in seen_notes:
-            continue
-        # Check if parent card is pinned
-        try:
-            parent_text = el.locator("xpath=ancestor::section[1]").text_content() or ""
-            if "置顶" in parent_text[:40]:
+    for _scroll in range(4):
+        links = page.locator("a[href*='/user/profile/']")
+        for i in range(links.count()):
+            el = links.nth(i)
+            href = el.get_attribute("href") or ""
+            m = re.search(r"/user/profile/[^/]+/([a-f0-9]+)(\?.*)?$", href)
+            if not m:
                 continue
-        except Exception:
-            pass
-        seen_notes.add(note_id)
-        pid = f"xhs-{note_id}"
-        if pid in known:
+            note_id = m.group(1)
+            if note_id in seen_notes:
+                continue
+            # Check if parent card is pinned
+            try:
+                parent_text = el.locator("xpath=ancestor::section[1]").text_content() or ""
+                if "置顶" in parent_text[:40]:
+                    continue
+            except Exception:
+                pass
+            seen_notes.add(note_id)
+            pid = f"xhs-{note_id}"
+            if pid in known:
+                hit_known = True
+                break
+            query = m.group(2) or ""
+            query = re.sub(r"xsec_source=pc_user\b", "xsec_source=app_share", query)
+            detail_url = f"https://www.xiaohongshu.com/explore/{note_id}{query}"
+            candidates.append((pid, detail_url))
+            if len(candidates) >= MAX_POSTS_PER_CREATOR:
+                break
+        if hit_known or len(candidates) >= MAX_POSTS_PER_CREATOR:
             break
-        query = m.group(2) or ""
-        query = re.sub(r"xsec_source=pc_user\b", "xsec_source=app_share", query)
-        detail_url = f"https://www.xiaohongshu.com/explore/{note_id}{query}"
-        candidates.append((pid, detail_url))
-        if len(candidates) >= MAX_POSTS_PER_CREATOR:
-            break
+        page.mouse.wheel(0, 2200)
+        page.wait_for_timeout(1200)
 
     new_posts: list[dict[str, Any]] = []
     for pid, detail_url in candidates:
@@ -284,28 +291,35 @@ def scrape_ig_creator(page: Page, blogger: dict[str, Any], known: set[str]) -> t
     if is_login_or_captcha(page.url, page.title()):
         return [], f"Blocked/login required at {page.url}"
 
-    links = page.locator("main a[href*='/p/'], main a[href*='/reel/']")
     candidates: list[str] = []
     seen_codes: set[str] = set()
+    hit_known = False
 
-    for i in range(min(links.count(), 25)):
-        el = links.nth(i)
-        href = el.get_attribute("href") or ""
-        m = re.search(r"/(?:p|reel)/([A-Za-z0-9_-]+)/", href)
-        if not m:
-            continue
-        # Skip pinned posts (pinned icon inside link)
-        if el.locator("svg[aria-label*='Pinned'], svg[aria-label*='置顶']").count() > 0:
-            continue
-        code = m.group(1)
-        if code in seen_codes:
-            continue
-        seen_codes.add(code)
-        if f"ig-{code}" in known:
+    for _scroll in range(4):
+        links = page.locator("main a[href*='/p/'], main a[href*='/reel/']")
+        for i in range(min(links.count(), 40)):
+            el = links.nth(i)
+            href = el.get_attribute("href") or ""
+            m = re.search(r"/(?:p|reel)/([A-Za-z0-9_-]+)/", href)
+            if not m:
+                continue
+            # Skip pinned posts (pinned icon inside link)
+            if el.locator("svg[aria-label*='Pinned'], svg[aria-label*='置顶']").count() > 0:
+                continue
+            code = m.group(1)
+            if code in seen_codes:
+                continue
+            seen_codes.add(code)
+            if f"ig-{code}" in known:
+                hit_known = True
+                break
+            candidates.append(code)
+            if len(candidates) >= MAX_POSTS_PER_CREATOR:
+                break
+        if hit_known or len(candidates) >= MAX_POSTS_PER_CREATOR:
             break
-        candidates.append(code)
-        if len(candidates) >= MAX_POSTS_PER_CREATOR:
-            break
+        page.mouse.wheel(0, 2200)
+        page.wait_for_timeout(1200)
 
     new_posts: list[dict[str, Any]] = []
     for code in candidates:
@@ -426,63 +440,72 @@ def scrape_x_creator(page: Page, blogger: dict[str, Any], known: set[str]) -> tu
     if is_login_or_captcha(page.url, page.title()):
         return [], f"Blocked/login required at {page.url}"
 
-    tweets = page.locator("article[data-testid='tweet']")
     new_posts: list[dict[str, Any]] = []
-    checked = 0
+    seen_tids: set[str] = set()
+    hit_known = False
 
-    for i in range(min(tweets.count(), 25)):
-        tw = tweets.nth(i)
-        ctx = tw.locator("[data-testid='socialContext']").first
-        if ctx.count() > 0:
-            ctx_text = (ctx.text_content() or "").lower()
-            if "pinned" in ctx_text or "置顶" in ctx_text:
+    for _scroll in range(5):
+        tweets = page.locator("article[data-testid='tweet']")
+        for i in range(min(tweets.count(), 30)):
+            tw = tweets.nth(i)
+            ctx = tw.locator("[data-testid='socialContext']").first
+            if ctx.count() > 0:
+                ctx_text = (ctx.text_content() or "").lower()
+                if "pinned" in ctx_text or "置顶" in ctx_text:
+                    continue
+
+            status_link = tw.locator("a[href*='/status/']").first
+            if status_link.count() == 0:
                 continue
+            href = status_link.get_attribute("href") or ""
+            m = re.search(r"/([^/]+)/status/(\d+)", href)
+            if not m:
+                continue
+            tid = m.group(2)
+            if tid in seen_tids:
+                continue
+            seen_tids.add(tid)
+            pid = f"x-{tid}"
+            if pid in known:
+                hit_known = True
+                break
 
-        status_link = tw.locator("a[href*='/status/']").first
-        if status_link.count() == 0:
-            continue
-        href = status_link.get_attribute("href") or ""
-        m = re.search(r"/([^/]+)/status/(\d+)", href)
-        if not m:
-            continue
-        checked += 1
-        tid = m.group(2)
-        pid = f"x-{tid}"
-        if pid in known:
+            post_url = f"https://x.com/{m.group(1)}/status/{tid}"
+            created_at = ""
+            time_el = tw.locator("time[datetime]").first
+            if time_el.count() > 0:
+                created_at = (time_el.get_attribute("datetime") or "").strip()
+
+            text = ""
+            text_el = tw.locator("[data-testid='tweetText']").first
+            if text_el.count() > 0:
+                text = (text_el.text_content() or "").strip()
+
+            image_urls: list[str] = []
+            imgs = tw.locator("img[src*='pbs.twimg.com/media/']")
+            for k in range(imgs.count()):
+                src = imgs.nth(k).get_attribute("src") or ""
+                if src and src not in image_urls:
+                    image_urls.append(src)
+            vids = tw.locator("video[poster]")
+            for k in range(vids.count()):
+                poster = vids.nth(k).get_attribute("poster") or ""
+                if poster and poster not in image_urls:
+                    image_urls.append(poster)
+
+            new_posts.append({
+                "id": pid,
+                "url": post_url,
+                "created_at": created_at,
+                "text": text,
+                "image_urls": image_urls,
+            })
+            if len(new_posts) >= MAX_POSTS_PER_CREATOR:
+                break
+        if hit_known or len(new_posts) >= MAX_POSTS_PER_CREATOR:
             break
-
-        post_url = f"https://x.com/{m.group(1)}/status/{tid}"
-        created_at = ""
-        time_el = tw.locator("time[datetime]").first
-        if time_el.count() > 0:
-            created_at = (time_el.get_attribute("datetime") or "").strip()
-
-        text = ""
-        text_el = tw.locator("[data-testid='tweetText']").first
-        if text_el.count() > 0:
-            text = (text_el.text_content() or "").strip()
-
-        image_urls: list[str] = []
-        imgs = tw.locator("img[src*='pbs.twimg.com/media/']")
-        for k in range(imgs.count()):
-            src = imgs.nth(k).get_attribute("src") or ""
-            if src and src not in image_urls:
-                image_urls.append(src)
-        vids = tw.locator("video[poster]")
-        for k in range(vids.count()):
-            poster = vids.nth(k).get_attribute("poster") or ""
-            if poster and poster not in image_urls:
-                image_urls.append(poster)
-
-        new_posts.append({
-            "id": pid,
-            "url": post_url,
-            "created_at": created_at,
-            "text": text,
-            "image_urls": image_urls,
-        })
-        if checked >= MAX_POSTS_PER_CREATOR:
-            break
+        page.mouse.wheel(0, 2200)
+        page.wait_for_timeout(1200)
 
     return new_posts, None
 
