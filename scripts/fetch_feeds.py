@@ -331,11 +331,34 @@ def scrape_ig_creator(page: Page, blogger: dict[str, Any], known: set[str]) -> t
         if av_el.count() > 0:
             avatar_url = av_el.get_attribute("src") or ""
 
+        def pick_best_img_url(img_el: Any) -> str:
+            srcset = (img_el.get_attribute("srcset") or "").strip()
+            if srcset:
+                best_url = ""
+                best_w = -1
+                for part in srcset.split(","):
+                    tokens = part.strip().split()
+                    if not tokens:
+                        continue
+                    u = tokens[0]
+                    w = 0
+                    if len(tokens) > 1 and tokens[1].endswith("w"):
+                        try:
+                            w = int(tokens[1][:-1])
+                        except ValueError:
+                            w = 0
+                    if w >= best_w:
+                        best_w = w
+                        best_url = u
+                if best_url:
+                    return best_url
+            return (img_el.get_attribute("src") or "").strip()
+
         image_urls: list[str] = []
         for _ in range(12):
             imgs = page.locator("main ul li img[src*='scontent'], article ul li img[src*='scontent']")
             for k in range(imgs.count()):
-                src = imgs.nth(k).get_attribute("src") or ""
+                src = pick_best_img_url(imgs.nth(k))
                 if src and src not in image_urls:
                     image_urls.append(src)
             next_btn = page.locator("button[aria-label='Next'], button[aria-label='下一步']").first
@@ -347,6 +370,28 @@ def scrape_ig_creator(page: Page, blogger: dict[str, Any], known: set[str]) -> t
                     break
             else:
                 break
+
+        # Single-image posts are not wrapped in <ul><li>; grab main post image before og:image fallback
+        if not image_urls:
+            single_imgs = page.locator("main img[src*='scontent'], article img[src*='scontent']")
+            for k in range(single_imgs.count()):
+                el = single_imgs.nth(k)
+                src = pick_best_img_url(el)
+                if not src or "t51.2885-19" in src or "s150x150" in src:
+                    continue
+                alt = (el.get_attribute("alt") or "").lower()
+                if "头像" in alt or "profile picture" in alt:
+                    continue
+                try:
+                    if el.locator("xpath=ancestor::a[contains(@href, '/p/') or contains(@href, '/reel/')]").count() > 0:
+                        continue
+                    box = el.bounding_box() or {}
+                    if box.get("width", 0) < 250:
+                        continue
+                except Exception:
+                    pass
+                if src not in image_urls:
+                    image_urls.append(src)
 
         if not image_urls:
             og_img = page.locator("meta[property='og:image']").first
