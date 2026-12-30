@@ -10877,5 +10877,785 @@
         }
       ]
     }
+  },
+  {
+    "id": "xhs-6b33c3f3000000000c02c800",
+    "platform": "xiaohongshu",
+    "author": {
+      "id": "xhs-68772d7a000000000e02a3db",
+      "name": "SemiAnalysis",
+      "handle": "68772d7a000000000e02a3db",
+      "avatar": "assets/media/xiaohongshu/avatars/528b948c4f533ab7.webp",
+      "avatar_url": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31k02k28j34005q3n5lt3l8urgkppngg?imageView2/2/w/540/format/webp|imageMogr2/strip2",
+      "profile_url": "https://www.xiaohongshu.com/user/profile/68772d7a000000000e02a3db",
+      "verified": false,
+      "avatar_local": "assets/media/xiaohongshu/avatars/528b948c4f533ab7.webp"
+    },
+    "created_at": "2026-12-30T21:50:51+08:00",
+    "source": "",
+    "location": "",
+    "title": "200美元定价，换来115倍API价值",
+    "text": "Anthropic 称，1 月 3 日前 Claude 的用量“最高 2 倍”。我们实测了 Pro、Max 和 Ultra，都是实打实的 2 倍。\n\t\n目前，按 Opus 5.6 的 API 价格算，Claude Ultra 每月的用量上限价值 22,926 美元，是 200 美元定价的 115 倍；到 1 月 3 日则会降回 11,463 美元。\n\t\nPro（20 美元）：每月 2,326 美元，之后降回 1,163 美元\nMax（100 美元）：11,682 美元，之后降回 5,841 美元\n\t\n我们在自家的 token 经济学模型里会追踪每档套餐的用量上限，如果您感兴趣，欢迎来订阅。\n\t\n#Anthropic[话题]#  #Claude[话题]#  #大模型[话题]#  #API[话题]#",
+    "tags": [],
+    "media": [
+      {
+        "type": "image",
+        "url": "https://sns-webpic-qc.xhscdn.com/202612302247/cc591fb05aca8c7b03738d279013c48f/oss-ae/spectrum/1040g440329c7qbusic005q3n5lt3l8urvhk6jf8!nd_dft_wlteh_webp_3",
+        "alt": "200美元定价，换来115倍API价值",
+        "local": "assets/media/xiaohongshu/images/6208d15fc4acd963.webp"
+      }
+    ],
+    "url": "https://www.xiaohongshu.com/explore/6b33c3f3000000000c02c800?xsec_token=ABT_coq2RBiYcdwg2FawB09Il2k7_MqJSp-63LjPvzTEE=&xsec_source=app_share",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    }
+  },
+  {
+    "id": "xhs-6b350690000000000a039c00",
+    "platform": "xiaohongshu",
+    "author": {
+      "id": "xhs-68772d7a000000000e02a3db",
+      "name": "SemiAnalysis",
+      "handle": "68772d7a000000000e02a3db",
+      "avatar": "assets/media/xiaohongshu/avatars/528b948c4f533ab7.webp",
+      "avatar_url": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31k02k28j34005q3n5lt3l8urgkppngg?imageView2/2/w/540/format/webp|imageMogr2/strip2",
+      "profile_url": "https://www.xiaohongshu.com/user/profile/68772d7a000000000e02a3db",
+      "verified": false,
+      "avatar_local": "assets/media/xiaohongshu/avatars/528b948c4f533ab7.webp"
+    },
+    "created_at": "2026-12-30T21:50:51+08:00",
+    "source": "",
+    "location": "",
+    "title": "2026年起国产设备靠什么继续抢份额？",
+    "text": "刻蚀和沉积是中国最大的两个 WFE 市场，合计占 2025 年设备支出的 43%。中国设备商正在扩大份额，我们预计它们 2027 年的销售额将首次超过应用材料、泛林集团和东京电子三家之和。\n\t\n2022—2025 年，出口管制是市场份额变动的关键诱因，对泛林集团的存储器介质刻蚀和应用材料的金属沉积业务冲击最大，也加速了中国晶圆厂的国产化进程。同期，ASM International 的 ALD 与外延设备、Kokusai 的批式 ALD 炉管虽然扩大了份额，但我们认为，这一份额增长已在 2025 年见顶。\n\t\n而从 2026 年起，晶圆厂路线图和中国设备商的新设备正成为推动份额变动的主要动力，因为新建晶圆厂定下了超过 50% 的国产化目标，并与中国厂商联合开发设备。\n\t\n在这轮份额变动中，我们认为中微公司、北方华创和拓荆科技是最大受益者：中微公司在高深宽比介质刻蚀和低温刻蚀上取得进展；北方华创是平台型厂商，强项在导体刻蚀和 PVD；拓荆科技则在 PECVD 上有优势，并计划新增 PVD 设备。\n\t\n如果想进一步了解这些厂商的份额增长情况，以及哪些国际老牌厂商在中国市场面临最大的竞争威胁，欢迎订阅我们的 WFE 模型！\n\t\n#半导体设备[话题]#  #WFE[话题]#  #中微公司[话题]#  #北方华创[话题]#  #拓荆科技[话题]#",
+    "tags": [],
+    "media": [
+      {
+        "type": "image",
+        "url": "https://sns-webpic-qc.xhscdn.com/202612302247/0bda8a4ccd8acc01b7b95402c3a919a5/oss-ae/spectrum/1040g440329df1gc82e005q3n5lt3l8urmf4b5m8!nd_dft_wgth_webp_3",
+        "alt": "2026年起国产设备靠什么继续抢份额？",
+        "local": "assets/media/xiaohongshu/images/a897337c8682be31.webp"
+      }
+    ],
+    "url": "https://www.xiaohongshu.com/explore/6b350690000000000a039c00?xsec_token=AB8lEfDXlt77xbo32BBMTS0ejNHA8EYV1AiVuKt7DFVQE=&xsec_source=app_share",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    }
+  },
+  {
+    "id": "xhs-6b3503e4000000000a038800",
+    "platform": "xiaohongshu",
+    "author": {
+      "id": "xhs-68772d7a000000000e02a3db",
+      "name": "SemiAnalysis",
+      "handle": "68772d7a000000000e02a3db",
+      "avatar": "assets/media/xiaohongshu/avatars/528b948c4f533ab7.webp",
+      "avatar_url": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31k02k28j34005q3n5lt3l8urgkppngg?imageView2/2/w/540/format/webp|imageMogr2/strip2",
+      "profile_url": "https://www.xiaohongshu.com/user/profile/68772d7a000000000e02a3db",
+      "verified": false,
+      "avatar_local": "assets/media/xiaohongshu/avatars/528b948c4f533ab7.webp"
+    },
+    "created_at": "2026-12-30T21:50:51+08:00",
+    "source": "",
+    "location": "",
+    "title": "美光为何改了ID2晶圆厂的投产表述？",
+    "text": "美光调整了对爱达荷州第二座晶圆厂 ID2 的表述：10 月 9 日的 10-K 年报写的是“2028 自然年年底前产出首批晶圆”，而 12 月 18 日的 10-Q 季报改成了“2028 自然年年底洁净室准备就绪”。\n\t\n即便洁净室就绪，后续也还得完成设备搬入、安装和验证，才能产出第一片晶圆。以 ID1 为例，美光在截至 12 月 3 日的季度搬入了首台设备，预计 2027 年年中产出首批晶圆，中间间隔两到三个季度。如果按类似进度推算，ID2 的首批晶圆产出实际上会推迟到 2029 年年中。\n\t\n此外，12 月 17 日的财报电话会上，美光谈到 ID1 和纽约州首座晶圆厂时仍保留了“按计划推进”的说法，提到 ID2 时却没再这么说。我们认为，这说明美光在设备投资上保持灵活，并根据需求控制新增产能的节奏——三星、SK 海力士和美光这三大内存厂商此前也反复表态会这么做。\n\t\n#美光[话题]#  #内存[话题]#  #晶圆厂[话题]#",
+    "tags": [],
+    "media": [
+      {
+        "type": "image",
+        "url": "https://sns-webpic-qc.xhscdn.com/202612302247/39ff4b499e39f0a65787f0ad54c6ba5e/oss-ae/spectrum/1040g440329der1liia005q3n5lt3l8urh817he0!nd_dft_wgth_webp_3",
+        "alt": "美光为何改了ID2晶圆厂的投产表述？",
+        "local": "assets/media/xiaohongshu/images/25a0667f4dcc7474.webp"
+      }
+    ],
+    "url": "https://www.xiaohongshu.com/explore/6b3503e4000000000a038800?xsec_token=AB8lEfDXlt77xbo32BBMTS0cBIPJOFY2UTarqAoFPwawo=&xsec_source=app_share",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    }
+  },
+  {
+    "id": "ig-DhkR88uGDE9",
+    "platform": "instagram",
+    "author": {
+      "id": "ig-lexus_jp",
+      "name": "lexus_jp",
+      "handle": "@lexus_jp",
+      "avatar": "https://scontent-hkg4-1.cdninstagram.com/v/t51.82787-19/572690718_18349663747207181_2301904067032876481_n.jpg?_nc_cat=1&ig_cache_key=GB6RIiINcGYF7DBBAMGFhY6NAfIfbmNDAQAB0j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4zMjAuQzMifQ%3D%3D&_nc_ohc=-vL8tEj4JLMQ7kNvwFHcHs8&_nc_oc=AdoIqhsPnBkUUDOMaBuNYPCob3TybsqiyINoSNPQ3R_-nc0OvseaWsuY1Ul09HL9JSc&_nc_zt=24&_nc_ht=scontent-hkg4-1.cdninstagram.com&_nc_ss=7b7a8&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQYF21ciE2PSs5iDhzhY_8g6bQ8vSzPWHf7aYPYASx3yOA&oe=6B3645B9",
+      "avatar_url": "https://scontent-hkg4-1.cdninstagram.com/v/t51.82787-19/572690718_18349663747207181_2301904067032876481_n.jpg?_nc_cat=1&ig_cache_key=GB6RIiINcGYF7DBBAMGFhY6NAfIfbmNDAQAB0j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4zMjAuQzMifQ%3D%3D&_nc_ohc=-vL8tEj4JLMQ7kNvwFHcHs8&_nc_oc=AdoIqhsPnBkUUDOMaBuNYPCob3TybsqiyINoSNPQ3R_-nc0OvseaWsuY1Ul09HL9JSc&_nc_zt=24&_nc_ht=scontent-hkg4-1.cdninstagram.com&_nc_ss=7b7a8&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQYF21ciE2PSs5iDhzhY_8g6bQ8vSzPWHf7aYPYASx3yOA&oe=6B3645B9",
+      "profile_url": "https://www.instagram.com/lexus_jp/",
+      "verified": false
+    },
+    "created_at": "",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "- LEXUS ES -\n \n#LEXUS #LEXUSES #ES #DISCOVER #DISCOVERCONFIDENCE",
+    "tags": [],
+    "media": [
+      {
+        "type": "image",
+        "url": "https://scontent-hkg4-1.cdninstagram.com/v/t51.82787-15/968954533_18414595378207181_5658920893101229952_n.jpg?stp=c216.0.648.648a_dst-jpg_e35_s640x640_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0FST1VTRUxfSVRFTS42NDB4NjQwLkMzIn0%3D&_nc_ohc=eRTdeusQ3H4Q7kNvwHQBA1K&_nc_oc=AdpCqDTI8O7RCLrYwr-fTAElbbQsgRYLnJnBxzTt4J6OUE2ibjqPiYIpYAm-zOJMUH8&_nc_zt=23&_nc_ht=scontent-hkg4-1.cdninstagram.com&_nc_gid=-wAYV8mstbTjtpmug8em-Q&_nc_ss=7f7a8&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQZ2uNazGYYEPN6aFN3VMuoU9sss3Nl4ZfTpl16GlcYTpA&oe=6B3B06F4&ig_cache_key=MDJSQVF6QnFVU3dUa0hfbXRCQU0xWk14Z0hrWWFJVG9ESFZlMDpjMjE2LjAuNjQ4LjY0OGFfZHN0LWpwZ19lMzVfczY0MHg2NDBfdHQ2",
+        "alt": "",
+        "local": "assets/media/instagram/images/097146452bc28545.jpg"
+      }
+    ],
+    "url": "https://www.instagram.com/p/DhkR88uGDE9/",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    }
+  },
+  {
+    "id": "ig-DhkOnSSTcqO",
+    "platform": "instagram",
+    "author": {
+      "id": "ig-water_wild_month",
+      "name": "水野月.waterwildmonth",
+      "handle": "@water_wild_month",
+      "avatar": "assets/media/instagram/avatars/fb3577eb81f044ed.jpg",
+      "avatar_url": "https://scontent-hkg1-1.cdninstagram.com/v/t51.2885-19/275652238_1101385130436050_6741443514201874164_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=GI4ebhDS5XU1tOkDAPQeXZEoa45dbkULAAAB0j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=8rXrVNCVbw4Q7kNvwH71nhq&_nc_oc=AdoK5K41MiImjdjUvfAeQWZKeEefQz2xBuMeiqG7hxjfpTk5cys5VJhTAseauVjaz8Q&_nc_zt=24&_nc_ht=scontent-hkg1-1.cdninstagram.com&_nc_ss=7b7a8&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQZFOJrQ2t3dIx_uD-XC1vQ4aZG8hFebaiSb17qnktkv-w&oe=6B36846D",
+      "profile_url": "https://www.instagram.com/water_wild_month/",
+      "verified": true,
+      "avatar_local": "assets/media/instagram/avatars/fb3577eb81f044ed.jpg"
+    },
+    "created_at": "",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "想你了.\n\nStory: @usagi_wing \n\nActor : @shawn_yef.c @usagi_wing \nScreenplay : @shawn_yef.c \nDirected : @shawn_yef.c \nAssistant to Director : @zoeyuueee \n\nDirector of Photography : @kelvin.okc \nAssistant Camera : @ktkenton_1_7 \nBest Boy: @kanugggggg \n\nsound: @manfungleung \n\nEditor : @shawn_yef.c \nColorist : @shawn_yef.c \n\n#水野月 #water_wild_month",
+    "tags": [],
+    "media": [
+      {
+        "type": "image",
+        "url": "https://scontent-hkg1-1.cdninstagram.com/v/t51.82787-15/957934298_18107211908553208_1952335437584318056_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuNjQweDY0MC5DMyJ9&_nc_ohc=eEmQ38d7oqQQ7kNvwE-G-rA&_nc_oc=Ado-ofCeL7IU9sUwQfq5gs0weX0CYnLH4dxlo0JM6aTRNYtXLhkMcILpNF-esDuFubM&_nc_zt=23&_nc_ht=scontent-hkg1-1.cdninstagram.com&_nc_gid=9E8ZAxzT__5r3zvxnQo-0Q&_nc_ss=7f7a8&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQZUNIpfDGHxaJTCi8CgX9scyziRs31Rq3IXQLPD-qzlvQ&oe=6B3AD738&ig_cache_key=MDJSQVF6QnRycUdEa0hhVlJBQVBpWnJzMEh2QllZRzJpX25vODpjbXAxX2RzdC1qcGdfZTM1X3M2NDB4NjQwX3R0Ng%3D%3D",
+        "alt": "",
+        "local": "assets/media/instagram/images/445da0cd78284850.jpg"
+      }
+    ],
+    "url": "https://www.instagram.com/p/DhkOnSSTcqO/",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    }
+  },
+  {
+    "id": "x-2138283630158037257",
+    "platform": "x",
+    "author": {
+      "id": "x-turingou",
+      "name": "郭宇 guoyu.eth",
+      "handle": "@turingou",
+      "avatar": "assets/media/x/avatars/faf3e7332922a39b.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1870511184761483265/QO7R0Ow3_400x400.jpg",
+      "profile_url": "https://x.com/turingou",
+      "verified": true,
+      "avatar_local": "assets/media/x/avatars/faf3e7332922a39b.jpg"
+    },
+    "created_at": "2026-12-30T14:38:39.000Z",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "刚才躺在床上突然想到一个问题，有没有人利用 AI 来做更加牛逼的魔术？我是说，分辨不出到底是现实还是虚拟的魔术？",
+    "tags": [],
+    "media": [],
+    "url": "https://x.com/turingou/status/2138283630158037257",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    }
+  },
+  {
+    "id": "x-2138283405557277033",
+    "platform": "x",
+    "author": {
+      "id": "x-turingou",
+      "name": "郭宇 guoyu.eth",
+      "handle": "@turingou",
+      "avatar": "assets/media/x/avatars/faf3e7332922a39b.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1870511184761483265/QO7R0Ow3_400x400.jpg",
+      "profile_url": "https://x.com/turingou",
+      "verified": true,
+      "avatar_local": "assets/media/x/avatars/faf3e7332922a39b.jpg"
+    },
+    "created_at": "2026-12-30T14:37:45.000Z",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "等一下，这个项目是直接去模拟物理镜头的光学原理，来把 iPhone 拍摄的照片做得和镜头拍摄的一模一样吗？！",
+    "tags": [],
+    "media": [],
+    "url": "https://x.com/turingou/status/2138283405557277033",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    },
+    "quoted": {
+      "author_name": "F.E.N.I.",
+      "author_handle": "@1umsensor",
+      "url": "https://x.com/1umsensor/status/2138231865647726709",
+      "text": "https://github.com/shibten/SOLBE\nipaとソースを公開しました\n名前はSOLBEにしました",
+      "created_at": "2026-12-30T19:12:57+08:00"
+    }
+  },
+  {
+    "id": "x-2138166815041982794",
+    "platform": "x",
+    "author": {
+      "id": "x-turingou",
+      "name": "郭宇 guoyu.eth",
+      "handle": "@turingou",
+      "avatar": "assets/media/x/avatars/faf3e7332922a39b.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1870511184761483265/QO7R0Ow3_400x400.jpg",
+      "profile_url": "https://x.com/turingou",
+      "verified": true,
+      "avatar_local": "assets/media/x/avatars/faf3e7332922a39b.jpg"
+    },
+    "created_at": "2026-12-30T06:54:28.000Z",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "前段时间在小红书上看到一个个人艺术家也在做类似的实验啊，没想到也有日本的独立开发者在做，用 3D 模拟声带发音",
+    "tags": [],
+    "media": [],
+    "url": "https://x.com/turingou/status/2138166815041982794",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    },
+    "quoted": {
+      "author_name": "深津 貴之 / THE GUILD, note",
+      "author_handle": "@fladdict",
+      "url": "https://x.com/fladdict/status/2137905073405706476",
+      "text": "ある種のブレイクスルーというか、テキストトゥスピーチ生成する代わりに、AIで声帯物理シミュレーター作るってのは、将来なんか可能性があるかもしれない",
+      "created_at": "2026-12-29T21:34:24+08:00"
+    }
+  },
+  {
+    "id": "x-2138266028564222096",
+    "platform": "x",
+    "author": {
+      "id": "x-tfw2005",
+      "name": "TFW2005",
+      "handle": "@tfw2005",
+      "avatar": "assets/media/x/avatars/345417797f7cd663.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/123892452/tfw_400x400.jpg",
+      "profile_url": "https://x.com/tfw2005",
+      "verified": true,
+      "avatar_local": "assets/media/x/avatars/345417797f7cd663.jpg"
+    },
+    "created_at": "2026-12-30T13:28:42.000Z",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "Flame Toys Furai Model Tarn Official Images news.​tfw2005.​com/2026/12/30/flame-toys-furai-model-tarn-official-images-581266",
+    "tags": [],
+    "media": [
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HaylnscawAAYkhb?format=jpg&name=small",
+        "alt": "",
+        "local": "assets/media/x/images/647e979b778d058a.jpg"
+      }
+    ],
+    "url": "https://x.com/tfw2005/status/2138266028564222096",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    }
+  },
+  {
+    "id": "weibo-Ryn6qFyqw",
+    "platform": "weibo",
+    "author": {
+      "id": "weibo-1645776681",
+      "name": "LoneSchicksal",
+      "handle": "@LoneSchicksal",
+      "avatar": "assets/media/weibo/avatars/543f3777c6fd5506.jpg",
+      "avatar_url": "https://tvax2.sinaimg.cn/crop.0.0.1080.1080.1024/62188f29ly8gejuopz6zqj20u00u0abm.jpg?KID=imgbed,tva&Expires=1798441508&ssig=pxuQeDtxIe",
+      "profile_url": "https://weibo.com/u/1645776681",
+      "verified": true,
+      "avatar_local": "assets/media/weibo/avatars/543f3777c6fd5506.jpg"
+    },
+    "created_at": "2026-12-30T20:18:00+08:00",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "说难听点儿, 对于半导体产业, 不少人讲的逻辑其实就是龟兔赛跑而已.  高盛拆解未来五年芯片产业: 摩尔定律逼近极限, 台积电的护城河反而更深了 网页链接 ​​​",
+    "tags": [],
+    "media": [],
+    "url": "https://weibo.com/1645776681/Ryn6qFyqw",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    },
+    "link_card": {
+      "title": "网页链接",
+      "summary": "",
+      "url": "https://mp.weixin.qq.com/s/hmdJmEtBXbj8O-wDeuiS1Q",
+      "domain": "mp.weixin.qq.com"
+    }
+  },
+  {
+    "id": "weibo-Ryo384cHk",
+    "platform": "weibo",
+    "author": {
+      "id": "weibo-1687198333",
+      "name": "严锋",
+      "handle": "@严锋",
+      "avatar": "assets/media/weibo/avatars/4780f2cb59cfa32c.jpg",
+      "avatar_url": "https://tvax2.sinaimg.cn/crop.0.0.1080.1080.180/001Qbjmlly8ifg1p3ssq4j60u00u00vk02.jpg?KID=imgbed,tva&Expires=1798621539&ssig=nEMhuj4OD5",
+      "profile_url": "https://weibo.com/u/1687198333",
+      "verified": false,
+      "avatar_local": "assets/media/weibo/avatars/4780f2cb59cfa32c.jpg"
+    },
+    "created_at": "2026-12-30T22:42:00+08:00",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "我提供一个遥远的佐证吧。我看过解放后到改革开放前这几十年几乎所有代表性的小说，那个年代的文学当然是政治思想和宣传第一，革命性强，高亢激昂。只有看到广东作家的作品时，各种奇奇怪怪的东西就冒出来了：小资情调、爱情、甚至性，简直不像同时代的作品。比如陈残云的《香飘四季》、欧阳山的《三家巷》、黄谷柳的《虾球传》//@深夜一只猫:来吧，用投资兴业来鼓励广东，教育那些唯上唯权的地方吧",
+    "tags": [],
+    "media": [],
+    "url": "https://weibo.com/1687198333/Ryo384cHk",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    },
+    "quoted": {
+      "author_name": "谭飞",
+      "author_url": "https://weibo.com/u/1094627834",
+      "url": "https://weibo.com/1094627834/Rym1g6lHg",
+      "created_at": "2026-12-30T17:32:00+08:00",
+      "text": "广东的确有某种特质。 ​​​",
+      "images": [
+        {
+          "type": "image",
+          "url": "https://wx1.sinaimg.cn/orj360/413eb1faly1ikj196x07hj20u00vq77y.jpg",
+          "local": "assets/media/weibo/images/b219eb3f67af8493.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "weibo-Ryn8A7MKG",
+    "platform": "weibo",
+    "author": {
+      "id": "weibo-2041266127",
+      "name": "松松發文物君",
+      "handle": "@松松發文物君",
+      "avatar": "assets/media/weibo/avatars/378e78da72580047.jpg",
+      "avatar_url": "https://tvax3.sinaimg.cn/crop.0.0.786.786.180/79ab3fcfly8gbkhle3x6fj20lu0lugo3.jpg?KID=imgbed,tva&Expires=1798621541&ssig=SKm8t2so9y",
+      "profile_url": "https://weibo.com/u/2041266127",
+      "verified": false,
+      "avatar_local": "assets/media/weibo/avatars/378e78da72580047.jpg"
+    },
+    "created_at": "2026-12-30T20:23:00+08:00",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "活着的畅安先生？意思是我知道的瓜太多了。等着吧，三十五年后我也写自选集回忆录",
+    "tags": [],
+    "media": [],
+    "url": "https://weibo.com/2041266127/Ryn8A7MKG",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    },
+    "quoted": {
+      "author_name": "微博历史",
+      "author_url": "https://weibo.com/u/6067213401",
+      "url": "https://weibo.com/6067213401/RymAGde8C",
+      "created_at": "2026-12-30T19:00:00+08:00",
+      "text": "#我的2026博物馆之旅# 年度展览推荐官第六期｜@拿破破Napopo\n\n比起走过多少座博物馆，他更在意能在一幅画前停留多久。\n\n从宋画的山水意境，到西汉漆器的浪漫想象，@拿破破Napopo 追求的不是文化旅行的数量，而是艺术观看的质量。好作品、好策展和能够从容欣赏的空间，缺一不可。\n\n👇戳长图，解锁他的年度五大好展，感受慢下来欣赏艺术的快乐。\n\n👀 想深入了解青铜器，关注 @GiaVincent ；探寻金石书画之美，关注 @亨于野 ；还有被他称为“活着的王世襄”的 @松松發文物君 ！",
+      "images": [
+        {
+          "type": "image",
+          "url": "https://wx1.sinaimg.cn/mw2000/006CBpmFgy1ikizztjl76j61o0aece8802.jpg",
+          "local": "assets/media/weibo/images/93d8564713fe7d46.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "weibo-RylPsvbsI",
+    "platform": "weibo",
+    "author": {
+      "id": "weibo-2041266127",
+      "name": "松松發文物君",
+      "handle": "@松松發文物君",
+      "avatar": "assets/media/weibo/avatars/378e78da72580047.jpg",
+      "avatar_url": "https://tvax3.sinaimg.cn/crop.0.0.786.786.180/79ab3fcfly8gbkhle3x6fj20lu0lugo3.jpg?KID=imgbed,tva&Expires=1798621541&ssig=SKm8t2so9y",
+      "profile_url": "https://weibo.com/u/2041266127",
+      "verified": false,
+      "avatar_local": "assets/media/weibo/avatars/378e78da72580047.jpg"
+    },
+    "created_at": "2026-12-30T17:03:00+08:00",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "一千五百年前，她们为什么牵着手？\n\n这是洛阳杨机墓出土的北朝牵手女俑。每次看到她们，我都会觉得很温暖。\n\n在央视财经《AI创造力之夜》上，豆包向白岩松提了一个关于二十年后AI的问题。白岩松听后感慨，好的提问比回答其实更难。\n\n于是我也想试试，把这张照片发给豆包，让它来问我。\n\n聊着聊着，豆包反问我，如果没有“闺蜜”这个现代词，我们还能从这双相牵的手里读出什么？\n\n我们会不会习惯于用今天的情感去理解古人？可如果过于强调古今的差异，又会不会忽略了人类情感的共通性？\n\n豆包有句话，我挺喜欢：\n\n“我们不能替古人确定他们的感情，但可以尊重他们可能拥有的、与我们相似的柔软。”\n\n最后，我问豆包，假如能穿越一千五百年，见到当年制作这件陶俑的工匠，只能问他一个问题，你会问什么？\n\n它说：\n\n“您把她们的手塑在一起时，心里想的是哪一种相伴？”\n\n这个问题，我也很想知道答案。\n\n#白岩松被豆包的提问能力惊讶到了#",
+    "tags": [],
+    "media": [
+      {
+        "type": "image",
+        "url": "https://wx4.sinaimg.cn/orj360/79ab3fcfgy1ikipgjx6idj244c5hs4qw.jpg",
+        "alt": "",
+        "local": "assets/media/weibo/images/cec8c765904c9ad1.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://wx2.sinaimg.cn/orj360/79ab3fcfgy1ikipgo4ex8j23jd4pux6t.jpg",
+        "alt": "",
+        "local": "assets/media/weibo/images/715085d18a8ed78b.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://wx2.sinaimg.cn/orj360/79ab3fcfgy1ikipgw1kr5j23gk4m3kjr.jpg",
+        "alt": "",
+        "local": "assets/media/weibo/images/a73ee11db756bc2a.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://wx4.sinaimg.cn/orj360/79ab3fcfgy1ikipgxwf6bj20xi20ub29.jpg",
+        "alt": "",
+        "local": "assets/media/weibo/images/ae2d570e625a0b23.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://wx3.sinaimg.cn/orj360/79ab3fcfgy1ikipgyvdvlj20xi20uh6s.jpg",
+        "alt": "",
+        "local": "assets/media/weibo/images/4d6f2787c60e78eb.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://wx4.sinaimg.cn/orj360/79ab3fcfgy1ikiph06277j20xi20ukh5.jpg",
+        "alt": "",
+        "local": "assets/media/weibo/images/a89eb700e462e2bd.jpg"
+      }
+    ],
+    "url": "https://weibo.com/2041266127/RylPsvbsI",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    }
+  },
+  {
+    "id": "weibo-RymgTDZHC",
+    "platform": "weibo",
+    "author": {
+      "id": "weibo-1733900197",
+      "name": "Ettu_Brute",
+      "handle": "@Ettu_Brute",
+      "avatar": "assets/media/weibo/avatars/f13adcaadb797978.jpg",
+      "avatar_url": "https://tvax4.sinaimg.cn/crop.0.0.1080.1080.180/675937a5ly8i5aqxdoceqj20u00u0dkk.jpg?KID=imgbed,tva&Expires=1798621547&ssig=QUqEIp1HKA",
+      "profile_url": "https://weibo.com/u/1733900197",
+      "verified": false,
+      "avatar_local": "assets/media/weibo/avatars/f13adcaadb797978.jpg"
+    },
+    "created_at": "2026-12-30T18:11:00+08:00",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "diss秦皇汉武唐宗宋祖和成吉思汗这位，是真有diss的本钱//@李鲆:老辛只能想象“金戈铁马，气吞万里如虎”，写“百万雄狮过大江”那位是真有百万军队//@当时的月亮_777:辛弃疾如果有了原子弹，也会这么豪放//@happy-and-luckyer:你有原子弹，我也原子弹，大家协议好，互相不投弹",
+    "tags": [],
+    "media": [],
+    "url": "https://weibo.com/1733900197/RymgTDZHC",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    },
+    "quoted": {
+      "author_name": "李鲆",
+      "author_url": "https://weibo.com/u/1226157155",
+      "url": "https://weibo.com/1226157155/Ry1bsb7gH",
+      "created_at": "2026-12-28T12:30:00+08:00",
+      "text": "杜甫“烽火连三月，家书抵万金”当然也是佳句，但奈何第一句“国破山河在”太强，起手就是王炸，后面再怎么写都压不住。\n\n陈毅“断头今日意如何？”，起手也是王炸，第二句“创业艰难百战多”就显得平，但是接下来两句“此去泉台招旧部，旌旗十万斩阎罗！”简直是核弹级别。那一刻人类历史上最天才的诗人都附体陈老总，他才能写下如此慷慨豪迈、光芒万丈的句子。\n\n随后他们就跟陈老总说了再见，再也不见了。",
+      "images": []
+    }
+  },
+  {
+    "id": "weibo-Rym9pbBAB",
+    "platform": "weibo",
+    "author": {
+      "id": "weibo-1733900197",
+      "name": "Ettu_Brute",
+      "handle": "@Ettu_Brute",
+      "avatar": "assets/media/weibo/avatars/f13adcaadb797978.jpg",
+      "avatar_url": "https://tvax4.sinaimg.cn/crop.0.0.1080.1080.180/675937a5ly8i5aqxdoceqj20u00u0dkk.jpg?KID=imgbed,tva&Expires=1798621547&ssig=QUqEIp1HKA",
+      "profile_url": "https://weibo.com/u/1733900197",
+      "verified": false,
+      "avatar_local": "assets/media/weibo/avatars/f13adcaadb797978.jpg"
+    },
+    "created_at": "2026-12-30T17:52:00+08:00",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "非常困难！我不吃早饭，11点喝杯咖啡吃点零食，中午一份白人饭配一杯酸奶，晚8点之后如果吃完晚饭就刷牙不再吃东西了，晚饭尽量78分饱，白天11点到晚饭前补一点坚果肉干巧克力之类的小零食，一周4-6练，近期每天复胖二两。再复胖一阵子，只能考虑零食也戒了。 查看图片",
+    "tags": [],
+    "media": [],
+    "url": "https://weibo.com/1733900197/Rym9pbBAB",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    },
+    "quoted": {
+      "author_name": "眼科小超人老梁",
+      "author_url": "https://weibo.com/u/1908567493",
+      "url": "https://weibo.com/1908567493/Rym0aDl76",
+      "created_at": "2026-12-30T17:30:00+08:00",
+      "text": "跟老梁聊天超话\n         想问问35岁+的小姐姐们，你们维持体重困难吗？\n         我吃了二甲双胍，减重挺容易的，肌肉萎缩出现了 ​​​",
+      "images": [
+        {
+          "type": "image",
+          "url": "https://wx3.sinaimg.cn/orj360/71c26dc5ly1ikj16m4ei6j20h00bcmxj.jpg",
+          "local": "assets/media/weibo/images/4d9766adcf544cb2.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "weibo-RykTT0Zbg",
+    "platform": "weibo",
+    "author": {
+      "id": "weibo-1733900197",
+      "name": "Ettu_Brute",
+      "handle": "@Ettu_Brute",
+      "avatar": "assets/media/weibo/avatars/f13adcaadb797978.jpg",
+      "avatar_url": "https://tvax4.sinaimg.cn/crop.0.0.1080.1080.180/675937a5ly8i5aqxdoceqj20u00u0dkk.jpg?KID=imgbed,tva&Expires=1798621547&ssig=QUqEIp1HKA",
+      "profile_url": "https://weibo.com/u/1733900197",
+      "verified": false,
+      "avatar_local": "assets/media/weibo/avatars/f13adcaadb797978.jpg"
+    },
+    "created_at": "2026-12-30T14:41:00+08:00",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "今年夏威夷果特别便宜，十几块钱一斤，我觉得比开心果好吃😋//@冷漠老太桃乐丝:sad……早知道当时多给我爹买几包……",
+    "tags": [],
+    "media": [],
+    "url": "https://weibo.com/1733900197/RykTT0Zbg",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    },
+    "quoted": {
+      "author_name": "21世纪经济报道",
+      "author_url": "https://weibo.com/u/1651428902",
+      "url": "https://weibo.com/1651428902/Ry54H21WU",
+      "created_at": "2026-12-28T22:24:00+08:00",
+      "text": "#山姆回应开心果涨价50%##这可考不倒我# 开心果的英文是？  ​​​",
+      "images": []
+    }
+  },
+  {
+    "id": "weibo-Ryl1nraJs",
+    "platform": "weibo",
+    "author": {
+      "id": "weibo-1751174744",
+      "name": "修行的围脖",
+      "handle": "@修行的围脖",
+      "avatar": "assets/media/weibo/avatars/3b9ffeefe74e6ee9.jpg",
+      "avatar_url": "https://tva3.sinaimg.cn/crop.31.0.84.84.180/6860ce58gw1ekaz7eq91yj204602c3ye.jpg?KID=imgbed,tva&Expires=1798621556&ssig=JF9zIIXUNe",
+      "profile_url": "https://weibo.com/u/1751174744",
+      "verified": false,
+      "avatar_local": "assets/media/weibo/avatars/3b9ffeefe74e6ee9.jpg"
+    },
+    "created_at": "2026-12-30T15:00:00+08:00",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "《路透社》报道，委内瑞拉的三个孩子的母亲埃尼亚·富恩马约尔说，在马杜罗倒台时，她曾喜极而泣。然而，如今她说，自己的日常生活并未得到改善。\n却眼看着委国权贵阶层暴富，而我们却毫无机会，这令人痛心。见图1。 ​​​",
+    "tags": [],
+    "media": [
+      {
+        "type": "image",
+        "url": "https://wx3.sinaimg.cn/orj360/6860ce58gy1ikiwpcg8sfj20u01ba48r.jpg",
+        "alt": "",
+        "local": "assets/media/weibo/images/35923ddc8aa96924.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://wx2.sinaimg.cn/orj360/6860ce58gy1ikiwpaqxdhj20u00y1jyh.jpg",
+        "alt": "",
+        "local": "assets/media/weibo/images/78e9c8bd2c0c678d.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://wx3.sinaimg.cn/orj360/6860ce58gy1ikiwpb9cvwj20u00zbq90.jpg",
+        "alt": "",
+        "local": "assets/media/weibo/images/6daa60ffe8c360fc.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://wx1.sinaimg.cn/orj360/6860ce58gy1ikiwpbunjnj20u013q476.jpg",
+        "alt": "",
+        "local": "assets/media/weibo/images/f8254f760bad521c.jpg"
+      }
+    ],
+    "url": "https://weibo.com/1751174744/Ryl1nraJs",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    }
+  },
+  {
+    "id": "weibo-RylGatJdj",
+    "platform": "weibo",
+    "author": {
+      "id": "weibo-1727858283",
+      "name": "宝玉xp",
+      "handle": "@宝玉xp",
+      "avatar": "assets/media/weibo/avatars/1727b60a1a12ca93.jpg",
+      "avatar_url": "https://tva3.sinaimg.cn/crop.0.0.180.180.180/66fd066bjw1e8qgp5bmzyj2050050aa8.jpg?KID=imgbed,tva&Expires=1798621559&ssig=1wG2NEDjId",
+      "profile_url": "https://weibo.com/u/1727858283",
+      "verified": false,
+      "avatar_local": "assets/media/weibo/avatars/1727b60a1a12ca93.jpg"
+    },
+    "created_at": "2026-12-30T16:40:00+08:00",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "开源项目推荐：书籍翻译 Skill，支持 EPUB、MOBI、PDF、DOCX 或 Markdown 格式，能让 AI 并行翻完整本，输出支持逐段对照的双语离线网页，还能直接打包成电子书、Word 文档或 PDF。作者 Rainman\n\n翻译时，会先把全书拆成几十上百个小文本块，抽样整理出一份全书共享的术语表并统计词频，再分批派出多个 AI 分身并行翻译。每个分身只领自己那一小块、用到的词条和前后衔接的邻近段落，翻完单独存档，合并打包前还有脚本逐块核对原稿和译稿是否一一对应。\n\n另外它的漫画翻译做的挺有意思，不是走的图片翻译，虽然我觉得那样效果更好，不过成本会高一些，它走的是图片文字识别与原地覆盖，把气泡位置的文字和坐标用Python 的 Pillow 库识别出来，翻译走的是多模态，会比较准确，翻译后的文字用 HTML+CSS 覆盖在上面。\n\n运行前本机需要装好 Python 3.9 以上版本、Pandoc 和 Calibre（Windows 需通过 Linux 子系统 WSL 运行）。\n\n遇到扫描版或公式表格密集的复杂 PDF，建议先做文字识别或用 MinerU、Marker 这类版面解析工具转成 Markdown 再翻。\n\n项目地址：网页链接",
+    "tags": [],
+    "media": [
+      {
+        "type": "image",
+        "url": "https://wx4.sinaimg.cn/orj360/66fd066bly1ikizr9tr40j21401hck5t.jpg",
+        "alt": "",
+        "local": "assets/media/weibo/images/197899c0a8ba44b0.jpg"
+      }
+    ],
+    "url": "https://weibo.com/1727858283/RylGatJdj",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    },
+    "link_card": {
+      "title": "网页链接",
+      "summary": "",
+      "url": "https://github.com/deusyu/translate-book",
+      "domain": "github.com"
+    }
+  },
+  {
+    "id": "weibo-RylvhylvB",
+    "platform": "weibo",
+    "author": {
+      "id": "weibo-1727858283",
+      "name": "宝玉xp",
+      "handle": "@宝玉xp",
+      "avatar": "assets/media/weibo/avatars/1727b60a1a12ca93.jpg",
+      "avatar_url": "https://tva3.sinaimg.cn/crop.0.0.180.180.180/66fd066bjw1e8qgp5bmzyj2050050aa8.jpg?KID=imgbed,tva&Expires=1798621559&ssig=1wG2NEDjId",
+      "profile_url": "https://weibo.com/u/1727858283",
+      "verified": false,
+      "avatar_local": "assets/media/weibo/avatars/1727b60a1a12ca93.jpg"
+    },
+    "created_at": "2026-12-30T16:13:00+08:00",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "一个 GPT 6.3 Astra 和 Opus 5.6 做的小游戏，你扮演监狱囚犯，要努力别让肥皂掉了，不然就要被捡肥皂了。\n\n在线试玩：\n网页链接 宝玉xp的微博视频 ​​​",
+    "tags": [],
+    "media": [
+      {
+        "type": "image",
+        "url": "https://wx3.sinaimg.cn/orj480/66fd066bly1ikiyzbj5t4j21j80u041q.jpg",
+        "alt": "",
+        "local": "assets/media/weibo/images/eebaecda8ed0b8ac.jpg"
+      }
+    ],
+    "url": "https://weibo.com/1727858283/RylvhylvB",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    },
+    "link_card": {
+      "title": "网页链接",
+      "summary": "",
+      "url": "https://spawn.co/@kohei/dont-drop-the-soap",
+      "domain": "spawn.co"
+    }
+  },
+  {
+    "id": "weibo-RyljhjjV2",
+    "platform": "weibo",
+    "author": {
+      "id": "weibo-1727858283",
+      "name": "宝玉xp",
+      "handle": "@宝玉xp",
+      "avatar": "assets/media/weibo/avatars/1727b60a1a12ca93.jpg",
+      "avatar_url": "https://tva3.sinaimg.cn/crop.0.0.180.180.180/66fd066bjw1e8qgp5bmzyj2050050aa8.jpg?KID=imgbed,tva&Expires=1798621559&ssig=1wG2NEDjId",
+      "profile_url": "https://weibo.com/u/1727858283",
+      "verified": false,
+      "avatar_local": "assets/media/weibo/avatars/1727b60a1a12ca93.jpg"
+    },
+    "created_at": "2026-12-30T15:44:00+08:00",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "翁家翌最近提出了一个观点，就是启发式学习（Heuristic Learning，简称 HL），简单来说就是让代码不停的进化，从而能解决很多之前神经网络才能解决的问题。\n\n比如说让程序玩一个打砖块的游戏，一开始算法可能很简陋，只能追着小球跑，然后在玩的过程中，发现可以预判落点，再通过反复玩修复一些 edge cases，最终这段程序就能在打砖块上取得很不错的成绩。\n\n关键是这样的程序一旦训练成功，相比神经网络成本要低很多很多，只需要消耗 CPU 而不是 GPU。\n\n包括经典的依靠神经网络解决的下围棋、识别图片，都可以用这种不断优化程序的方式取得不错的成绩。\n\n还有引用机器手转笔，翁家翌给出的用 GPT 6.3 Astra 在仿真环境反复是动作、看轨迹、自己设计打分标准，最后训练出来的只有 365 字节的 Python 代码，效果已经相当惊人了。\n\n用代码比起神经网络还有一个很大的优势，就是反馈周期短，有没有效果马上就知道，已经调好的模块也不会改坏，相对于神经网络的黑盒子，代码更加透明和安全。\n\n但这种方式也有一些局限：\n1. 必须依赖大模型，人是不可能靠这种方式来反复训练提升代码的，但是大模型可以不知疲倦还可以成千上万个 Agent 一起搞\n2. 需要有一个可以量化的标准，这一点其实和现在强化学习很像，数学、编程这样有标准答案的就可以提升很快，但是没有统一标准的，比如写作风格之类，就很难\n3. 视觉任务还比较难，纯代码目前还比不上专门的视觉神经网络\n\n不过这个观点启发还是挺大的，我们日常用 Agent，很多任务，没必要每次都用模型跑一遍，固定成代码来跑又快又便宜。\n\n比如说很多人喜欢用 computer use 来做 e2e 测试，速度慢成本高，大部分场景换成 playwright 这种写 e2e 代码，要快捷稳定多了。\n\n更多细节整理在了：网页链接 宝玉xp的微博视频",
+    "tags": [],
+    "media": [
+      {
+        "type": "image",
+        "url": "https://wx3.sinaimg.cn/orj480/66fd066bly1ikj0acy1gnj20u80h0wez.jpg",
+        "alt": "",
+        "local": "assets/media/weibo/images/c250f72ff797e9d1.jpg"
+      }
+    ],
+    "url": "https://weibo.com/1727858283/RyljhjjV2",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    },
+    "link_card": {
+      "title": "网页链接",
+      "summary": "",
+      "url": "https://mp.weixin.qq.com/s/GopwUKaWYrmWJAObnJrQ2w",
+      "domain": "mp.weixin.qq.com"
+    }
   }
 ]
