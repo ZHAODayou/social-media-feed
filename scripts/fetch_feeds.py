@@ -149,7 +149,7 @@ def scrape_weibo_creator(page: Page, blogger: dict[str, Any], known: set[str]) -
         text = ""
         text_el = page.locator("div[class*='wbpro-feed-ogText'], div[class*='detail_wbtext']").first
         if text_el.count() > 0:
-            text = (text_el.text_content() or "").strip()
+            text = (text_el.inner_text() or "").strip()
 
         # Images & video poster (strictly scoped to wbpro-feed-content, excluding retweet/sidebar/avatars/icons)
         image_urls: list[str] = []
@@ -211,7 +211,7 @@ def scrape_weibo_creator(page: Page, blogger: dict[str, Any], known: set[str]) -
                         ahref = a_el.get_attribute("href") or ""
                         if ahref:
                             q_author_url = ahref if ahref.startswith("http") else f"https:{ahref}" if ahref.startswith("//") else f"https://weibo.com{ahref}"
-                q_text = (re_text_el.text_content() or "").strip()
+                q_text = (re_text_el.inner_text() or "").strip()
                 if q_author_name and q_text.startswith(f"@{q_author_name}"):
                     q_text = q_text[len(f"@{q_author_name}"):].strip()
             else:
@@ -245,7 +245,7 @@ def scrape_weibo_creator(page: Page, blogger: dict[str, Any], known: set[str]) -
                     page.wait_for_timeout(1800)
                     q_og = page.locator("div[class*='wbpro-feed-ogText'], div[class*='detail_wbtext']").first
                     if q_og.count() > 0:
-                        full_qt = (q_og.text_content() or "").strip()
+                        full_qt = (q_og.inner_text() or "").strip()
                         if len(full_qt) >= len(q_text.rstrip(".…展开 ")):
                             q_text = full_qt
                     q_fc = page.locator("div[class*='wbpro-feed-content']").first
@@ -345,8 +345,24 @@ def scrape_xhs_creator(page: Page, blogger: dict[str, Any], known: set[str]) -> 
         if page.locator("#detail-title").count() > 0:
             title = (page.locator("#detail-title").first.text_content() or "").strip()
         desc = ""
-        if page.locator("#detail-desc").count() > 0:
-            desc = (page.locator("#detail-desc").first.text_content() or "").strip()
+        note_id = pid.replace("xhs-", "", 1)
+        try:
+            state_desc = page.evaluate(
+                """(nid) => {
+                    const st = window.__INITIAL_STATE__;
+                    const map = st?.note?.noteDetailMap;
+                    if (!map) return '';
+                    const entry = map[nid] || Object.values(map).find(v => v?.note?.noteId === nid);
+                    return entry?.note?.desc || '';
+                }""",
+                note_id,
+            )
+            if state_desc:
+                desc = state_desc.strip()
+        except Exception:
+            pass
+        if not desc and page.locator("#detail-desc").count() > 0:
+            desc = (page.locator("#detail-desc").first.inner_text() or "").strip()
 
         created_at = ""
         date_el = page.locator(".bottom-container .date, .date").first
@@ -611,7 +627,7 @@ def scrape_x_creator(page: Page, blogger: dict[str, Any], known: set[str]) -> tu
             text = ""
             text_el = tw.locator("[data-testid='tweetText']").first
             if text_el.count() > 0:
-                text = (text_el.text_content() or "").strip()
+                text = (text_el.inner_text() or "").strip()
 
             image_urls: list[str] = []
             imgs = tw.locator("img[src*='pbs.twimg.com/media/']")
