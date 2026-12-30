@@ -23,6 +23,7 @@ BLOGGERS_PATH = DATA_DIR / "bloggers.json"
 POSTS_PATH = DATA_DIR / "posts.json"
 SEEN_PATH = DATA_DIR / "seen_ids.json"
 DEFAULT_PROFILE_DIR = Path.home() / ".social_media_playwright_profile"
+MAX_POSTS_PER_CREATOR = 15
 
 
 def load_known_ids() -> tuple[list[dict[str, Any]], dict[str, set[str]]]:
@@ -68,12 +69,13 @@ def scrape_weibo_creator(page: Page, blogger: dict[str, Any], known: set[str]) -
     candidates: list[tuple[str, str]] = []
     seen_mids: set[str] = set()
 
-    for i in range(min(card_count, 10)):
+    for i in range(min(card_count, 25)):
         card = cards.nth(i)
         card_text = (card.text_content() or "")
         if "置顶" in card_text[:60]:
             continue
         links = card.locator(f"a[href*='/{uid}/']" if uid else "a[href*='weibo.com/']")
+        hit_known = False
         for j in range(links.count()):
             href = links.nth(j).get_attribute("href") or ""
             m = re.search(r"(?:weibo\.com)?/(\d+)/([A-Za-z0-9]{6,})(?:\?|$)", href)
@@ -83,16 +85,20 @@ def scrape_weibo_creator(page: Page, blogger: dict[str, Any], known: set[str]) -
             if mid in seen_mids:
                 continue
             seen_mids.add(mid)
+            pid = f"weibo-{mid}"
+            if pid in known:
+                hit_known = True
+                break
             full_url = f"https://weibo.com/{post_uid}/{mid}"
-            candidates.append((f"weibo-{mid}", full_url))
+            candidates.append((pid, full_url))
             break
-        if len(candidates) >= 3:
+        if hit_known or len(candidates) >= MAX_POSTS_PER_CREATOR:
             break
 
     # Fallback: scan all links on page if card selector missed
-    if not candidates:
+    if not candidates and not seen_mids:
         all_links = page.locator(f"a[href*='/{uid}/']" if uid else "a[href*='weibo.com/']")
-        for j in range(min(all_links.count(), 40)):
+        for j in range(min(all_links.count(), 80)):
             href = all_links.nth(j).get_attribute("href") or ""
             m = re.search(r"(?:weibo\.com)?/(\d+)/([A-Za-z0-9]{6,})(?:\?|$)", href)
             if not m:
@@ -101,9 +107,12 @@ def scrape_weibo_creator(page: Page, blogger: dict[str, Any], known: set[str]) -
             if mid in seen_mids:
                 continue
             seen_mids.add(mid)
+            pid = f"weibo-{mid}"
+            if pid in known:
+                break
             full_url = f"https://weibo.com/{post_uid}/{mid}"
-            candidates.append((f"weibo-{mid}", full_url))
-            if len(candidates) >= 3:
+            candidates.append((pid, full_url))
+            if len(candidates) >= MAX_POSTS_PER_CREATOR:
                 break
 
     new_posts: list[dict[str, Any]] = []
@@ -207,11 +216,14 @@ def scrape_xhs_creator(page: Page, blogger: dict[str, Any], known: set[str]) -> 
         except Exception:
             pass
         seen_notes.add(note_id)
+        pid = f"xhs-{note_id}"
+        if pid in known:
+            break
         query = m.group(2) or ""
         query = re.sub(r"xsec_source=pc_user\b", "xsec_source=app_share", query)
         detail_url = f"https://www.xiaohongshu.com/explore/{note_id}{query}"
-        candidates.append((f"xhs-{note_id}", detail_url))
-        if len(candidates) >= 3:
+        candidates.append((pid, detail_url))
+        if len(candidates) >= MAX_POSTS_PER_CREATOR:
             break
 
     new_posts: list[dict[str, Any]] = []
@@ -271,7 +283,7 @@ def scrape_ig_creator(page: Page, blogger: dict[str, Any], known: set[str]) -> t
     candidates: list[str] = []
     seen_codes: set[str] = set()
 
-    for i in range(min(links.count(), 12)):
+    for i in range(min(links.count(), 25)):
         el = links.nth(i)
         href = el.get_attribute("href") or ""
         m = re.search(r"/(?:p|reel)/([A-Za-z0-9_-]+)/", href)
@@ -284,8 +296,10 @@ def scrape_ig_creator(page: Page, blogger: dict[str, Any], known: set[str]) -> t
         if code in seen_codes:
             continue
         seen_codes.add(code)
+        if f"ig-{code}" in known:
+            break
         candidates.append(code)
-        if len(candidates) >= 3:
+        if len(candidates) >= MAX_POSTS_PER_CREATOR:
             break
 
     new_posts: list[dict[str, Any]] = []
@@ -366,7 +380,7 @@ def scrape_x_creator(page: Page, blogger: dict[str, Any], known: set[str]) -> tu
     new_posts: list[dict[str, Any]] = []
     checked = 0
 
-    for i in range(min(tweets.count(), 8)):
+    for i in range(min(tweets.count(), 25)):
         tw = tweets.nth(i)
         ctx = tw.locator("[data-testid='socialContext']").first
         if ctx.count() > 0:
@@ -385,9 +399,7 @@ def scrape_x_creator(page: Page, blogger: dict[str, Any], known: set[str]) -> tu
         tid = m.group(2)
         pid = f"x-{tid}"
         if pid in known:
-            if checked >= 3:
-                break
-            continue
+            break
 
         post_url = f"https://x.com/{m.group(1)}/status/{tid}"
         created_at = ""
@@ -419,7 +431,7 @@ def scrape_x_creator(page: Page, blogger: dict[str, Any], known: set[str]) -> tu
             "text": text,
             "image_urls": image_urls,
         })
-        if checked >= 3:
+        if checked >= MAX_POSTS_PER_CREATOR:
             break
 
     return new_posts, None
