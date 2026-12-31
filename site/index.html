@@ -73,7 +73,24 @@
         </button>
       </div>
 
-      <div class="blogger-chips" id="blogger-chips" aria-label="按博主筛选"></div>
+      <div class="blogger-dropdown" id="blogger-dropdown" aria-label="按博主筛选">
+        <button class="tab blogger-dropdown-btn" id="blogger-dropdown-btn" type="button" aria-haspopup="true" aria-expanded="false">
+          <span id="blogger-dropdown-label">博主：全部</span>
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="m6 9 6 6 6-6"></path>
+          </svg>
+        </button>
+        <div class="blogger-dropdown-menu" id="blogger-dropdown-menu" hidden>
+          <div class="blogger-dropdown-head">
+            <input type="search" id="blogger-filter-input" placeholder="筛选博主..." aria-label="筛选博主" />
+            <div class="blogger-dropdown-actions">
+              <button type="button" id="blogger-select-all">全选</button>
+              <button type="button" id="blogger-clear-all">清空</button>
+            </div>
+          </div>
+          <div class="blogger-dropdown-list" id="blogger-dropdown-list"></div>
+        </div>
+      </div>
     </div>
   </header>
 

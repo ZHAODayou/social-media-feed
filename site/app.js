@@ -4,17 +4,32 @@
     const validPlatforms = new Set(["all", "weibo", "xiaohongshu", "instagram", "x"]);
     const params = new URLSearchParams(window.location.hash.replace(/^#/, ""));
     const p = params.get("platform") || localStorage.getItem("feed-platform") || "all";
-    const a = params.get("author") || localStorage.getItem("feed-author") || "all";
     const platform = validPlatforms.has(p) ? p : "all";
-    const validAuthor =
-      a === "all" || (data.bloggers || []).some((b) => b.id === a && (platform === "all" || b.platform === platform));
-    return { platform, authorId: validAuthor ? a : "all" };
+
+    const rawAuthors =
+      params.get("authors") ??
+      params.get("author") ??
+      localStorage.getItem("feed-authors") ??
+      "";
+    const validIds = new Set(
+      (data.bloggers || [])
+        .filter((b) => platform === "all" || b.platform === platform)
+        .map((b) => b.id)
+    );
+    const authorIds = new Set(
+      rawAuthors
+        .split(",")
+        .map((x) => x.trim())
+        .filter((id) => id && id !== "all" && validIds.has(id))
+    );
+    return { platform, authorIds };
   };
 
   const initialFilter = loadInitialFilter();
   const state = {
     platform: initialFilter.platform,
-    authorId: initialFilter.authorId,
+    authorIds: initialFilter.authorIds,
+    bloggerFilter: "",
     query: "",
     layout: localStorage.getItem("feed-layout") || "timeline",
     theme:
@@ -24,10 +39,11 @@
 
   const persistFilterState = () => {
     localStorage.setItem("feed-platform", state.platform);
-    localStorage.setItem("feed-author", state.authorId);
+    const authorsStr = Array.from(state.authorIds).join(",");
+    localStorage.setItem("feed-authors", authorsStr);
     const params = new URLSearchParams();
     if (state.platform !== "all") params.set("platform", state.platform);
-    if (state.authorId !== "all") params.set("author", state.authorId);
+    if (authorsStr) params.set("authors", authorsStr);
     const nextHash = params.toString() ? `#${params.toString()}` : "";
     if (window.location.hash !== nextHash) {
       history.replaceState(null, "", nextHash || window.location.pathname + window.location.search);
@@ -404,23 +420,74 @@
     localStorage.setItem("feed-theme", state.theme);
   };
 
-  const renderBloggers = () => {
-    const container = document.getElementById("blogger-chips");
-    const bloggers = (data.bloggers || []).filter(
+  const PLATFORM_DOT_CLASS = {
+    weibo: "dot-weibo",
+    xiaohongshu: "dot-xhs",
+    instagram: "dot-ig",
+    x: "dot-x",
+  };
+
+  const getVisibleBloggers = () =>
+    (data.bloggers || []).filter(
       (b) => state.platform === "all" || b.platform === state.platform
     );
-    if (!bloggers.length) {
-      container.innerHTML = "";
+
+  const updateBloggerDropdownLabel = () => {
+    const btn = document.getElementById("blogger-dropdown-btn");
+    const labelEl = document.getElementById("blogger-dropdown-label");
+    if (!btn || !labelEl) return;
+    const count = state.authorIds.size;
+    if (count === 0) {
+      labelEl.textContent = "博主：全部";
+      btn.classList.remove("has-selection");
+    } else if (count === 1) {
+      const onlyId = Array.from(state.authorIds)[0];
+      const b = (data.bloggers || []).find((x) => x.id === onlyId);
+      labelEl.textContent = `博主：${b ? b.name : "已选 1 位"}`;
+      btn.classList.add("has-selection");
+    } else {
+      labelEl.textContent = `博主：已选 ${count} 位`;
+      btn.classList.add("has-selection");
+    }
+  };
+
+  const renderBloggers = () => {
+    const listEl = document.getElementById("blogger-dropdown-list");
+    if (!listEl) return;
+    const bloggers = getVisibleBloggers();
+    const fq = state.bloggerFilter.trim().toLowerCase();
+    const matched = fq
+      ? bloggers.filter((b) => (b.name || "").toLowerCase().includes(fq) || (b.handle || "").toLowerCase().includes(fq))
+      : bloggers;
+
+    updateBloggerDropdownLabel();
+
+    if (!matched.length) {
+      listEl.innerHTML = `<div style="padding:12px;text-align:center;font-size:12px;color:var(--text-muted);">无匹配博主</div>`;
       return;
     }
-    container.innerHTML = [
-      `<button class="chip ${state.authorId === "all" ? "active" : ""}" data-author="all" type="button">全部博主</button>`,
-      ...bloggers.map(
-        (b) =>
-          `<button class="chip ${state.authorId === b.id ? "active" : ""}" data-author="${escapeHtml(b.id)}" type="button">${escapeHtml(b.name)} (${PLATFORM_NAMES[b.platform] || b.platform})</button>`
-      ),
-    ].join("");
+    listEl.innerHTML = matched
+      .map((b) => {
+        const checked = state.authorIds.has(b.id) ? "checked" : "";
+        const dotCls = PLATFORM_DOT_CLASS[b.platform] || "dot-x";
+        const platLabel = PLATFORM_NAMES[b.platform] || b.platform;
+        return `<label class="blogger-option">
+          <input type="checkbox" value="${escapeHtml(b.id)}" ${checked} />
+          <span class="dot ${dotCls}"></span>
+          <span class="blogger-option-name">${escapeHtml(b.name)}</span>
+          <span class="blogger-option-plat">${escapeHtml(platLabel)}</span>
+        </label>`;
+      })
+      .join("");
   };
+
+  const getMasonryColumnCount = () => {
+    if (window.innerWidth <= 600) return 1;
+    if (window.innerWidth <= 900) return 2;
+    return 3;
+  };
+
+  let lastMasonryCols = getMasonryColumnCount();
 
   const renderFeed = () => {
     const feedEl = document.getElementById("feed");
@@ -437,7 +504,7 @@
     const filtered = (data.posts || [])
       .filter((p) => {
         if (state.platform !== "all" && p.platform !== state.platform) return false;
-        if (state.authorId !== "all" && p.author?.id !== state.authorId) return false;
+        if (state.authorIds.size > 0 && !state.authorIds.has(p.author?.id)) return false;
         if (q) {
           const hay = [
             p.title,
@@ -460,7 +527,24 @@
       return;
     }
     emptyEl.hidden = true;
-    feedEl.innerHTML = filtered.map(renderCard).join("");
+
+    if (state.layout === "masonry") {
+      const cols = getMasonryColumnCount();
+      lastMasonryCols = cols;
+      if (cols <= 1) {
+        feedEl.innerHTML = `<div class="masonry-col">${filtered.map(renderCard).join("")}</div>`;
+      } else {
+        const buckets = Array.from({ length: cols }, () => []);
+        filtered.forEach((post, idx) => {
+          buckets[idx % cols].push(renderCard(post));
+        });
+        feedEl.innerHTML = buckets
+          .map((items) => `<div class="masonry-col">${items.join("")}</div>`)
+          .join("");
+      }
+    } else {
+      feedEl.innerHTML = filtered.map(renderCard).join("");
+    }
   };
 
   let xhsCarouselState = null;
@@ -584,7 +668,7 @@
     const btn = e.target.closest("button[data-platform]");
     if (!btn) return;
     state.platform = btn.dataset.platform;
-    state.authorId = "all";
+    state.authorIds.clear();
     document.querySelectorAll("#platform-tabs .tab").forEach((el) => {
       el.classList.toggle("active", el === btn);
     });
@@ -594,16 +678,84 @@
     renderFeed();
   });
 
-  document.getElementById("blogger-chips").addEventListener("click", (e) => {
-    const btn = e.target.closest("button[data-author]");
-    if (!btn) return;
-    state.authorId = btn.dataset.author;
-    document.querySelectorAll("#blogger-chips .chip").forEach((el) => {
-      el.classList.toggle("active", el === btn);
-    });
+  const bloggerDropdownEl = document.getElementById("blogger-dropdown");
+  const bloggerBtnEl = document.getElementById("blogger-dropdown-btn");
+  const bloggerMenuEl = document.getElementById("blogger-dropdown-menu");
+  const bloggerFilterInputEl = document.getElementById("blogger-filter-input");
+
+  const closeBloggerDropdown = () => {
+    if (!bloggerMenuEl || bloggerMenuEl.hidden) return;
+    bloggerMenuEl.hidden = true;
+    bloggerBtnEl?.setAttribute("aria-expanded", "false");
+  };
+
+  bloggerBtnEl?.addEventListener("click", (e) => {
+    e.stopPropagation();
+    const opening = bloggerMenuEl.hidden;
+    bloggerMenuEl.hidden = !opening;
+    bloggerBtnEl.setAttribute("aria-expanded", opening ? "true" : "false");
+    if (opening) {
+      bloggerFilterInputEl?.focus();
+    }
+  });
+
+  bloggerMenuEl?.addEventListener("click", (e) => {
+    e.stopPropagation();
+  });
+
+  bloggerFilterInputEl?.addEventListener("input", (e) => {
+    state.bloggerFilter = e.target.value;
+    renderBloggers();
+  });
+
+  document.getElementById("blogger-dropdown-list")?.addEventListener("change", (e) => {
+    const cb = e.target.closest("input[type='checkbox']");
+    if (!cb) return;
+    if (cb.checked) {
+      state.authorIds.add(cb.value);
+    } else {
+      state.authorIds.delete(cb.value);
+    }
+    updateBloggerDropdownLabel();
     persistFilterState();
     sessionStorage.setItem("feed-scroll-y", "0");
     renderFeed();
+  });
+
+  document.getElementById("blogger-select-all")?.addEventListener("click", () => {
+    const bloggers = getVisibleBloggers();
+    const fq = state.bloggerFilter.trim().toLowerCase();
+    const targets = fq
+      ? bloggers.filter((b) => (b.name || "").toLowerCase().includes(fq) || (b.handle || "").toLowerCase().includes(fq))
+      : bloggers;
+    targets.forEach((b) => state.authorIds.add(b.id));
+    persistFilterState();
+    sessionStorage.setItem("feed-scroll-y", "0");
+    renderBloggers();
+    renderFeed();
+  });
+
+  document.getElementById("blogger-clear-all")?.addEventListener("click", () => {
+    state.authorIds.clear();
+    persistFilterState();
+    sessionStorage.setItem("feed-scroll-y", "0");
+    renderBloggers();
+    renderFeed();
+  });
+
+  document.addEventListener("click", (e) => {
+    if (bloggerDropdownEl && !bloggerDropdownEl.contains(e.target)) {
+      closeBloggerDropdown();
+    }
+  });
+
+  window.addEventListener("resize", () => {
+    if (state.layout === "masonry") {
+      const nextCols = getMasonryColumnCount();
+      if (nextCols !== lastMasonryCols) {
+        renderFeed();
+      }
+    }
   });
 
   document.getElementById("search-input").addEventListener("input", (e) => {
@@ -688,6 +840,7 @@
     if (e.key === "Escape") {
       closeLightbox();
       closeXhsModal();
+      closeBloggerDropdown();
     } else if (!document.getElementById("xhs-modal").hidden && document.getElementById("lightbox").hidden) {
       if (e.key === "ArrowLeft") setXhsSlide(xhsCarouselState.idx - 1);
       else if (e.key === "ArrowRight") setXhsSlide(xhsCarouselState.idx + 1);
