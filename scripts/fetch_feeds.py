@@ -606,8 +606,9 @@ def clean_x_text(text: str) -> str:
         return ""
     s = text.replace("\r\n", "\n")
     # Collapse spurious single newlines inserted around @mentions by X's DOM
-    s = re.sub(r"(?<!\n)\n(@[A-Za-z0-9_]+)\n(?!\n)", r" \1 ", s)
-    s = re.sub(r"(?<!\n)[ \t]+\n(@[A-Za-z0-9_]+)[ \t]*\n(?!\n)", r" \1 ", s)
+    s = re.sub(r"(?<!\n)[ \t]*\n(@[A-Za-z0-9_]+)[ \t]*\n(?!\n)[ \t]*", r" \1 ", s)
+    s = re.sub(r"(^|\n{2,})(@[A-Za-z0-9_]+)[ \t]*\n(?!\n)[ \t]*", r"\1\2 ", s)
+    s = re.sub(r"\n{3,}", "\n\n", s)
     # Rejoin URLs split across lines by X's span-wrapped link rendering
     s = re.sub(r"(https?://)\s*\n\s*", r"\1", s)
     prev = None
