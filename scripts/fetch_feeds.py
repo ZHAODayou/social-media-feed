@@ -623,6 +623,20 @@ def clean_x_text(text: str) -> str:
     return s.strip()
 
 
+def align_x_zh_url_newlines(orig: str, zh: str) -> str:
+    if not orig or not zh:
+        return zh
+
+    def repl(m: re.Match[str]) -> str:
+        url = m.group(1)
+        stem = re.sub(r"^https?://(?:www\.)?", "", url).rstrip("….")[:24]
+        if stem and re.search(r"\n{2,}https?://(?:www\.)?" + re.escape(stem), orig):
+            return m.group(0)
+        return "\n" + url
+
+    return re.sub(r"\n{2,}(https?://[^\s\n]+)", repl, zh)
+
+
 def extract_x_tweet_text(text_el: Any) -> str:
     try:
         raw = text_el.evaluate(
@@ -783,7 +797,7 @@ def scrape_x_creator(page: Page, blogger: dict[str, Any], known: set[str]) -> tu
                 "image_urls": image_urls,
             }
             if text_zh:
-                post_obj["text_zh"] = text_zh
+                post_obj["text_zh"] = align_x_zh_url_newlines(text, text_zh)
             if source_lang:
                 post_obj["source_lang"] = source_lang
             new_posts.append(post_obj)
