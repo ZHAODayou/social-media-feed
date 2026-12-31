@@ -107,7 +107,12 @@ def enrich_x_posts(posts: list[dict[str, Any]]) -> int:
         has_media = bool(post.get("media"))
         has_time = bool(post.get("created_at"))
         has_quoted = bool(post.get("quoted"))
-        if has_media and has_time and has_quoted:
+        has_lang = (not post.get("text_zh") or bool(post.get("source_lang"))) and (
+            not isinstance(post.get("quoted"), dict)
+            or not post["quoted"].get("text_zh")
+            or bool(post["quoted"].get("source_lang"))
+        )
+        if has_media and has_time and has_quoted and has_lang:
             continue
 
         # Only query recent posts (<= 3 days) or posts missing created_at
@@ -165,6 +170,16 @@ def enrich_x_posts(posts: list[dict[str, Any]]) -> int:
                 post["media"] = new_media
                 changed = True
 
+        if post.get("text_zh") and not post.get("source_lang") and tweet.get("lang"):
+            post["source_lang"] = str(tweet["lang"]).strip().lower()
+            changed = True
+
+        if isinstance(post.get("quoted"), dict) and post["quoted"].get("text_zh") and not post["quoted"].get("source_lang"):
+            qt_obj = tweet.get("quote") or {}
+            if isinstance(qt_obj, dict) and qt_obj.get("lang"):
+                post["quoted"]["source_lang"] = str(qt_obj["lang"]).strip().lower()
+                changed = True
+
         if not has_quoted and isinstance(tweet.get("quote"), dict):
             qt = tweet["quote"]
             q_author = qt.get("author") or {}
@@ -174,6 +189,8 @@ def enrich_x_posts(posts: list[dict[str, Any]]) -> int:
                 "url": qt.get("url") or "",
                 "text": qt.get("text") or "",
             }
+            if qt.get("lang"):
+                q_entry["source_lang"] = str(qt["lang"]).strip().lower()
             if qt.get("created_timestamp"):
                 q_entry["created_at"] = datetime.fromtimestamp(
                     int(qt["created_timestamp"]), tz=CST

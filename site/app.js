@@ -76,20 +76,81 @@
       .replace(/"/g, "&quot;")
       .replace(/'/g, "&#39;");
 
-  const formatRichText = (text = "") => {
-    let safe = escapeHtml(text);
-    // #topic# (Weibo) or #hashtag (X / IG / XHS), avoiding HTML entities like &#39;
-    safe = safe.replace(
-      /(^|[^\w&])(#[^#\s<>]{1,32}#|#[^\s#<>,.!?;:]+)/g,
-      '$1<span class="tag-highlight">$2</span>'
-    );
-    // @mentions
-    safe = safe.replace(
-      /(@[A-Za-z0-9_\u4e00-\u9fa5-]{1,30})/g,
-      '<span class="tag-highlight">$1</span>'
-    );
-    return safe;
-  };
+    const LANG_NAME_MAP = {
+      en: "英语",
+      ja: "日语",
+      ko: "韩语",
+      fr: "法语",
+      de: "德语",
+      es: "西班牙语",
+      it: "意大利语",
+      pt: "葡萄牙语",
+      ru: "俄语",
+      ar: "阿拉伯语",
+      nl: "荷兰语",
+      pl: "波兰语",
+      tr: "土耳其语",
+      vi: "越南语",
+      th: "泰语",
+      id: "印尼语",
+    };
+
+    const getSourceLangLabel = (lang) => {
+      const raw = String(lang || "").trim();
+      if (!raw) return "外文";
+      return LANG_NAME_MAP[raw.toLowerCase()] || raw;
+    };
+
+    const formatRichText = (text = "", opts = {}) => {
+      const src = String(text || "");
+      const xLinks = Boolean(opts.xLinks);
+      const fullUrls = Array.isArray(opts.fullUrls) ? opts.fullUrls : [];
+      const tokenRe = /(https?:\/\/[^\s<>"'()]+)|(#[^#\s<>]{1,32}#|#[^\s#<>,.!?;:]+)|(@[A-Za-z0-9_\u4e00-\u9fa5-]{1,30})/g;
+      let out = "";
+      let lastIdx = 0;
+      for (const match of src.matchAll(tokenRe)) {
+        const idx = match.index ?? 0;
+        const raw = match[0];
+        out += escapeHtml(src.slice(lastIdx, idx));
+        if (match[1]) {
+          let url = raw;
+          let trail = "";
+          const trailMatch = url.match(/[.,;:!?）)」』]+$/);
+          if (trailMatch && !url.endsWith("...")) {
+            trail = trailMatch[0];
+            url = url.slice(0, -trail.length);
+          }
+          let href = url;
+          if ((href.endsWith("…") || href.endsWith("...")) && fullUrls.length) {
+            const stem = href.replace(/(?:…|\.\.\.)$/, "").replace(/^(https?:\/\/)(?:www\.)?/i, "");
+            const found = fullUrls.find((u) => u.replace(/^(https?:\/\/)(?:www\.)?/i, "").startsWith(stem));
+            if (found) href = found;
+          }
+          let display = url;
+          if (xLinks) {
+            display = url.replace(/^https?:\/\/(?:www\.)?/i, "").replace(/…$/, "");
+            if (display.length > 28) {
+              display = display.slice(0, 26) + "...";
+            } else if (url.endsWith("…") || url.endsWith("...")) {
+              display = display.replace(/\.{3}$/, "") + "...";
+            }
+          }
+          out += `<a class="rich-link" href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">${escapeHtml(display)}</a>${escapeHtml(trail)}`;
+        } else if (match[2]) {
+          const prev = idx > 0 ? src[idx - 1] : "";
+          if (prev && /[\w&]/.test(prev)) {
+            out += escapeHtml(raw);
+          } else {
+            out += `<span class="tag-highlight">${escapeHtml(raw)}</span>`;
+          }
+        } else if (match[3]) {
+          out += `<span class="tag-highlight">${escapeHtml(raw)}</span>`;
+        }
+        lastIdx = idx + raw.length;
+      }
+      out += escapeHtml(src.slice(lastIdx));
+      return out;
+    };
 
   const formatCount = (n) => {
     const num = Number(n || 0);
@@ -357,19 +418,21 @@
         </div>`
       : "";
 
-    const renderXTextBlock = (origText, zhText) => {
+    const renderXTextBlock = (origText, zhText, sourceLang) => {
+      const fullUrls = String(origText || "").match(/https?:\/\/[^\s<>"'()]+/g) || [];
       if (zhText && zhText !== origText) {
+        const langLabel = getSourceLangLabel(sourceLang);
         return `<div class="x-trans-wrap">
-          <div class="x-text">${formatRichText(zhText)}</div>
+          <div class="x-text">${formatRichText(zhText, { xLinks: true, fullUrls })}</div>
           <button type="button" class="x-trans-toggle" aria-expanded="false">
             <span aria-hidden="true">🌐</span>
-            <span>翻译自外文</span>
+            <span>翻译自 ${escapeHtml(langLabel)}</span>
             <span class="x-trans-action">显示原文</span>
           </button>
-          <div class="x-text-orig" hidden>${formatRichText(origText || "")}</div>
+          <div class="x-text-orig" hidden>${formatRichText(origText || "", { xLinks: true })}</div>
         </div>`;
       }
-      return `<div class="x-text">${formatRichText(origText || "")}</div>`;
+      return `<div class="x-text">${formatRichText(origText || "", { xLinks: true })}</div>`;
     };
 
     const qImgs = post.quoted && Array.isArray(post.quoted.images)
@@ -391,7 +454,7 @@
       post.quoted && (post.quoted.text || post.quoted.text_zh || qImgs.length)
         ? `<div class="x-quote">
             <div class="x-quote-header"><strong>${escapeHtml(post.quoted.author_name || "")}</strong> <span class="x-handle">${escapeHtml(post.quoted.author_handle || "")}</span></div>
-            ${renderXTextBlock(post.quoted.text || "", post.quoted.text_zh || "")}
+            ${renderXTextBlock(post.quoted.text || "", post.quoted.text_zh || "", post.quoted.source_lang || post.source_lang || "")}
             ${qGridHtml}
           </div>`
         : "";
@@ -417,7 +480,7 @@
                 <a class="platform-badge badge-x" href="${escapeHtml(post.url || "#")}" target="_blank" rel="noopener noreferrer">X ↗</a>
               </div>
             </div>
-            ${renderXTextBlock(post.text || "", post.text_zh || "")}
+            ${renderXTextBlock(post.text || "", post.text_zh || "", post.source_lang || "")}
             ${quoteHtml}
             ${gridHtml}
             <div class="x-footer">

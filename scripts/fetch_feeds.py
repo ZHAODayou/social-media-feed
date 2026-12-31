@@ -581,6 +581,91 @@ def scrape_ig_creator(page: Page, blogger: dict[str, Any], known: set[str]) -> t
     return new_posts, None
 
 
+X_LANG_CODE_TO_ZH: dict[str, str] = {
+    "en": "英语",
+    "ja": "日语",
+    "ko": "韩语",
+    "fr": "法语",
+    "de": "德语",
+    "es": "西班牙语",
+    "it": "意大利语",
+    "pt": "葡萄牙语",
+    "ru": "俄语",
+    "ar": "阿拉伯语",
+    "nl": "荷兰语",
+    "pl": "波兰语",
+    "tr": "土耳其语",
+    "vi": "越南语",
+    "th": "泰语",
+    "id": "印尼语",
+}
+
+
+def clean_x_text(text: str) -> str:
+    if not text:
+        return ""
+    s = text.replace("\r\n", "\n")
+    # Collapse spurious single newlines inserted around @mentions by X's DOM
+    s = re.sub(r"(?<!\n)\n(@[A-Za-z0-9_]+)\n(?!\n)", r" \1 ", s)
+    s = re.sub(r"(?<!\n)[ \t]+\n(@[A-Za-z0-9_]+)[ \t]*\n(?!\n)", r" \1 ", s)
+    # Rejoin URLs split across lines by X's span-wrapped link rendering
+    s = re.sub(r"(https?://)\s*\n\s*", r"\1", s)
+    prev = None
+    while prev != s:
+        prev = s
+        s = re.sub(
+            r"(https?://[^\s\n]+)\n([A-Za-z0-9\-._~/%?=&+#…]+)(?=\s|\n|$)",
+            r"\1\2",
+            s,
+        )
+    s = re.sub(r"[ \t]{2,}", " ", s)
+    return s.strip()
+
+
+def extract_x_tweet_text(text_el: Any) -> str:
+    try:
+        raw = text_el.evaluate(
+            """el => {
+              const walk = (node) => {
+                if (node.nodeType === 3) return node.nodeValue || '';
+                if (node.nodeType !== 1) return '';
+                const tag = node.tagName;
+                if (tag === 'BR') return '\\n';
+                if (tag === 'IMG') return node.getAttribute('alt') || '';
+                if (tag === 'A') return node.textContent || '';
+                let out = '';
+                for (const child of node.childNodes) {
+                  out += walk(child);
+                }
+                return out;
+              };
+              return walk(el);
+            }"""
+        )
+        if isinstance(raw, str) and raw.strip():
+            return clean_x_text(raw)
+    except Exception:
+        pass
+    return clean_x_text(text_el.inner_text() or "")
+
+
+def extract_x_source_lang(btn_locator: Any, text_el: Any) -> str:
+    try:
+        parent_text = (btn_locator.locator("xpath=..").inner_text() or "").strip()
+        m = re.search(r"翻译自\s*([^\s显示翻译原文]+)", parent_text)
+        if m:
+            return m.group(1).strip()
+    except Exception:
+        pass
+    try:
+        lang_attr = (text_el.get_attribute("lang") or "").strip().lower()
+        if lang_attr and lang_attr in X_LANG_CODE_TO_ZH:
+            return X_LANG_CODE_TO_ZH[lang_attr]
+    except Exception:
+        pass
+    return ""
+
+
 def scrape_x_creator(page: Page, blogger: dict[str, Any], known: set[str]) -> tuple[list[dict[str, Any]], str | None]:
     profile_url = blogger["profile_url"]
     page.goto(profile_url, wait_until="domcontentloaded", timeout=30000)
@@ -626,9 +711,10 @@ def scrape_x_creator(page: Page, blogger: dict[str, Any], known: set[str]) -> tu
 
             text = ""
             text_zh = ""
+            source_lang = ""
             text_el = tw.locator("[data-testid='tweetText']").first
             if text_el.count() > 0:
-                text = (text_el.inner_text() or "").strip()
+                text = extract_x_tweet_text(text_el)
 
                 show_orig_btn = tw.locator("button:has-text('显示原文'), span[role='button']:has-text('显示原文')").first
                 show_trans_btn = tw.locator(
@@ -638,17 +724,25 @@ def scrape_x_creator(page: Page, blogger: dict[str, Any], known: set[str]) -> tu
                 try:
                     if show_orig_btn.count() > 0 and show_orig_btn.is_visible():
                         text_zh = text
+                        source_lang = extract_x_source_lang(show_orig_btn, text_el)
                         show_orig_btn.click(timeout=1500)
                         page.wait_for_timeout(700)
-                        orig_t = (tw.locator("[data-testid='tweetText']").first.inner_text() or "").strip()
+                        orig_el = tw.locator("[data-testid='tweetText']").first
+                        orig_t = extract_x_tweet_text(orig_el)
+                        if not source_lang:
+                            source_lang = extract_x_source_lang(show_orig_btn, orig_el)
                         if orig_t and orig_t != text_zh:
                             text = orig_t
                         else:
                             text_zh = ""
                     elif show_trans_btn.count() > 0 and show_trans_btn.is_visible():
+                        source_lang = extract_x_source_lang(show_trans_btn, text_el)
                         show_trans_btn.click(timeout=1500)
                         page.wait_for_timeout(800)
-                        trans_t = (tw.locator("[data-testid='tweetText']").first.inner_text() or "").strip()
+                        trans_el = tw.locator("[data-testid='tweetText']").first
+                        trans_t = extract_x_tweet_text(trans_el)
+                        if not source_lang:
+                            source_lang = extract_x_source_lang(show_trans_btn, trans_el)
                         if trans_t and trans_t != text:
                             text_zh = trans_t
                 except Exception:
@@ -689,6 +783,8 @@ def scrape_x_creator(page: Page, blogger: dict[str, Any], known: set[str]) -> tu
             }
             if text_zh:
                 post_obj["text_zh"] = text_zh
+            if source_lang:
+                post_obj["source_lang"] = source_lang
             new_posts.append(post_obj)
             if len(new_posts) >= MAX_POSTS_PER_CREATOR:
                 break

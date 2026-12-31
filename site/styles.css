@@ -521,6 +521,16 @@ a {
   color: #1d9bf0;
 }
 
+.rich-link {
+  color: #1d9bf0;
+  text-decoration: none;
+  word-break: break-all;
+}
+
+.rich-link:hover {
+  text-decoration: underline;
+}
+
 .media-placeholder {
   width: 100%;
   aspect-ratio: 16 / 9;
@@ -586,7 +596,8 @@ a {
   white-space: pre-wrap;
 }
 
-.weibo-body .tag-highlight {
+.weibo-body .tag-highlight,
+.weibo-body .rich-link {
   color: #eb7350;
 }
 
