@@ -204,12 +204,12 @@
     const m = post.metrics || {};
     const imgs = (post.media || []).filter((x) => (x.type || "image") === "image");
     const gridHtml = imgs.length
-      ? `<div class="weibo-grid count-${Math.min(imgs.length, 9)}">
+      ? `<div class="weibo-grid count-${Math.min(imgs.length, 9)}" data-gallery="outer">
           ${imgs
             .slice(0, 9)
-            .map((it) => {
+            .map((it, i) => {
               const src = escapeHtml(getMediaSrc(it));
-              return `<img src="${src}" alt="${escapeHtml(it.alt || "")}" loading="lazy" data-lightbox="${src}" />`;
+              return `<img src="${src}" alt="${escapeHtml(it.alt || "")}" loading="lazy" data-lightbox="${src}" data-idx="${i}" />`;
             })
             .join("")}
         </div>`
@@ -264,12 +264,12 @@
               : "";
             const qImgs = Array.isArray(q.images) ? q.images : [];
             const qMediaHtml = qImgs.length
-              ? `<div class="weibo-grid count-${Math.min(qImgs.length, 9)}" style="margin-top:8px;margin-bottom:4px;">
+              ? `<div class="weibo-grid count-${Math.min(qImgs.length, 9)}" data-gallery="quoted" style="margin-top:8px;margin-bottom:4px;">
                   ${qImgs
                     .slice(0, 9)
-                    .map((it) => {
+                    .map((it, i) => {
                       const src = escapeHtml(getMediaSrc(it));
-                      return `<img src="${src}" alt="" loading="lazy" data-lightbox="${src}" />`;
+                      return `<img src="${src}" alt="" loading="lazy" data-lightbox="${src}" data-idx="${i}" />`;
                     })
                     .join("")}
                 </div>`
@@ -406,17 +406,25 @@
     const a = post.author || {};
     const m = post.metrics || {};
     const imgs = (post.media || []).filter((x) => (x.type || "image") === "image");
-    const gridHtml = imgs.length
-      ? `<div class="x-media-grid count-${Math.min(imgs.length, 4)}">
-          ${imgs
-            .slice(0, 4)
-            .map((it) => {
-              const src = escapeHtml(getMediaSrc(it));
-              return `<img src="${src}" alt="${escapeHtml(it.alt || "")}" loading="lazy" data-lightbox="${src}" />`;
-            })
-            .join("")}
-        </div>`
-      : "";
+    const renderXMediaGrid = (list, galleryName, extraClass = "") => {
+      if (!list.length) return "";
+      const visible = list.slice(0, 4);
+      const extraCount = list.length - 4;
+      return `<div class="x-media-grid ${extraClass} count-${Math.min(list.length, 4)}" data-gallery="${galleryName}">
+        ${visible
+          .map((it, i) => {
+            const src = escapeHtml(getMediaSrc(it));
+            const imgTag = `<img src="${src}" alt="${escapeHtml(it.alt || "")}" loading="lazy" data-lightbox="${src}" data-idx="${i}" />`;
+            if (i === 3 && extraCount > 0) {
+              return `<div class="x-media-tile">${imgTag}<span class="x-media-more">+${extraCount}</span></div>`;
+            }
+            return imgTag;
+          })
+          .join("")}
+      </div>`;
+    };
+
+    const gridHtml = renderXMediaGrid(imgs, "outer");
 
     const renderXTextBlock = (origText, zhText, sourceLang) => {
       const fullUrls = String(origText || "").match(/https?:\/\/[^\s<>"'()]+/g) || [];
@@ -438,17 +446,7 @@
     const qImgs = post.quoted && Array.isArray(post.quoted.images)
       ? post.quoted.images.filter((x) => typeof x === "string" || (x.type || "image") === "image")
       : [];
-    const qGridHtml = qImgs.length
-      ? `<div class="x-media-grid x-quote-media count-${Math.min(qImgs.length, 4)}">
-          ${qImgs
-            .slice(0, 4)
-            .map((it) => {
-              const src = escapeHtml(getMediaSrc(it));
-              return `<img src="${src}" alt="" loading="lazy" data-lightbox="${src}" />`;
-            })
-            .join("")}
-        </div>`
-      : "";
+    const qGridHtml = renderXMediaGrid(qImgs, "quoted", "x-quote-media");
 
     const quoteHtml =
       post.quoted && (post.quoted.text || post.quoted.text_zh || qImgs.length)
@@ -751,8 +749,8 @@
     const mainImg = document.getElementById("xhs-carousel-img");
     if (mainImg) {
       mainImg.addEventListener("click", () => {
-        document.getElementById("lightbox-img").src = mainImg.src;
-        document.getElementById("lightbox").hidden = false;
+        const list = (xhsCarouselState.imgs || []).map((it) => getMediaSrc(it)).filter(Boolean);
+        openLightbox(list.length ? list : [mainImg.src], xhsCarouselState.idx || 0);
       });
     }
   };
@@ -941,8 +939,35 @@
     const lbImg = e.target.closest("img[data-lightbox]");
     if (lbImg) {
       e.stopPropagation();
-      document.getElementById("lightbox-img").src = lbImg.dataset.lightbox;
-      document.getElementById("lightbox").hidden = false;
+      const card = lbImg.closest("[data-id]");
+      const galleryEl = lbImg.closest("[data-gallery]");
+      const igBox = lbImg.closest(".ig-media");
+      let list = [];
+      let startIdx = Number(lbImg.dataset.idx || 0);
+      if (card) {
+        const post = (data.posts || []).find((p) => p.id === card.dataset.id);
+        if (post) {
+          if (galleryEl?.dataset.gallery === "quoted" && Array.isArray(post.quoted?.images)) {
+            list = post.quoted.images
+              .filter((x) => typeof x === "string" || (x.type || "image") === "image")
+              .map((x) => getMediaSrc(x))
+              .filter(Boolean);
+          } else {
+            list = (post.media || [])
+              .filter((x) => (x.type || "image") === "image")
+              .map((x) => getMediaSrc(x))
+              .filter(Boolean);
+            if (igBox) {
+              startIdx = Number(igBox.dataset.carouselIdx || 0);
+            }
+          }
+        }
+      }
+      if (!list.length) {
+        list = [lbImg.dataset.lightbox];
+        startIdx = 0;
+      }
+      openLightbox(list, startIdx);
       return;
     }
 
@@ -959,18 +984,111 @@
     }
   });
 
+  // Lightbox gallery state & swipe navigation
+  const lightboxEl = document.getElementById("lightbox");
+  const lightboxImgEl = document.getElementById("lightbox-img");
+  const lightboxPrevEl = document.getElementById("lightbox-prev");
+  const lightboxNextEl = document.getElementById("lightbox-next");
+  const lightboxCounterEl = document.getElementById("lightbox-counter");
+  const lightboxStageEl = document.getElementById("lightbox-stage");
+  const lightboxState = { list: [], idx: 0 };
+
+  const renderLightboxSlide = () => {
+    const { list, idx } = lightboxState;
+    if (!list.length) return;
+    lightboxImgEl.src = list[idx];
+    const multi = list.length > 1;
+    lightboxPrevEl.hidden = !multi;
+    lightboxNextEl.hidden = !multi;
+    lightboxCounterEl.hidden = !multi;
+    if (multi) {
+      lightboxCounterEl.textContent = `${idx + 1} / ${list.length}`;
+    }
+  };
+
+  const openLightbox = (list, startIdx = 0) => {
+    if (!list || !list.length) return;
+    lightboxState.list = list;
+    lightboxState.idx = ((startIdx % list.length) + list.length) % list.length;
+    renderLightboxSlide();
+    lightboxEl.hidden = false;
+  };
+
+  const stepLightbox = (delta) => {
+    if (lightboxState.list.length <= 1) return;
+    const len = lightboxState.list.length;
+    lightboxState.idx = (lightboxState.idx + delta + len) % len;
+    renderLightboxSlide();
+  };
+
   // Close modals
   const closeLightbox = () => {
-    document.getElementById("lightbox").hidden = true;
+    lightboxEl.hidden = true;
+    lightboxImgEl.style.transform = "";
   };
   const closeXhsModal = () => {
     document.getElementById("xhs-modal").hidden = true;
   };
 
-  document.getElementById("lightbox-close").addEventListener("click", closeLightbox);
-  document.getElementById("lightbox").addEventListener("click", (e) => {
-    if (e.target.id === "lightbox") closeLightbox();
+  lightboxPrevEl.addEventListener("click", (e) => {
+    e.stopPropagation();
+    stepLightbox(-1);
   });
+  lightboxNextEl.addEventListener("click", (e) => {
+    e.stopPropagation();
+    stepLightbox(1);
+  });
+  document.getElementById("lightbox-close").addEventListener("click", closeLightbox);
+  lightboxEl.addEventListener("click", (e) => {
+    if (e.target === lightboxEl || e.target === lightboxStageEl) closeLightbox();
+  });
+
+  // Touch swipe in lightbox
+  let lbTouchStartX = 0;
+  let lbTouchStartY = 0;
+  let lbTouchDx = 0;
+  let lbSwiping = false;
+
+  lightboxStageEl.addEventListener(
+    "touchstart",
+    (e) => {
+      if (e.touches.length !== 1 || lightboxState.list.length <= 1) return;
+      lbTouchStartX = e.touches[0].clientX;
+      lbTouchStartY = e.touches[0].clientY;
+      lbTouchDx = 0;
+      lbSwiping = true;
+      lightboxImgEl.style.transition = "none";
+    },
+    { passive: true }
+  );
+
+  lightboxStageEl.addEventListener(
+    "touchmove",
+    (e) => {
+      if (!lbSwiping || e.touches.length !== 1) return;
+      const dx = e.touches[0].clientX - lbTouchStartX;
+      const dy = e.touches[0].clientY - lbTouchStartY;
+      if (Math.abs(dx) > Math.abs(dy)) {
+        lbTouchDx = dx;
+        lightboxImgEl.style.transform = `translateX(${dx * 0.35}px)`;
+      }
+    },
+    { passive: true }
+  );
+
+  const finishLightboxTouch = () => {
+    if (!lbSwiping) return;
+    lbSwiping = false;
+    lightboxImgEl.style.transition = "";
+    lightboxImgEl.style.transform = "";
+    if (Math.abs(lbTouchDx) > 45) {
+      stepLightbox(lbTouchDx < 0 ? 1 : -1);
+    }
+    lbTouchDx = 0;
+  };
+  lightboxStageEl.addEventListener("touchend", finishLightboxTouch, { passive: true });
+  lightboxStageEl.addEventListener("touchcancel", finishLightboxTouch, { passive: true });
+
   document.getElementById("xhs-modal-close").addEventListener("click", closeXhsModal);
   document.getElementById("xhs-modal").addEventListener("click", (e) => {
     if (e.target.id === "xhs-modal") closeXhsModal();
@@ -980,7 +1098,10 @@
       closeLightbox();
       closeXhsModal();
       closeBloggerDropdown();
-    } else if (!document.getElementById("xhs-modal").hidden && document.getElementById("lightbox").hidden) {
+    } else if (!lightboxEl.hidden) {
+      if (e.key === "ArrowLeft") stepLightbox(-1);
+      else if (e.key === "ArrowRight") stepLightbox(1);
+    } else if (!document.getElementById("xhs-modal").hidden) {
       if (e.key === "ArrowLeft") setXhsSlide(xhsCarouselState.idx - 1);
       else if (e.key === "ArrowRight") setXhsSlide(xhsCarouselState.idx + 1);
     }
