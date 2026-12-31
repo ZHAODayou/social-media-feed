@@ -1053,11 +1053,30 @@ a {
   word-break: break-word;
 }
 
-.x-trans-tag {
-  display: inline-block;
-  font-size: 11px;
-  color: var(--x-blue);
+.x-trans-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 0;
   margin-top: 4px;
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.x-trans-toggle:hover .x-trans-action {
+  text-decoration: underline;
+}
+
+.x-trans-action {
+  color: var(--x-blue);
+  font-weight: 500;
+}
+
+.x-quote-media {
+  margin-top: 8px;
 }
 
 .x-quote {

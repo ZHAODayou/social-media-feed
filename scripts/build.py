@@ -81,10 +81,12 @@ def build_rss_html(post: dict[str, Any], base_url: str) -> str:
             )
 
     quoted = post.get("quoted")
-    if isinstance(quoted, dict) and quoted.get("text"):
+    if isinstance(quoted, dict) and (quoted.get("text") or quoted.get("text_zh")):
         q_name = html.escape(quoted.get("author_name") or "")
         q_handle = html.escape(quoted.get("author_handle") or "")
-        q_text = html.escape(quoted.get("text") or "").replace("\n", "<br>")
+        q_zh = (quoted.get("text_zh") or "").strip()
+        q_orig = (quoted.get("text") or "").strip()
+        q_body = html.escape(q_zh or q_orig).replace("\n", "<br>")
         q_imgs_html = []
         for q_item in quoted.get("images") or []:
             q_src = q_item if isinstance(q_item, str) else (q_item.get("local") or q_item.get("url") or "")
@@ -97,7 +99,7 @@ def build_rss_html(post: dict[str, Any], base_url: str) -> str:
             )
         parts.append(
             f'<blockquote style="border-left:3px solid #ccc;padding-left:10px;color:#555;">'
-            f"<strong>{q_name}</strong> {q_handle}<br>{q_text}{''.join(q_imgs_html)}</blockquote>"
+            f"<strong>{q_name}</strong> {q_handle}<br>{q_body}{''.join(q_imgs_html)}</blockquote>"
         )
 
     origin = post.get("url") or ""

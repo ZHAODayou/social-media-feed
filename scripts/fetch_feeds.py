@@ -657,12 +657,26 @@ def scrape_x_creator(page: Page, blogger: dict[str, Any], known: set[str]) -> tu
             image_urls: list[str] = []
             imgs = tw.locator("img[src*='pbs.twimg.com/media/']")
             for k in range(imgs.count()):
-                src = imgs.nth(k).get_attribute("src") or ""
+                im = imgs.nth(k)
+                try:
+                    if im.locator("xpath=ancestor::div[@role='link' and @tabindex='0']").count() > 0:
+                        continue
+                except Exception:
+                    pass
+                src = im.get_attribute("src") or ""
+                if src:
+                    src = re.sub(r"([?&]name=)[^&]+", r"\1large", src)
                 if src and src not in image_urls:
                     image_urls.append(src)
             vids = tw.locator("video[poster]")
             for k in range(vids.count()):
-                poster = vids.nth(k).get_attribute("poster") or ""
+                vd = vids.nth(k)
+                try:
+                    if vd.locator("xpath=ancestor::div[@role='link' and @tabindex='0']").count() > 0:
+                        continue
+                except Exception:
+                    pass
+                poster = vd.get_attribute("poster") or ""
                 if poster and poster not in image_urls:
                     image_urls.append(poster)
 

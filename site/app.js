@@ -78,10 +78,10 @@
 
   const formatRichText = (text = "") => {
     let safe = escapeHtml(text);
-    // #topic# (Weibo) or #hashtag (X / IG / XHS)
+    // #topic# (Weibo) or #hashtag (X / IG / XHS), avoiding HTML entities like &#39;
     safe = safe.replace(
-      /(#[^#\s<>]{1,32}#|#[^\s#<>,.!?;:]+)/g,
-      '<span class="tag-highlight">$1</span>'
+      /(^|[^\w&])(#[^#\s<>]{1,32}#|#[^\s#<>,.!?;:]+)/g,
+      '$1<span class="tag-highlight">$2</span>'
     );
     // @mentions
     safe = safe.replace(
@@ -357,11 +357,42 @@
         </div>`
       : "";
 
+    const renderXTextBlock = (origText, zhText) => {
+      if (zhText && zhText !== origText) {
+        return `<div class="x-trans-wrap">
+          <div class="x-text">${formatRichText(zhText)}</div>
+          <button type="button" class="x-trans-toggle" aria-expanded="false">
+            <span aria-hidden="true">🌐</span>
+            <span>翻译自外文</span>
+            <span class="x-trans-action">显示原文</span>
+          </button>
+          <div class="x-text-orig" hidden>${formatRichText(origText || "")}</div>
+        </div>`;
+      }
+      return `<div class="x-text">${formatRichText(origText || "")}</div>`;
+    };
+
+    const qImgs = post.quoted && Array.isArray(post.quoted.images)
+      ? post.quoted.images.filter((x) => typeof x === "string" || (x.type || "image") === "image")
+      : [];
+    const qGridHtml = qImgs.length
+      ? `<div class="x-media-grid x-quote-media count-${Math.min(qImgs.length, 4)}">
+          ${qImgs
+            .slice(0, 4)
+            .map((it) => {
+              const src = escapeHtml(getMediaSrc(it));
+              return `<img src="${src}" alt="" loading="lazy" data-lightbox="${src}" />`;
+            })
+            .join("")}
+        </div>`
+      : "";
+
     const quoteHtml =
-      post.quoted && post.quoted.text
+      post.quoted && (post.quoted.text || post.quoted.text_zh || qImgs.length)
         ? `<div class="x-quote">
             <div class="x-quote-header"><strong>${escapeHtml(post.quoted.author_name || "")}</strong> <span class="x-handle">${escapeHtml(post.quoted.author_handle || "")}</span></div>
-            <div>${formatRichText(post.quoted.text)}</div>
+            ${renderXTextBlock(post.quoted.text || "", post.quoted.text_zh || "")}
+            ${qGridHtml}
           </div>`
         : "";
 
@@ -386,13 +417,7 @@
                 <a class="platform-badge badge-x" href="${escapeHtml(post.url || "#")}" target="_blank" rel="noopener noreferrer">X ↗</a>
               </div>
             </div>
-            ${
-              post.text_zh && post.text_zh !== post.text
-                ? `<div class="x-trans-tag">X 中文翻译</div>
-                   <div class="x-text">${formatRichText(post.text_zh)}</div>
-                   <div class="x-text-orig">${formatRichText(post.text || "")}</div>`
-                : `<div class="x-text">${formatRichText(post.text || "")}</div>`
-            }
+            ${renderXTextBlock(post.text || "", post.text_zh || "")}
             ${quoteHtml}
             ${gridHtml}
             <div class="x-footer">
@@ -516,6 +541,8 @@
             p.title,
             p.text,
             p.text_zh,
+            p.quoted?.text,
+            p.quoted?.text_zh,
             p.author?.name,
             p.author?.handle,
             ...(p.tags || []),
@@ -809,6 +836,22 @@
 
   // Delegated clicks inside feed
   document.getElementById("feed").addEventListener("click", (e) => {
+    // Toggle original text for translated X posts
+    const transBtn = e.target.closest(".x-trans-toggle");
+    if (transBtn) {
+      e.stopPropagation();
+      const wrap = transBtn.closest(".x-trans-wrap");
+      const origEl = wrap?.querySelector(".x-text-orig");
+      const actionEl = transBtn.querySelector(".x-trans-action");
+      if (origEl) {
+        const willShow = origEl.hidden;
+        origEl.hidden = !willShow;
+        transBtn.setAttribute("aria-expanded", willShow ? "true" : "false");
+        if (actionEl) actionEl.textContent = willShow ? "隐藏原文" : "显示原文";
+      }
+      return;
+    }
+
     // Carousel button (IG)
     const cBtn = e.target.closest(".carousel-btn");
     if (cBtn) {

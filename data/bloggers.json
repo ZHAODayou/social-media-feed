@@ -383,9 +383,10 @@
       "name": "郭明錤｜Ming-Chi Kuo",
       "handle": "@mingchikuo",
       "profile_url": "https://x.com/mingchikuo",
-      "avatar": "",
+      "avatar": "https://pbs.twimg.com/profile_images/1899476262839779328/cLKEoPBG_200x200.jpg",
       "verified": true,
-      "enabled": true
+      "enabled": true,
+      "avatar_url": "https://pbs.twimg.com/profile_images/1899476262839779328/cLKEoPBG_200x200.jpg"
     },
     {
       "id": "x-tfw2005",
@@ -536,8 +537,8 @@
       "name": "teortaxesTex",
       "handle": "@teortaxesTex",
       "profile_url": "https://x.com/teortaxesTex",
-      "avatar": "https://pbs.twimg.com/profile_images/254361840/dayou100_normal.jpg",
-      "avatar_url": "https://pbs.twimg.com/profile_images/254361840/dayou100_normal.jpg",
+      "avatar": "https://pbs.twimg.com/profile_images/2136070898398515200/c_ujuddF_200x200.png",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2136070898398515200/c_ujuddF_200x200.png",
       "verified": false,
       "enabled": true
     }

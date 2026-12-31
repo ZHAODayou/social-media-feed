@@ -191,6 +191,15 @@ def enrich_x_posts(posts: list[dict[str, Any]]) -> int:
             if q_entry["text"]:
                 post["quoted"] = q_entry
                 changed = True
+                # If outer tweet has no own media in fxtwitter, remove any leaked quoted images from post["media"]
+                if not (tweet.get("media") or {}).get("photos") and not (tweet.get("media") or {}).get("videos") and post.get("media"):
+                    q_bases = {qi["url"].split("?")[0] for qi in q_imgs if qi.get("url")}
+                    cleaned = [
+                        m_item for m_item in post["media"]
+                        if (m_item.get("url") if isinstance(m_item, dict) else m_item).split("?")[0] not in q_bases
+                    ]
+                    if len(cleaned) != len(post["media"]):
+                        post["media"] = cleaned
 
         if changed:
             enriched += 1

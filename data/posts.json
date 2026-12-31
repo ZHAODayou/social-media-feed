@@ -6,11 +6,11 @@
       "id": "x-mingchikuo",
       "name": "郭明錤｜Ming-Chi Kuo",
       "handle": "@mingchikuo",
-      "avatar": "assets/media/x/avatars/b82bcfeee1821d74.jpg",
-      "avatar_url": "https://pbs.twimg.com/profile_images/1899476262839779328/cLKEoPBG_400x400.jpg",
+      "avatar": "assets/media/x/avatars/7fb9110a90a1b318.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1899476262839779328/cLKEoPBG_200x200.jpg",
       "profile_url": "https://x.com/mingchikuo",
       "verified": true,
-      "avatar_local": "assets/media/x/avatars/b82bcfeee1821d74.jpg"
+      "avatar_local": "assets/media/x/avatars/7fb9110a90a1b318.jpg"
     },
     "created_at": "2026-12-22T23:30:00+08:00",
     "title": "",
@@ -21,7 +21,14 @@
     "quoted": {
       "author_name": "郭明錤｜Ming-Chi Kuo",
       "author_handle": "@mingchikuo",
-      "text": "https://x.com/mingchikuo/status/2134918434643439888"
+      "text": "Why did US Commerce Secretary Howard Lutnick and President Donald Trump, speaking just a day apart last week, both try to shift the focus of the AI chip smuggling debate away from whether Jensen Huang and Nvidia followed the law and whether the US government did its job, and instead pin the national security risks on where the chips are made (Taiwan)?  \n\nAt the Dec 17 Senate hearing, Lutnick brought up that the chips are made in Taiwan about 7 times. The next day at Mar-a-Lago, in a single stretch of remarks, Trump said the chips are made in China 5 times and in Taiwan twice. He even volunteered that Lutnick may not have stressed the point enough.\n\nWith both of them going out of their way to emphasize where the chips are made, it’s hard to see this as a coincidence.\n\n(Excerpts and sources are at the end. Trump's wording on where the chips are made also raises a geopolitical controversy, which I'm setting aside here.)\n\n1. A possible motive for shifting the focus\n\nThis may be because the Trump administration is about to face much heavier political scrutiny. Democrats take control of both chambers of Congress in January 2027. Beyond continuing to investigate whether Jensen and Nvidia violated export controls, they're expected to dig deeper into the administration's responsibility for its own decisions.\n\nShifting the focus to where chips are made may help move some of the responsibility for policy decisions onto the way the US semiconductor industry has been structured for decades. It also sets up a political defense ahead of time, in case later investigations turn up damaging information.\n\nBut stopping AI chip smuggling involves at least three things: manufacturing and logistics, export controls, and business models. Putting too much weight on where chips are made clearly oversimplifies the problem. The best counterexample: Google's TPUs are also made in Taiwan, so why haven't they drawn smuggling controversies on the scale of Nvidia GPUs?\n\nManufacturing, logistics, and business models do affect how hard smuggling is to stop. But that is a separate question from whether the government planned and enforced AI chip export controls in America's best interest. Enforcement being hard doesn't mean the government has met its policy and enforcement responsibilities, and that is the core question Congress will pursue.\n\n2. Potential investment risks\n\nIf this reasoning holds, the near-term impact on the stock market is limited. But as Democrats widen the investigations and step up accountability next year, earlier market concerns could flare up again, including whether Jensen can stay on as Nvidia CEO, Nvidia's corporate governance, and what tighter export controls would mean for GPU shipment momentum. Even if the AI chip export control bill the Senate passed on Dec 20 becomes law, there is still room to tighten export controls further.\n\nOne thing to watch: if Congress's wider investigations and new legislation cost the Trump administration its flexibility to use AI chip export controls as leverage in trade talks, US-China trade friction could become a new investment risk, including tighter rare earth export controls, higher tariffs, and another round of supply chain conflict.\n\n3. Supporting material: excerpts from Lutnick and Trump\n\n(1) Lutnick at the Senate hearing (Dec 17)\n\n“We keep talking about smuggling, but we don't talk about the fact that this is all built in Taiwan … Why isn’t that the first thing?”\n\nhttps://www.techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee/\n\n(2) Official press release from Republican Sen. Kevin Cramer (Dec 17)\n\nThe release from Cramer, a Republican, says directly that Lutnick tried to turn the Committee's attention to the risks created by chips being made in Taiwan.\n\n“When Lutnick attempted to turn the Committee’s attention to the vulnerabilities created by chips being manufactured in Taiwan …”\n\nhttps://www.cramer.senate.gov/news/press-releases/cramer-presses-commerce-secretary-lutnick-on-china-chip-diversion-export-control-enforcement-and-accountability\n\n(3) Trump at Mar-a-Lago (Dec 18)\n\nTrump even named Lutnick unprompted and reinforced the point Lutnick had made the day before, which makes it hard to see the two as a coincidence.\n\n“I'm not sure that Howard really said it strongly or strongly enough … They're made in Taiwan, to be exact. They're made in China. … Let’s not send them to the place that makes them. So it’s a pretty crazy situation …”\n\nhttps://trump-archive.com/item/a6cb5bcc-ffa5-499a-bad3-bb95a909c0f8",
+      "images": [
+        {
+          "type": "image",
+          "url": "https://pbs.twimg.com/media/HaC-8fqa8AAnXd7.jpg?name=orig",
+          "local": "assets/media/x/images/b2d315bd33847797.jpg"
+        }
+      ]
     },
     "metrics": {
       "likes": 258,
@@ -38,11 +45,11 @@
       "id": "x-mingchikuo",
       "name": "郭明錤｜Ming-Chi Kuo",
       "handle": "@mingchikuo",
-      "avatar": "assets/media/x/avatars/b82bcfeee1821d74.jpg",
-      "avatar_url": "https://pbs.twimg.com/profile_images/1899476262839779328/cLKEoPBG_400x400.jpg",
+      "avatar": "assets/media/x/avatars/7fb9110a90a1b318.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1899476262839779328/cLKEoPBG_200x200.jpg",
       "profile_url": "https://x.com/mingchikuo",
       "verified": true,
-      "avatar_local": "assets/media/x/avatars/b82bcfeee1821d74.jpg"
+      "avatar_local": "assets/media/x/avatars/7fb9110a90a1b318.jpg"
     },
     "created_at": "2026-12-22T23:30:00+08:00",
     "title": "",
@@ -53,7 +60,14 @@
     "quoted": {
       "author_name": "郭明錤｜Ming-Chi Kuo",
       "author_handle": "@mingchikuo",
-      "text": "https://x.com/mingchikuo/status/2134918419401089303"
+      "text": "美國商務部長 Lutnick 與總統 Trump 為何上週接連兩天，試圖將 AI 晶片走私引發的國安問題，從黃仁勳與 Nvidia 是否守法、政府是否盡責的究責焦點，轉而歸因於晶片製造地（台灣）？\n\nLutnick 在 12/17 的參議院聽證會上，約 7 次提及晶片在台灣製造。隔天，Trump 在海湖莊園的同一段談話中，5 次提及晶片在中國製造、2 次提及在台灣製造，甚至主動表示 Lutnick 可能還沒有充分強調這一點。\n\n兩人如此積極地強調晶片製造地，讓人很難將此視為巧合。\n\n（相關發言節錄與資料來源附於文末。Trump 對晶片製造地的表述另涉及地緣政治爭議，以下暫不討論。）\n\n1. 轉移焦點的可能潛在動機\n\n這可能與 Trump 政府即將面臨更大的政治究責壓力有關。民主黨將於 2027 年 1 月接掌國會兩院，屆時除了持續調查黃仁勳與 Nvidia 是否違反出口管制，預期也將擴大對 Trump 政府決策責任的追查。\n\n將討論焦點轉向晶片製造地，或許有助於將部分決策責任轉嫁給美國長期形成的半導體產業結構，為後續調查可能揭露的不利資訊預先建立政治防禦論述。\n\n然而，防堵 AI 晶片走私至少涉及三個面向，包括製造與物流、出口管制及商業模式。過度強調製造地對走私的影響，顯然過於簡化問題。最好的反例是，同樣在台灣製造的 Google TPU，為何至今未見與 Nvidia GPU 相同規模的走私爭議？\n\n製造與物流，以及商業模式，確實會影響防堵走私的客觀難度，但這與政府對 AI 晶片出口管制的規劃與執行是否符合美國的最大利益，是兩回事。執法存在客觀難度，並不代表政府已經盡到應有的政策與執法責任，這正是國會將會追究的核心問題。\n\n2. 潛在投資風險\n\n若上述推論成立，短期內對股市的影響有限。然而，隨著明年民主黨擴大調查範圍並加強究責力度，市場先前的疑慮可能再度升高，包括黃仁勳能否續任 Nvidia CEO、Nvidia 的公司治理，以及出口管制加嚴對 GPU 出貨動能的影響。即便美國參議院已經於 12/20 通過的 AI 晶片出口管制法案最終生效，未來仍有進一步加嚴出口管制的空間。\n\n需注意的是，若國會擴大調查與立法後，使 Trump 政府失去以 AI 晶片出口管制作為貿易談判籌碼的彈性，美中貿易摩擦也可能成為新的投資風險，包括稀土出口管制收緊、關稅上調及供應鏈衝突再度升級等。\n\n3. 補充資料：Lutnick 與 Trump 的發言節錄\n\n(1) Lutnick 在參議院聽證會上的發言（12/17）\n\n「我們一直在討論走私，卻沒有討論這些晶片都是在台灣製造的。……為什麼這不是我們優先討論的事情？」\n\n“We keep talking about smuggling, but we don't talk about the fact that this is all built in Taiwan … Why isn’t that the first thing?”\n\nhttps://www.techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee/\n\n(2) 共和黨參議員 Kevin Cramer 的官方新聞稿（12/17）\n\n共和黨參議員 Cramer 的官方新聞稿直接指出，Lutnick 試圖將委員會的注意力轉向晶片在台灣製造所衍生的風險。\n\n“When Lutnick attempted to turn the Committee’s attention to the vulnerabilities created by chips being manufactured in Taiwan …”\n\nhttps://www.cramer.senate.gov/news/press-releases/cramer-presses-commerce-secretary-lutnick-on-china-chip-diversion-export-control-enforcement-and-accountability\n\n(3) Trump 在海湖莊園的發言（12/18）\n\nTrump 甚至主動點名 Lutnick，並強化其前一天的論述，讓人很難將兩人的呼應視為巧合。\n\n「我不確定 Howard（Lutnick）是否已經充分強調這一點。……確切地說，晶片是在台灣製造的，是在中國製造的。……我們卻說，別把晶片送到製造晶片的地方。這情況實在很荒謬。」\n\n“I'm not sure that Howard really said it strongly or strongly enough … They're made in Taiwan, to be exact. They're made in China. … Let’s not send them to the place that makes them. So it’s a pretty crazy situation …”\n\nhttps://trump-archive.com/item/a6cb5bcc-ffa5-499a-bad3-bb95a909c0f8",
+      "images": [
+        {
+          "type": "image",
+          "url": "https://pbs.twimg.com/media/HaC-35gbUAAbBWE.jpg?name=orig",
+          "local": "assets/media/x/images/6ece793f3c0ab8cc.jpg"
+        }
+      ]
     },
     "metrics": {
       "likes": 290,
@@ -403,7 +417,8 @@
     "quoted": {
       "author_name": "Jiayi Weng",
       "author_handle": "Trinkle23897",
-      "text": "No neural nets. No gradient descent. Just code.\nOn ImageNet, heuristic classifier beats AlexNet by 10 percentage points.\nAt Go, the LLM itself won 19% of its games against Pachi. The 2000 lines of C++ it wrote won 75%.\nMy bet is that the first AGI will be a neural net. And it’ll"
+      "text": "No neural nets. No gradient descent. Just code.\nOn ImageNet, heuristic classifier beats AlexNet by 10 percentage points.\nAt Go, the LLM itself won 19% of its games against Pachi. The 2000 lines of C++ it wrote won 75%.\nMy bet is that the first AGI will be a neural net. And it’ll write the first one that isn’t. Here is why:\nhttps://trinkle23897.github.io/beating-neural-nets/",
+      "images": []
     }
   },
   {
@@ -3514,10 +3529,11 @@
       "id": "x-mingchikuo",
       "name": "郭明錤｜Ming-Chi Kuo",
       "handle": "@mingchikuo",
-      "avatar": "",
-      "avatar_url": "",
+      "avatar": "assets/media/x/avatars/7fb9110a90a1b318.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1899476262839779328/cLKEoPBG_200x200.jpg",
       "profile_url": "https://x.com/mingchikuo",
-      "verified": false
+      "verified": false,
+      "avatar_local": "assets/media/x/avatars/7fb9110a90a1b318.jpg"
     },
     "created_at": "2026-12-26T23:45:00+08:00",
     "source": "",
@@ -3542,10 +3558,11 @@
       "id": "x-mingchikuo",
       "name": "郭明錤｜Ming-Chi Kuo",
       "handle": "@mingchikuo",
-      "avatar": "",
-      "avatar_url": "",
+      "avatar": "assets/media/x/avatars/7fb9110a90a1b318.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1899476262839779328/cLKEoPBG_200x200.jpg",
       "profile_url": "https://x.com/mingchikuo",
-      "verified": false
+      "verified": false,
+      "avatar_local": "assets/media/x/avatars/7fb9110a90a1b318.jpg"
     },
     "created_at": "2026-12-26T23:45:00+08:00",
     "source": "",
@@ -3569,10 +3586,11 @@
       "id": "x-mingchikuo",
       "name": "郭明錤｜Ming-Chi Kuo",
       "handle": "@mingchikuo",
-      "avatar": "",
-      "avatar_url": "",
+      "avatar": "assets/media/x/avatars/7fb9110a90a1b318.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1899476262839779328/cLKEoPBG_200x200.jpg",
       "profile_url": "https://x.com/mingchikuo",
-      "verified": false
+      "verified": false,
+      "avatar_local": "assets/media/x/avatars/7fb9110a90a1b318.jpg"
     },
     "created_at": "2026-12-26T13:45:00+08:00",
     "source": "",
@@ -3593,7 +3611,9 @@
       "author_handle": "@mingchikuo",
       "url": "https://x.com/mingchikuo/status/2137089450912170246",
       "text": "US President Donald Trump says he’ll sign the Export Controls Modernization Act of 2026 (S.6088), signaling a shift in his leverage with China from “the power to decide” to “the power to implement” export controls. For investors, the two key factors to watch are how aggressively the US implements S.6088 and new proposals for even tighter export controls.\n\nHere are the key points.\n\n1. The congressional calendar and statutory deadline rule out a pocket veto. With such strong bipartisan support for S.6088, a formal veto would likely only delay the legislation. Even if this Congress runs out of time to override it, the next could pass the bill again and likely have the votes to override another veto.\n\nA veto would also hurt Trump politically in two ways. First, he’d face renewed criticism for being soft on China. Second, another veto override so soon after the Epstein files bill would weaken his political clout.\n\n2. That’s why signing S.6088 may be Trump’s safest political move. As Trump himself put it, “a lot of the details are up to the president.” Even after signing, he can still influence how strictly and how quickly the controls are implemented.\n\nFor example, the Commerce Department can still approve export licenses for less advanced AI chips on a case-by-case basis, subject to the bill’s requirements, including at least 15 days’ advance notice to the relevant congressional committees. It will also set the licensing threshold for cloud computing power, while the deadline for issuing new chipmaking equipment export rules can be extended by up to 90 days under certain conditions.\n\n3. Even with congressional oversight, that flexibility gives Trump political leverage. Take the new chipmaking equipment rules that have raised concerns among US allies like the Netherlands and Japan. If S.6088 becomes law around year-end, the deadline for issuing these rules could be extended from late May to late August 2027, well past July 10, when the US-China trade truce is set to expire.\n\nThe need to coordinate with allies could also give Trump political cover to seek an extension, preserving his leverage with Beijing while reducing the risk of looking soft on China.\n\n4. After Trump said he’d sign the bill, China again warned of retaliation but offered no specifics. China may be waiting to see how US implements the new controls. If China doesn’t take concrete retaliatory measures immediately after Trump signs, the market reaction to the bill’s passage and signing will likely have run its course, at least for now. Over the next few months, the focus will shift to how strictly and how quickly the US implements S.6088 and how China responds.\n\nSeparately, Democratic Rep. Bill Foster plans to introduce legislation in January to tighten export controls on advanced AI chips. His proposal could move stocks even before the details of S.6088’s implementation become clear, making it another key near-term factor for investors.",
-      "created_at": "2026-12-27T15:33:24+08:00"
+      "created_at": "2026-12-27T15:33:24+08:00",
+      "images": [],
+      "text_zh": "美国总统唐纳德·特朗普表示，他将签署《2026年出口管制现代化法案》（S.6088），标志着他在对华博弈中的筹码正从“决定权”转向“实施权”。对投资者而言，需要关注的两个关键因素是：美国将以多大力度实施S.6088，以及是否会提出进一步收紧出口管制的新方案。\n\n以下是要点。\n\n1. 国会的日程安排和法定时限排除了口袋否决的可能。S.6088获得了两党如此强有力的支持，正式否决很可能只会推迟该法案的生效。即使本届国会已没有足够时间推翻否决，下届国会也可以重新通过该法案，而且很可能有足够票数推翻再次否决。\n\n否决还会在两个方面损害特朗普的政治利益。首先，他将再次因对华软弱而受到批评。其次，在《爱泼斯坦档案法案》之后不久再次遭到否决推翻，将削弱他的政治影响力。\n\n2. 因此，签署S.6088可能是特朗普在政治上最稳妥的选择。正如特朗普本人所说，“很多细节都由总统决定。”即使签署法案，他仍能影响出口管制的执行力度和速度。\n\n例如，商务部仍可在符合法案要求的前提下，逐案批准先进程度较低的人工智能芯片出口许可，包括至少提前15天通知相关国会委员会。商务部还将设定云计算算力的许可门槛，而在特定条件下，制定新的芯片制造设备出口管制规则的期限最多可延长90天。\n\n3. 即使受到国会监督，这种灵活性仍能赋予特朗普政治筹码。以新的芯片制造设备管制规则为例，这些规则已引发荷兰、日本等美国盟友的担忧。如果S.6088在年底前后成为法律，制定这些规则的期限就可能从2027年5月下旬延长至8月下旬，远远超过美中贸易休战协议定于7月10日到期的时间。\n\n与盟友协调的需要也可能为特朗普寻求延期提供政治掩护，让他在保留对北京的筹码的同时，降低显得对华软弱的风险。\n\n4. 特朗普表示将签署该法案后，中国再次警告将采取报复措施，但未给出具体内容。中国可能在等待观察美国将如何实施新的出口管制。如果特朗普签署法案后，中国没有立即采取具体的报复措施，那么市场对法案通过和签署的反应很可能已经结束，至少目前如此。未来几个月，关注点将转向美国将以多大力度、多快速度实施S.6088，以及中国将如何回应。\n\n此外，民主党众议员比尔·福斯特计划于1月提出一项法案，收紧对先进人工智能芯片的出口管制。他的提案可能在S.6088的实施细节明朗之前就推动相关股票波动，使其成为投资者近期需要关注的另一个关键因素。"
     }
   },
   {
@@ -4068,10 +4088,11 @@
       "id": "x-mingchikuo",
       "name": "郭明錤｜Ming-Chi Kuo",
       "handle": "@mingchikuo",
-      "avatar": "",
-      "avatar_url": "",
+      "avatar": "assets/media/x/avatars/7fb9110a90a1b318.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1899476262839779328/cLKEoPBG_200x200.jpg",
       "profile_url": "https://x.com/mingchikuo",
-      "verified": true
+      "verified": true,
+      "avatar_local": "assets/media/x/avatars/7fb9110a90a1b318.jpg"
     },
     "created_at": "2026-12-27T16:15:09.000Z",
     "source": "",
@@ -4092,7 +4113,8 @@
       "author_handle": "@mingchikuo",
       "url": "https://x.com/mingchikuo/status/2137089432662773819",
       "text": "美國總統 Trump 表示將簽署《2026 年出口管制現代化法案》（S.6088），意味著他對中國的談判籌碼正從出口管制的「決定權」轉向「執行權」。後續牽動股市的兩大變數，是 S.6088 的執行力道與更嚴格的出口管制提案。\n\n幾個重點如下：\n\n1. 受限於國會議程與法定期限，Trump 無法行使口袋否決權。考量國會兩黨對通過 S.6088 的高度共識，即使 Trump 正式否決且本屆國會來不及推翻，下屆國會也可重新提案，且很可能仍有足夠票數推翻否決。\n\n換言之，否決很可能只能延後立法，卻得承擔兩項政治風險。一是再度被質疑對中軟弱，二是繼 Epstein 案後，若短期內兩度遭國會推翻否決，將削弱 Trump 的政治影響力。\n\n2. 因此，簽署 S.6088 可能是 Trump 政治成本最低的選擇。正如他所說，「許多細節取決於總統」（“a lot of the details are up to the president”）。即使簽署，Trump 仍可透過行政權影響出口管制的執行強度與節奏。\n\n例如，美國商務部仍可依法定條件逐案核發次一級 AI 晶片的出口許可（核准前至少 15 天須通知國會相關委員會），亦負責訂定雲端算力使用的管制門檻。此外，半導體設備管制新規的公布期限，在符合特定條件下可延後最多 90 天。\n\n3. 即使受到國會監督，執行面的彈性仍能為 Trump 創造政治籌碼。以荷蘭、日本等盟友關切的半導體設備管制新規為例，若 S.6088 於年底前後生效，其公布期限可從 2027 年 5 月底延至 8 月下旬，晚於美中貿易休戰到期日（2027 年 7 月 10 日）。\n\n值得注意的是，與盟友協調的需要，反而為 Trump 提供了爭取延期的政治理由，既能保留對中談判籌碼，又可降低被批評對中軟弱的風險。\n\n4. Trump 表示將簽署 S.6088 後，中國再次警告將反制，但未提出具體措施，可能仍在觀察美方後續如何執行。若中國未在 Trump 正式簽署後立即採取實質反制措施，則 S.6088 立法與簽署對股市的短期影響可望暫告一段落。接下來幾個月，觀察重點將轉向美方執行 S.6088 的強度與節奏，以及中方如何回應。\n\n此外，民主黨眾議員 Bill Foster 計畫於明年 1 月提出更嚴格的 AI 晶片出口管制法案。這項新提案可能在 S.6088 的執行細節明朗前就先牽動股市，也是短期內需高度關注的另一個潛在變數。",
-      "created_at": "2026-12-27T15:33:20+08:00"
+      "created_at": "2026-12-27T15:33:20+08:00",
+      "images": []
     }
   },
   {
@@ -4102,10 +4124,11 @@
       "id": "x-mingchikuo",
       "name": "郭明錤｜Ming-Chi Kuo",
       "handle": "@mingchikuo",
-      "avatar": "",
-      "avatar_url": "",
+      "avatar": "assets/media/x/avatars/7fb9110a90a1b318.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1899476262839779328/cLKEoPBG_200x200.jpg",
       "profile_url": "https://x.com/mingchikuo",
-      "verified": true
+      "verified": true,
+      "avatar_local": "assets/media/x/avatars/7fb9110a90a1b318.jpg"
     },
     "created_at": "2026-12-27T07:33:24.000Z",
     "source": "",
@@ -5618,14 +5641,7 @@
     "title": "",
     "text": "我靠这是什么拉马努金式编程…",
     "tags": [],
-    "media": [
-      {
-        "type": "image",
-        "url": "https://pbs.twimg.com/amplify_video_thumb/2137789495198269440/img/GHWWu7awkxcaHfwN.jpg",
-        "alt": "",
-        "local": "assets/media/x/images/8899ca9c3bba3f17.jpg"
-      }
-    ],
+    "media": [],
     "url": "https://x.com/turingou/status/2137839627814027413",
     "metrics": {
       "likes": 0,
@@ -5645,7 +5661,8 @@
           "url": "https://pbs.twimg.com/amplify_video_thumb/2137789495198269440/img/GHWWu7awkxcaHfwN.jpg",
           "local": "assets/media/x/images/8899ca9c3bba3f17.jpg"
         }
-      ]
+      ],
+      "text_zh": "我用没有任何神经网络、没有任何人类演示、也完全没有任何外部奖励的方式，仅凭 365 字节的 Python 代码（包含权重），就完成了今天的宇树笔旋转任务，而且仍然具备泛化能力！\n\nplay=lambda e:([],[[\n    ((ord(c)+26)%226-127)*.014 for c in (\n        'Æ«x¤sUɡų|Ŧ®kbLYrZ2S<ûS>9:.=^QU78nŬng%UJYC<7/'\n        '827;4KtŤ`_dEţ4);X-1F3+IPCVA@ÇżƀŻ|gwų|šbjw[bL'\n        '^ 55PG7V,\"D?=`HbŲ~`Ű£ƁŸbfFgeq}ŧpO=ÛE?[?8K.5I'\n        'L@K<%4$ý%EÔá/c]\";AI8ɡŬqŹuq¢ŰR0viX?![ìfohq#Èä'\n    )[int((\n        ((e[3]+1j*e[4])**1e-6).imag*-15278875\n        -139.94*e[2]+18.299+i\n    )%48/6)::8]\n] for i in range(48)])\n\n通过 Astra 6.3（max）+ 启发式学习找到。这种方法现在确实可以应用于任何机器人任务。方法详见下方我的博客文章，你也可以自己复现或动手试试！"
     }
   },
   {
@@ -5695,20 +5712,7 @@
     "title": "",
     "text": "这个好好啊，直接在家里，不需要依赖嘉立创，就可以做所有电子产品了",
     "tags": [],
-    "media": [
-      {
-        "type": "image",
-        "url": "https://pbs.twimg.com/media/Hao_egjbgAM__4y?format=jpg&name=360x360",
-        "alt": "",
-        "local": "assets/media/x/images/d957bbe3040a7873.jpg"
-      },
-      {
-        "type": "image",
-        "url": "https://pbs.twimg.com/media/Hao_fJEaMAAcKnB?format=jpg&name=240x240",
-        "alt": "",
-        "local": "assets/media/x/images/16867ea2fc217f7a.jpg"
-      }
-    ],
+    "media": [],
     "url": "https://x.com/turingou/status/2137805327924187413",
     "metrics": {
       "likes": 0,
@@ -5733,7 +5737,8 @@
           "url": "https://pbs.twimg.com/media/Hao_fJEaMAAcKnB.jpg?name=orig",
           "local": "assets/media/x/images/d97dc69867c0ec46.jpg"
         }
-      ]
+      ],
+      "text_zh": "你的设计值得从屏幕走向现实。\n\n认识一下 Iterx A1，我们的桌面 PCB 打印机。\n\n现已开放预订。"
     }
   },
   {
@@ -5755,14 +5760,7 @@
     "title": "",
     "text": "Codex 终于开始发力它的云端环境了吗",
     "tags": [],
-    "media": [
-      {
-        "type": "image",
-        "url": "https://pbs.twimg.com/media/Hapa11KawAA3nPI.jpg",
-        "alt": "",
-        "local": "assets/media/x/images/a52fbecdaa9ed42c.jpg"
-      }
-    ],
+    "media": [],
     "url": "https://x.com/turingou/status/2137758573086257629",
     "metrics": {
       "likes": 0,
@@ -5782,7 +5780,8 @@
           "url": "https://pbs.twimg.com/media/Hapa11KawAA3nPI.jpg",
           "local": "assets/media/x/images/a52fbecdaa9ed42c.jpg"
         }
-      ]
+      ],
+      "text_zh": "现在，你可以直接在 iPhone 上构建并预览 iPhone 应用 \n\n无论在桌面端还是移动端，只需在 Codex Cloud 中描述你想构建的 iOS 应用，就能在聊天界面旁实时预览并交互，边预览边迭代。\n\n无需配置 Xcode。"
     }
   },
   {
@@ -11121,7 +11120,8 @@
       "author_handle": "@1umsensor",
       "url": "https://x.com/1umsensor/status/2138231865647726709",
       "text": "https://github.com/shibten/SOLBE\nipaとソースを公開しました\n名前はSOLBEにしました",
-      "created_at": "2026-12-30T19:12:57+08:00"
+      "created_at": "2026-12-30T19:12:57+08:00",
+      "images": []
     }
   },
   {
@@ -11156,7 +11156,8 @@
       "author_handle": "@fladdict",
       "url": "https://x.com/fladdict/status/2137905073405706476",
       "text": "ある種のブレイクスルーというか、テキストトゥスピーチ生成する代わりに、AIで声帯物理シミュレーター作るってのは、将来なんか可能性があるかもしれない",
-      "created_at": "2026-12-29T21:34:24+08:00"
+      "created_at": "2026-12-29T21:34:24+08:00",
+      "images": []
     }
   },
   {
@@ -13066,11 +13067,11 @@
       "id": "x-teortaxestex",
       "name": "teortaxesTex",
       "handle": "@teortaxesTex",
-      "avatar": "assets/media/x/avatars/26a70cdd473e7425.jpg",
-      "avatar_url": "https://pbs.twimg.com/profile_images/254361840/dayou100_normal.jpg",
+      "avatar": "assets/media/x/avatars/4cdd2b89eca27cba.png",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2136070898398515200/c_ujuddF_200x200.png",
       "profile_url": "https://x.com/teortaxesTex",
       "verified": false,
-      "avatar_local": "assets/media/x/avatars/26a70cdd473e7425.jpg"
+      "avatar_local": "assets/media/x/avatars/4cdd2b89eca27cba.png"
     },
     "created_at": "2026-12-31T03:40:52.000Z",
     "source": "",
@@ -13081,9 +13082,9 @@
     "media": [
       {
         "type": "image",
-        "url": "https://pbs.twimg.com/media/Ha1ogBRWcAEiUj_?format=jpg&name=small",
+        "url": "https://pbs.twimg.com/media/Ha1ogBRWcAEiUj_.jpg?name=orig",
         "alt": "",
-        "local": "assets/media/x/images/3cfa9716ff1b38a3.jpg"
+        "local": "assets/media/x/images/e9183fa28c7c7031.jpg"
       }
     ],
     "url": "https://x.com/teortaxesTex/status/2138480481440325932",
@@ -13099,7 +13100,8 @@
       "author_handle": "@OzAmram",
       "url": "https://x.com/OzAmram/status/2138306226522063252",
       "text": "https://www.nytimes.com/2026/12/30/opinion/california-ai-regulation-assure-act.html?unlocked_article_code=1.b1E.4Wmm.RsleLMqk5Su4&smid=url-share",
-      "created_at": "2026-12-31T00:08:26+08:00"
+      "created_at": "2026-12-31T00:08:26+08:00",
+      "images": []
     }
   },
   {
@@ -13109,11 +13111,11 @@
       "id": "x-teortaxestex",
       "name": "teortaxesTex",
       "handle": "@teortaxesTex",
-      "avatar": "assets/media/x/avatars/26a70cdd473e7425.jpg",
-      "avatar_url": "https://pbs.twimg.com/profile_images/254361840/dayou100_normal.jpg",
+      "avatar": "assets/media/x/avatars/4cdd2b89eca27cba.png",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2136070898398515200/c_ujuddF_200x200.png",
       "profile_url": "https://x.com/teortaxesTex",
       "verified": false,
-      "avatar_local": "assets/media/x/avatars/26a70cdd473e7425.jpg"
+      "avatar_local": "assets/media/x/avatars/4cdd2b89eca27cba.png"
     },
     "created_at": "2026-12-31T03:31:08.000Z",
     "source": "",
@@ -13124,15 +13126,9 @@
     "media": [
       {
         "type": "image",
-        "url": "https://pbs.twimg.com/media/Ha1mR7-WkAAW_eL?format=png&name=360x360",
+        "url": "https://pbs.twimg.com/media/Ha1mR7-WkAAW_eL.png?name=orig",
         "alt": "",
-        "local": "assets/media/x/images/e8dd09f648f030c2.png"
-      },
-      {
-        "type": "image",
-        "url": "https://pbs.twimg.com/media/Ha1IjR6WUAAzFQU?format=png&name=240x240",
-        "alt": "",
-        "local": "assets/media/x/images/fc9b817f0db835bc.png"
+        "local": "assets/media/x/images/5c1733be1d252f05.png"
       }
     ],
     "url": "https://x.com/teortaxesTex/status/2138478030745915504",
@@ -13195,7 +13191,8 @@
           "url": "https://pbs.twimg.com/media/Ha1IjSCXUAA_RPu.png?name=orig",
           "local": "assets/media/x/images/d31f3e60d8d55704.png"
         }
-      ]
+      ],
+      "text_zh": "请先放下你们的干草叉，这确实是 \n@pangram\n 的一次误判。把下面这篇道歉文中两处提到的“Claude”换成“Chrome”，文本就会变成100%人类撰写。换成“ChatGPT”，又会变成AI撰写\n\n我还找到了2022年之前的人类撰写文本，其中部分内容被标记为AI，但只改一个逗号、换一个词，就会变成人类撰写；或者把一个专有名词换成Claude，就会变成部分AI撰写。还需要更多时间，做更深入的挖掘\n\n\n@addyosmani\n 的帖子如果保留“Claude”，但把“fingerprinting”改成“tracking”、“developer”改成“user”，也会变成人类撰写，所以它在很多方面都处于临界状态；有些情况下，只删掉一个逗号，就会变回AI撰写\n\npangram 4.2 自己的模型卡显示，对于50–249词的文本，误报率约为1/5000。\n@addyosmani\n 的文本有206个词\n\n下面附上带链接的证据\n\n---\n\n原文（Claude），100% AI\n\nhttps://\npangram.com/history/04e688\n0b-e901-4712-9820-3915f6ab048a\n…\n\nClaude -> Chrome，100% 人类撰写\n\nhttps://\npangram.com/history/ef34cd\n06-aee4-4970-b11c-5fae597cd7a1\n…\n\nClaude -> ChatGPT，100% AI\n\nhttps://\npangram.com/history/d0799a\n42-5346-4d2b-b8d1-61d1bd3ef753\n…\n\nfingerprinting -> tracking，100% AI\n\nhttps://\npangram.com/history/67bdaa\nbb-55fa-4228-aece-4ab93b397848\n…\n\ndeveloper -> user，100% AI\n\nhttps://\npangram.com/history/9c1c48\n0d-b3d9-43c4-8a72-fc447536b8fb\n…\n\n两处都改，保留Claude，100% 人类撰写\n\nhttps://\npangram.com/history/ff86b7\n88-3cfa-4e80-8554-75163754c2c0\n…\n\nGrammarly博客文章，2017年（2018年存档）\n\nhttps://\nweb.archive.org/web/2018081903\n5334/https://www.grammarly.com/blog/grammarly-android-keyboard/\n…\n\n207个词，46% AI\n\nhttps://\npangram.com/history/f8d2fa\ne6-765b-44ab-bdc9-a8a1095522e7\n…\n\n删掉一个逗号，100% 人类撰写\n\nhttps://\npangram.com/history/425d03\nb5-3a52-45a2-8eb2-e3c9573c156e\n…\n\nparticular -> specific，100% 人类撰写\n\nhttps://\npangram.com/history/8989de\n42-7318-44f2-9245-4577f8b723b3\n…\n\n203个词，100% 人类撰写\n\nhttps://\npangram.com/history/9bd0f8\na7-eeff-4ebb-92e8-2cd36722519a\n…\n\nGrammarly -> Claude（仅第三处提及），29% AI\n\nhttps://\npangram.com/history/e0be2c\n12-0c9b-4c41-b606-7c39c7f53329\n…\n\nGrammarly博客文章，2021年存档\n\nhttps://\nweb.archive.org/web/2021101820\n0925/https://www.grammarly.com/blog/writing-assistant/\n…\n\n120个词，100% 可能是人类撰写\n\nhttps://\npangram.com/history/a84c5a\n4c-b1d6-410f-bbbf-5be33e3c981c\n…\n\nGrammarly -> Claude，100% 可能是AI撰写\n\nhttps://\npangram.com/history/d1b8b0\ne6-fd8a-486d-b7bc-9568f166512d\n…\n\nPangram 4.2 声称，对于50–249词的文本，误报率为0.019%（约为1/5000）。\n\n官方基准测试：\n\nhttps://\npangram.com/research/model\n-card/pangram-4-2\n…\n\nPangram 自己使用的“1/5000”表述：\n\nhttps://\npangram.com/blog/is-pangra\nm-accurate\n…\n\n感谢 \n@max_spero_\n 提供价值100美元的pangram额度，我用它找到了2022年之前的案例（最初的发现是我自掏腰包做的）"
     }
   },
   {
@@ -13205,11 +13202,11 @@
       "id": "x-teortaxestex",
       "name": "teortaxesTex",
       "handle": "@teortaxesTex",
-      "avatar": "assets/media/x/avatars/26a70cdd473e7425.jpg",
-      "avatar_url": "https://pbs.twimg.com/profile_images/254361840/dayou100_normal.jpg",
+      "avatar": "assets/media/x/avatars/4cdd2b89eca27cba.png",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2136070898398515200/c_ujuddF_200x200.png",
       "profile_url": "https://x.com/teortaxesTex",
       "verified": false,
-      "avatar_local": "assets/media/x/avatars/26a70cdd473e7425.jpg"
+      "avatar_local": "assets/media/x/avatars/4cdd2b89eca27cba.png"
     },
     "created_at": "2026-12-31T02:57:50.000Z",
     "source": "",
@@ -13220,9 +13217,9 @@
     "media": [
       {
         "type": "image",
-        "url": "https://pbs.twimg.com/media/Ha1epPRWYAENILG?format=jpg&name=small",
+        "url": "https://pbs.twimg.com/media/Ha1epPRWYAENILG.jpg?name=orig",
         "alt": "",
-        "local": "assets/media/x/images/1dcd5ac038fd3b2a.jpg"
+        "local": "assets/media/x/images/dd9add7d89928c6e.jpg"
       }
     ],
     "url": "https://x.com/teortaxesTex/status/2138469652430753962",
@@ -13238,7 +13235,9 @@
       "author_handle": "@TaiyangPK",
       "url": "https://x.com/TaiyangPK/status/2138397354877493705",
       "text": "My dear, as you know, I have great respect and sympathy for you, but this argument is invalid.\n\nChina is not \"non-interventionist\" at all – it intervenes willingly and cunningly where it has an economic interest. They armed the Nepalese monarchy against Maoist revolutionaries. They are arming the Philippine government against Maoist insurgents. They are arming the Nazi junta in Myanmar against, among others, the Burmese Communist Party. Not to mention that in the 1980s, they supported the mujahideen against the Soviet Union. So their \"non-interventionism\" works where it doesn't harm Chinese capitalists, who want to expand their markets for exploitation.",
-      "created_at": "2026-12-31T06:10:33+08:00"
+      "created_at": "2026-12-31T06:10:33+08:00",
+      "images": [],
+      "text_zh": "亲爱的，你知道，我对你十分尊重，也很同情你，但这个论点站不住脚。\n\n中国根本不是“不干涉主义”——只要涉及自身经济利益，它就愿意且狡猾地加以干涉。他们武装尼泊尔君主制政权，以对抗毛派革命者。他们正在武装菲律宾政府，以对抗毛派叛乱分子。他们正在武装缅甸的纳粹军政府，以对抗缅甸共产党等势力。更不用说，在20世纪80年代，他们还支持圣战者对抗苏联。所以，他们的“不干涉主义”只在不损害中国资本家利益的地方才起作用，而这些资本家想要扩大市场，以便进行剥削。"
     }
   },
   {
@@ -13248,11 +13247,11 @@
       "id": "x-teortaxestex",
       "name": "teortaxesTex",
       "handle": "@teortaxesTex",
-      "avatar": "assets/media/x/avatars/26a70cdd473e7425.jpg",
-      "avatar_url": "https://pbs.twimg.com/profile_images/254361840/dayou100_normal.jpg",
+      "avatar": "assets/media/x/avatars/4cdd2b89eca27cba.png",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2136070898398515200/c_ujuddF_200x200.png",
       "profile_url": "https://x.com/teortaxesTex",
       "verified": false,
-      "avatar_local": "assets/media/x/avatars/26a70cdd473e7425.jpg"
+      "avatar_local": "assets/media/x/avatars/4cdd2b89eca27cba.png"
     },
     "created_at": "2026-12-31T02:48:01.000Z",
     "source": "",
@@ -13263,21 +13262,15 @@
     "media": [
       {
         "type": "image",
-        "url": "https://pbs.twimg.com/media/Ha1cgENWkAA_ioD?format=png&name=small",
+        "url": "https://pbs.twimg.com/media/Ha1cgENWkAA_ioD.png?name=orig",
         "alt": "",
-        "local": "assets/media/x/images/c1ca857fa5956852.png"
+        "local": "assets/media/x/images/29cb37ad0d6e6fa5.png"
       },
       {
         "type": "image",
-        "url": "https://pbs.twimg.com/media/Ha1ckFZWYAAiu30?format=png&name=900x900",
+        "url": "https://pbs.twimg.com/media/Ha1ckFZWYAAiu30.png?name=orig",
         "alt": "",
-        "local": "assets/media/x/images/6a54f18dc9e718c9.png"
-      },
-      {
-        "type": "image",
-        "url": "https://pbs.twimg.com/media/Ha0r7xFWsAA8y9F?format=jpg&name=240x240",
-        "alt": "",
-        "local": "assets/media/x/images/1c9ffd62fa2ae44e.jpg"
+        "local": "assets/media/x/images/51c27cbfdbada947.png"
       }
     ],
     "url": "https://x.com/teortaxesTex/status/2138467182698791007",
@@ -13300,7 +13293,8 @@
           "url": "https://pbs.twimg.com/media/Ha0r7xFWsAA8y9F.jpg?name=orig",
           "local": "assets/media/x/images/1d5f151793338878.jpg"
         }
-      ]
+      ],
+      "text_zh": "斯拉沃热·齐泽克最近被引述说：“人工智能的终极变态之处在于，它通过给予你一切你想要的东西，剥夺了你真正享受的东西，也就是欲望本身。你以为自己想拍电影、写小说、制作电子游戏，诸如此类。但如果正是这些事情的不可能，才是你享受的秘密条件呢？而现在，人工智能这个淫荡的仆人来了，它说：‘是的，当然，给你！’而恰恰是通过实现你的幻想，它摧毁了支撑这一幻想的力比多经济。这才是真正的恐怖！”"
     }
   },
   {
@@ -13310,11 +13304,11 @@
       "id": "x-teortaxestex",
       "name": "teortaxesTex",
       "handle": "@teortaxesTex",
-      "avatar": "assets/media/x/avatars/26a70cdd473e7425.jpg",
-      "avatar_url": "https://pbs.twimg.com/profile_images/254361840/dayou100_normal.jpg",
+      "avatar": "assets/media/x/avatars/4cdd2b89eca27cba.png",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2136070898398515200/c_ujuddF_200x200.png",
       "profile_url": "https://x.com/teortaxesTex",
       "verified": false,
-      "avatar_local": "assets/media/x/avatars/26a70cdd473e7425.jpg"
+      "avatar_local": "assets/media/x/avatars/4cdd2b89eca27cba.png"
     },
     "created_at": "2026-12-31T02:34:10.000Z",
     "source": "",
@@ -13322,20 +13316,7 @@
     "title": "",
     "text": "什么他妈的“民主国家”？\n这简直是狗屁。瑞典对美国的 AI 开发有所有权吗？不比伊朗多多少，只不过他们的*消费者*被*允许*为你的模型的*部分* token 付费。你们甚至连在欧洲建一个数据中心都不肯。\n你们是美国沙文主义者。",
     "tags": [],
-    "media": [
-      {
-        "type": "image",
-        "url": "https://pbs.twimg.com/media/Ha1VSckWwAEjYNA?format=jpg&name=360x360",
-        "alt": "",
-        "local": "assets/media/x/images/63f0e7cb5e4fed15.jpg"
-      },
-      {
-        "type": "image",
-        "url": "https://pbs.twimg.com/media/Ha1VXtpWoAAdPhU?format=jpg&name=360x360",
-        "alt": "",
-        "local": "assets/media/x/images/133864e34510827d.jpg"
-      }
-    ],
+    "media": [],
     "url": "https://x.com/teortaxesTex/status/2138463697068581038",
     "metrics": {
       "likes": 0,
@@ -13356,7 +13337,8 @@
           "url": "https://pbs.twimg.com/media/HaxD70maAAAI9Xn.jpg?name=orig",
           "local": "assets/media/x/images/592b47f5bf987cf2.jpg"
         }
-      ]
+      ],
+      "text_zh": "摩尔线程 S180 \n\n3DMARK SPEED WAY\n\n\nhttps://\nb23.tv/sdv43G3"
     }
   },
   {
@@ -13366,11 +13348,11 @@
       "id": "x-teortaxestex",
       "name": "teortaxesTex",
       "handle": "@teortaxesTex",
-      "avatar": "assets/media/x/avatars/26a70cdd473e7425.jpg",
-      "avatar_url": "https://pbs.twimg.com/profile_images/254361840/dayou100_normal.jpg",
+      "avatar": "assets/media/x/avatars/4cdd2b89eca27cba.png",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2136070898398515200/c_ujuddF_200x200.png",
       "profile_url": "https://x.com/teortaxesTex",
       "verified": false,
-      "avatar_local": "assets/media/x/avatars/26a70cdd473e7425.jpg"
+      "avatar_local": "assets/media/x/avatars/4cdd2b89eca27cba.png"
     },
     "created_at": "2026-12-31T01:38:07.000Z",
     "source": "",
@@ -13399,7 +13381,9 @@
       "author_handle": "@FilipJanur",
       "url": "https://x.com/FilipJanur/status/2138423389056376937",
       "text": "@teortaxesTex Kochamy Chiny, nawet tworzymy z nimi nową markę samochodu. Jeśli zaś masz na myśl zbuntowaną chińską prowincję ze stolicą w Pekinie, to co innego.",
-      "created_at": "2026-12-31T07:54:00+08:00"
+      "created_at": "2026-12-31T07:54:00+08:00",
+      "images": [],
+      "text_zh": "据罗迪恩集团称，中国2026年的实际GDP增长仅为0.5%，而非官方统计显示的约4.5%。\n\n中国公共部门、非金融企业和家庭的总债务占GDP的303%。远高于美国和欧盟。\n\n 多年来，中国地方政府通过特殊目的公司为基础设施投资融资，这些公司的债务目前相当于中国GDP的约50%。"
     }
   },
   {
@@ -13409,11 +13393,11 @@
       "id": "x-teortaxestex",
       "name": "teortaxesTex",
       "handle": "@teortaxesTex",
-      "avatar": "assets/media/x/avatars/26a70cdd473e7425.jpg",
-      "avatar_url": "https://pbs.twimg.com/profile_images/254361840/dayou100_normal.jpg",
+      "avatar": "assets/media/x/avatars/4cdd2b89eca27cba.png",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2136070898398515200/c_ujuddF_200x200.png",
       "profile_url": "https://x.com/teortaxesTex",
       "verified": false,
-      "avatar_local": "assets/media/x/avatars/26a70cdd473e7425.jpg"
+      "avatar_local": "assets/media/x/avatars/4cdd2b89eca27cba.png"
     },
     "created_at": "2026-12-31T02:17:35.000Z",
     "source": "",
@@ -13424,21 +13408,15 @@
     "media": [
       {
         "type": "image",
-        "url": "https://pbs.twimg.com/media/Ha1cgENWkAA_ioD?format=png&name=small",
+        "url": "https://pbs.twimg.com/media/Ha1VSckWwAEjYNA.jpg?name=orig",
         "alt": "",
-        "local": "assets/media/x/images/c1ca857fa5956852.png"
+        "local": "assets/media/x/images/610fa60a54774c40.jpg"
       },
       {
         "type": "image",
-        "url": "https://pbs.twimg.com/media/Ha1ckFZWYAAiu30?format=png&name=900x900",
+        "url": "https://pbs.twimg.com/media/Ha1VXtpWoAAdPhU.jpg?name=orig",
         "alt": "",
-        "local": "assets/media/x/images/6a54f18dc9e718c9.png"
-      },
-      {
-        "type": "image",
-        "url": "https://pbs.twimg.com/media/Ha0r7xFWsAA8y9F?format=jpg&name=240x240",
-        "alt": "",
-        "local": "assets/media/x/images/1c9ffd62fa2ae44e.jpg"
+        "local": "assets/media/x/images/1dfdddaa690397c3.jpg"
       }
     ],
     "url": "https://x.com/teortaxesTex/status/2138459520913600830",
@@ -13454,7 +13432,9 @@
       "author_handle": "@Jack_S_Moore",
       "url": "https://x.com/Jack_S_Moore/status/2138422631825338846",
       "text": "Democracies must stay ahead of autocracies in Al development",
-      "created_at": "2026-12-31T07:51:00+08:00"
+      "created_at": "2026-12-31T07:51:00+08:00",
+      "images": [],
+      "text_zh": "民主国家必须在人工智能发展方面保持领先于专制国家"
     }
   },
   {
@@ -13464,11 +13444,11 @@
       "id": "x-teortaxestex",
       "name": "teortaxesTex",
       "handle": "@teortaxesTex",
-      "avatar": "assets/media/x/avatars/26a70cdd473e7425.jpg",
-      "avatar_url": "https://pbs.twimg.com/profile_images/254361840/dayou100_normal.jpg",
+      "avatar": "assets/media/x/avatars/4cdd2b89eca27cba.png",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2136070898398515200/c_ujuddF_200x200.png",
       "profile_url": "https://x.com/teortaxesTex",
       "verified": false,
-      "avatar_local": "assets/media/x/avatars/26a70cdd473e7425.jpg"
+      "avatar_local": "assets/media/x/avatars/4cdd2b89eca27cba.png"
     },
     "created_at": "2026-12-31T02:20:42.000Z",
     "source": "",
@@ -13479,9 +13459,9 @@
     "media": [
       {
         "type": "image",
-        "url": "https://pbs.twimg.com/media/HaxD70maAAAI9Xn?format=jpg&name=small",
+        "url": "https://pbs.twimg.com/media/Ha1Vz2YWgAAbUtA.jpg?name=orig",
         "alt": "",
-        "local": "assets/media/x/images/f24c7516e3c398eb.jpg"
+        "local": "assets/media/x/images/babf5076eb53087d.jpg"
       }
     ],
     "url": "https://x.com/teortaxesTex/status/2138460307018203281",
@@ -13497,7 +13477,9 @@
       "author_handle": "@kyuu47427",
       "url": "https://x.com/kyuu47427/status/2138396186486677659",
       "text": "I genuinely believe the USG and the Dutch government need to discuss banning High NA EUV lithography machine imports to Taiwan.\n\nThis information is concerning regarding the viability of even preventing China from acquiring standard EUV machines from Taiwan in any sort of war; via violent or negotiated means.\n\nOutside of banning High NA shipments to Taiwan, forcing TSMC to move all High NA EUV (AFAIK 1 research tool) to defensible countries, I don't see a scenario where all EUV machines are successfully destroyed if China begins a snap invasion or conflict.\n\nThis is more critical than ever, because as @PalmerLuckey said, \"you cannot divorce innovation from the active manufacturing—if you make the stuff, that's where the innovation takes place,\" and we need them to not manufacture with our cutting edge tools in swinging distance of the CCP.\n\n$INTC $TSM $SOXX",
-      "created_at": "2026-12-31T06:05:54+08:00"
+      "created_at": "2026-12-31T06:05:54+08:00",
+      "images": [],
+      "text_zh": "我真心认为，美国政府与荷兰政府需要讨论禁止向台湾进口高数值孔径（High NA）极紫外光（EUV）光刻机。\n\n这些信息令人担忧：即使在任何形式的战争中，无论是通过武力还是谈判，能否阻止中国从台湾获取标准 EUV 光刻机，都成了问题。\n\n除了禁止向台湾运送高数值孔径设备、迫使台积电将所有高数值孔径 EUV 光刻机（据我所知，目前只有 1 台研究用设备）迁往可防御的国家之外，我看不出有什么办法能确保，一旦中国突然发动入侵或挑起冲突，所有 EUV 光刻机都能被成功摧毁。\n\n这件事比以往任何时候都更加关键，因为正如 \n@PalmerLuckey\n 所说：“创新离不开实际生产——你在哪里制造产品，创新就发生在哪里。”我们需要确保，他们不会在中共能够轻易触及的地方，使用我们最先进的工具进行生产。\n\n$INTC $TSM $SOXX"
     }
   },
   {
@@ -13507,11 +13489,11 @@
       "id": "x-teortaxestex",
       "name": "teortaxesTex",
       "handle": "@teortaxesTex",
-      "avatar": "assets/media/x/avatars/26a70cdd473e7425.jpg",
-      "avatar_url": "https://pbs.twimg.com/profile_images/254361840/dayou100_normal.jpg",
+      "avatar": "assets/media/x/avatars/4cdd2b89eca27cba.png",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2136070898398515200/c_ujuddF_200x200.png",
       "profile_url": "https://x.com/teortaxesTex",
       "verified": false,
-      "avatar_local": "assets/media/x/avatars/26a70cdd473e7425.jpg"
+      "avatar_local": "assets/media/x/avatars/4cdd2b89eca27cba.png"
     },
     "created_at": "2026-12-31T01:35:31.000Z",
     "source": "",
@@ -13540,7 +13522,9 @@
       "author_handle": "@elonmusk",
       "url": "https://x.com/elonmusk/status/2138440381725319215",
       "text": "The new Grok model is now exceeding all publicly released frontier models on some real-world Tesla/SpaceX engineering benchmarks and keeps getting better. \n\nMakes sense to call it Grok 5. \n\nWe have opened up usage of Grok 5 beta to a select number of users for feedback on what rough edges still need to be addressed.",
-      "created_at": "2026-12-31T09:01:31+08:00"
+      "created_at": "2026-12-31T09:01:31+08:00",
+      "images": [],
+      "text_zh": "新的 Grok 模型在一些真实世界的特斯拉/SpaceX 工程基准测试中，如今已超越所有已公开发布的前沿模型，而且表现还在持续提升。\n\n叫它 Grok 5 很合理。\n\n我们已经向部分用户开放了 Grok 5 测试版的使用权限，以收集反馈，了解还有哪些粗糙之处需要改进。"
     }
   },
   {
@@ -13550,11 +13534,11 @@
       "id": "x-teortaxestex",
       "name": "teortaxesTex",
       "handle": "@teortaxesTex",
-      "avatar": "assets/media/x/avatars/26a70cdd473e7425.jpg",
-      "avatar_url": "https://pbs.twimg.com/profile_images/254361840/dayou100_normal.jpg",
+      "avatar": "assets/media/x/avatars/4cdd2b89eca27cba.png",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2136070898398515200/c_ujuddF_200x200.png",
       "profile_url": "https://x.com/teortaxesTex",
       "verified": false,
-      "avatar_local": "assets/media/x/avatars/26a70cdd473e7425.jpg"
+      "avatar_local": "assets/media/x/avatars/4cdd2b89eca27cba.png"
     },
     "created_at": "2026-12-31T01:04:50.000Z",
     "source": "",
@@ -13562,14 +13546,7 @@
     "title": "",
     "text": "我觉得，人们对“影响力”如何运作的想象，与它在现实中的实际运作方式之间存在严重脱节，尽管美国人总爱给我们上这方面的课。他们只需在 WhatsApp 上给拉美当地官员发消息，告诉他们拿不到签证，就能遏制中国在拉美的大部分“影响力”。",
     "tags": [],
-    "media": [
-      {
-        "type": "image",
-        "url": "https://pbs.twimg.com/media/Ha03jG0XwAAI2rk?format=jpg&name=small",
-        "alt": "",
-        "local": "assets/media/x/images/c38cdcb610f172f0.jpg"
-      }
-    ],
+    "media": [],
     "url": "https://x.com/teortaxesTex/status/2138441215897157795",
     "metrics": {
       "likes": 0,
@@ -13590,7 +13567,8 @@
           "url": "https://pbs.twimg.com/tweet_video_thumb/Ha1D4cUbcAALysk.jpg",
           "local": "assets/media/x/images/85b8afe6dd28b9a6.jpg"
         }
-      ]
+      ],
+      "text_zh": "有人能给出一个自洽的解释吗？\n我们知道，他们只要想，就能生产数以万计、甚至数十万枚巡航导弹。他们就是不搞弹道导弹，还是这只是汉堡会计/情报方面的某种奇怪错误？"
     }
   },
   {
@@ -13600,11 +13578,11 @@
       "id": "x-teortaxestex",
       "name": "teortaxesTex",
       "handle": "@teortaxesTex",
-      "avatar": "assets/media/x/avatars/26a70cdd473e7425.jpg",
-      "avatar_url": "https://pbs.twimg.com/profile_images/254361840/dayou100_normal.jpg",
+      "avatar": "assets/media/x/avatars/4cdd2b89eca27cba.png",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2136070898398515200/c_ujuddF_200x200.png",
       "profile_url": "https://x.com/teortaxesTex",
       "verified": false,
-      "avatar_local": "assets/media/x/avatars/26a70cdd473e7425.jpg"
+      "avatar_local": "assets/media/x/avatars/4cdd2b89eca27cba.png"
     },
     "created_at": "2026-12-31T01:20:19.000Z",
     "source": "",
@@ -13642,11 +13620,11 @@
       "id": "x-teortaxestex",
       "name": "teortaxesTex",
       "handle": "@teortaxesTex",
-      "avatar": "assets/media/x/avatars/26a70cdd473e7425.jpg",
-      "avatar_url": "https://pbs.twimg.com/profile_images/254361840/dayou100_normal.jpg",
+      "avatar": "assets/media/x/avatars/4cdd2b89eca27cba.png",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2136070898398515200/c_ujuddF_200x200.png",
       "profile_url": "https://x.com/teortaxesTex",
       "verified": false,
-      "avatar_local": "assets/media/x/avatars/26a70cdd473e7425.jpg"
+      "avatar_local": "assets/media/x/avatars/4cdd2b89eca27cba.png"
     },
     "created_at": "2026-12-31T01:17:49.000Z",
     "source": "",
@@ -13657,9 +13635,15 @@
     "media": [
       {
         "type": "image",
-        "url": "https://pbs.twimg.com/media/Ha1L5kmXEAA3Sg6?format=jpg&name=small",
+        "url": "https://pbs.twimg.com/media/Ha1H1FZWkAAypip.jpg?name=orig",
         "alt": "",
-        "local": "assets/media/x/images/4114ef2b757a5d74.jpg"
+        "local": "assets/media/x/images/e6cd7b3c69860dbf.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/Ha1H6UMXYAAZbmR.png?name=orig",
+        "alt": "",
+        "local": "assets/media/x/images/6d5d40c6dd7510ea.png"
       }
     ],
     "url": "https://x.com/teortaxesTex/status/2138444479858167886",
@@ -13675,7 +13659,9 @@
       "author_handle": "@sun_hanchi",
       "url": "https://x.com/sun_hanchi/status/2138441965477802184",
       "text": "I would predict that DeepSeek in the next year will take slower but more steady steps. It will spend most of its time preparing the ascend infrastructure, but once that's done, we will see a dramatic acceleration near the end of 2027, especially after the production of 960 DT ramps up.\n\nThe intelligence gap will grow slightly bigger for the frontier models, then suddenly shrink to none in 2028.",
-      "created_at": "2026-12-31T09:07:49+08:00"
+      "created_at": "2026-12-31T09:07:49+08:00",
+      "images": [],
+      "text_zh": "我预计，DeepSeek 在未来一年会迈出更慢但更稳健的步伐。它会把大部分时间花在准备昇腾基础设施上，但一旦完成，我们就会看到接近 2027 年底时出现大幅加速，尤其是在 960 DT 的产量提升之后。\n\n前沿模型之间的智能差距会略微扩大，然后在 2028 年突然缩小至零。"
     }
   },
   {
@@ -13685,11 +13671,11 @@
       "id": "x-teortaxestex",
       "name": "teortaxesTex",
       "handle": "@teortaxesTex",
-      "avatar": "assets/media/x/avatars/26a70cdd473e7425.jpg",
-      "avatar_url": "https://pbs.twimg.com/profile_images/254361840/dayou100_normal.jpg",
+      "avatar": "assets/media/x/avatars/4cdd2b89eca27cba.png",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2136070898398515200/c_ujuddF_200x200.png",
       "profile_url": "https://x.com/teortaxesTex",
       "verified": false,
-      "avatar_local": "assets/media/x/avatars/26a70cdd473e7425.jpg"
+      "avatar_local": "assets/media/x/avatars/4cdd2b89eca27cba.png"
     },
     "created_at": "2026-12-31T01:03:56.000Z",
     "source": "",
@@ -13711,7 +13697,9 @@
       "author_handle": "@cloneofsimo",
       "url": "https://x.com/cloneofsimo/status/2138436751052210269",
       "text": "Its so sad to see $7B taxpayers money just evaporate thin air. Government learnt nothing from \"모두의 ai\" (aka we spent billions to train gpt-3.5 from scratch). I hope I am wrong, I really am.\n\nAlso mega unambitous goal from the first place. \"match open source ai models\"\n\nMatching? What the actual fuck is this, like actual fraud? How about\nA. beating existing open source models\nB. matching closed source models",
-      "created_at": "2026-12-31T08:47:06+08:00"
+      "created_at": "2026-12-31T08:47:06+08:00",
+      "images": [],
+      "text_zh": "看到纳税人的70亿美元就这么凭空蒸发，真是太让人难过了。政府从“모두의 ai”（也就是我们花了几十亿从头训练 gpt-3.5）中什么都没学到。我希望我是错的，我真的希望。\n\n而且，一开始定的目标就极其不雄心勃勃。“追平开源 AI 模型”\n\n追平？这他妈到底是什么，真的是在搞诈骗吗？为什么不选\nA. 超越现有的开源模型\nB. 追平闭源模型"
     }
   },
   {
@@ -13721,11 +13709,11 @@
       "id": "x-teortaxestex",
       "name": "teortaxesTex",
       "handle": "@teortaxesTex",
-      "avatar": "assets/media/x/avatars/26a70cdd473e7425.jpg",
-      "avatar_url": "https://pbs.twimg.com/profile_images/254361840/dayou100_normal.jpg",
+      "avatar": "assets/media/x/avatars/4cdd2b89eca27cba.png",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2136070898398515200/c_ujuddF_200x200.png",
       "profile_url": "https://x.com/teortaxesTex",
       "verified": false,
-      "avatar_local": "assets/media/x/avatars/26a70cdd473e7425.jpg"
+      "avatar_local": "assets/media/x/avatars/4cdd2b89eca27cba.png"
     },
     "created_at": "2026-12-30T23:25:24.000Z",
     "source": "",
@@ -13733,14 +13721,7 @@
     "title": "",
     "text": "这家伙也买了\n还真是个识破骗局的高手",
     "tags": [],
-    "media": [
-      {
-        "type": "image",
-        "url": "https://pbs.twimg.com/media/Ha0sw6dXcAACILf?format=jpg&name=small",
-        "alt": "",
-        "local": "assets/media/x/images/2b490719e3d05cfc.jpg"
-      }
-    ],
+    "media": [],
     "url": "https://x.com/teortaxesTex/status/2138416192486552043",
     "metrics": {
       "likes": 0,
@@ -13754,7 +13735,9 @@
       "author_handle": "@FilipJanur",
       "url": "https://x.com/FilipJanur/status/2138030812754796966",
       "text": "🇷🇺 Putin chciał usiąść do stolika dla dorosłych. Marzył mu się koncert mocarstw w wydaniu Rosja, Chiny, USA.\n\nOstatecznie przy pomocy Trumpa mu się to udało. Będzie koncert, tylko że przy stoliku będą Unia Europejska, Chiny i USA.\n\nRosja jest biedna i słaba, ale ma wybór. Ucywilizować się i wejść do strefy wpływów Unii, albo pozostać wasalem Chin. O tym już zadecyduje rosyjskie społeczeństwo gdy będą już wystarczająco wyczerpani.",
-      "created_at": "2026-12-30T05:54:03+08:00"
+      "created_at": "2026-12-30T05:54:03+08:00",
+      "images": [],
+      "text_zh": "普京曾想在成年人的牌桌上落座。他梦想着一场由俄罗斯、中国、美国组成的大国合奏。\n\n最终，在特朗普的帮助下，他如愿以偿了。合奏会举行，只不过坐在牌桌旁的将是欧盟、中国和美国。\n\n俄罗斯贫穷而虚弱，但它有选择。要么变得文明起来，进入欧盟的势力范围，要么继续做中国的附庸。等俄罗斯人受够了，他们就会决定。"
     }
   },
   {
@@ -13764,11 +13747,11 @@
       "id": "x-teortaxestex",
       "name": "teortaxesTex",
       "handle": "@teortaxesTex",
-      "avatar": "assets/media/x/avatars/26a70cdd473e7425.jpg",
-      "avatar_url": "https://pbs.twimg.com/profile_images/254361840/dayou100_normal.jpg",
+      "avatar": "assets/media/x/avatars/4cdd2b89eca27cba.png",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2136070898398515200/c_ujuddF_200x200.png",
       "profile_url": "https://x.com/teortaxesTex",
       "verified": false,
-      "avatar_local": "assets/media/x/avatars/26a70cdd473e7425.jpg"
+      "avatar_local": "assets/media/x/avatars/4cdd2b89eca27cba.png"
     },
     "created_at": "2026-12-30T21:57:02.000Z",
     "source": "",
@@ -13776,26 +13759,7 @@
     "title": "",
     "text": "挺有意思。这不只是又一种 KV 压缩，他们在时间和深度两个维度上使用由深到浅的循环来优化缓存。\n这里他们为 Qwen4-35B 实现了每个 token 1 KiB 的缓存占用，比 V4.1F 的 890 字节稍高一些。目前还不清楚是否还能进一步降低。",
     "tags": [],
-    "media": [
-      {
-        "type": "image",
-        "url": "https://pbs.twimg.com/media/Ha0UlfwX0AAdepg?format=jpg&name=small",
-        "alt": "",
-        "local": "assets/media/x/images/e80ebf1a4ea5a352.jpg"
-      },
-      {
-        "type": "image",
-        "url": "https://pbs.twimg.com/media/Ha0VnYWXAAAcmXE?format=jpg&name=360x360",
-        "alt": "",
-        "local": "assets/media/x/images/a0736a0d68cf8fa2.jpg"
-      },
-      {
-        "type": "image",
-        "url": "https://pbs.twimg.com/media/Hawqhqoa4AA8LmC?format=jpg&name=240x240",
-        "alt": "",
-        "local": "assets/media/x/images/498b53df442e0e6e.jpg"
-      }
-    ],
+    "media": [],
     "url": "https://x.com/teortaxesTex/status/2138393953263133058",
     "metrics": {
       "likes": 0,
@@ -13809,7 +13773,9 @@
       "author_handle": "@amyam_yam",
       "url": "https://x.com/amyam_yam/status/2138291531677122745",
       "text": "🚬💀\nЭльвира моя богиня, все остальные мрази, капец как она держится и противостоит ВСЕЙ этой объединенной хуйне, это потрясающе",
-      "created_at": "2026-12-30T23:10:03+08:00"
+      "created_at": "2026-12-30T23:10:03+08:00",
+      "images": [],
+      "text_zh": "埃尔维拉是我的女神，其他人都是混蛋，她居然能撑住，对抗所有这帮联合起来的狗屎，真他妈了不起"
     }
   }
 ]
