@@ -5,8 +5,388 @@
     <link>https://zhaodayou.github.io/social-media-feed</link>
     <description>聚合微博、小红书、Instagram、X 关注博主的最新帖子，保留原平台排版风格，支持 RSS 订阅。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 14:52:23 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:09:09 +0000</lastBuildDate>
     <atom:link href="https://zhaodayou.github.io/social-media-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[微博] 宝玉xp: 是的，借鉴思路最重要//@业务员小韩:我刚用这个思路解决了几个问题。果然他山之石 可以攻玉。</title>
+      <link>https://weibo.com/1727858283/RyrI8pDa3</link>
+      <guid isPermaLink="false">weibo-RyrI8pDa3</guid>
+      <author>宝玉xp (微博)</author>
+      <category>微博</category>
+      <pubDate>Thu, 31 Dec 2026 08:02:00 +0800</pubDate>
+      <description>&lt;p&gt;是的，借鉴思路最重要//@业务员小韩:我刚用这个思路解决了几个问题。果然他山之石 可以攻玉。&lt;/p&gt;
+&lt;blockquote style="border-left:3px solid #ccc;padding-left:10px;color:#555;"&gt;&lt;strong&gt;宝玉xp&lt;/strong&gt; &lt;br&gt;翁家翌最近提出了一个观点，就是启发式学习（Heuristic Learning，简称 HL），简单来说就是让代码不停的进化，从而能解决很多之前神经网络才能解决的问题。&lt;br&gt;&lt;br&gt;比如说让程序玩一个打砖块的游戏，一开始算法可能很简陋，只能追着小球跑，然后在玩的过程中，发现可以预判落点，再通过反复玩修复一些 edge cases，最终这段程序就能在打砖块上取得很不错的成绩。&lt;br&gt;&lt;br&gt;关键是这样的程序一旦训练成功，相比神经网络成本要低很多很多，只需要消耗 CPU 而不是 GPU。&lt;br&gt;&lt;br&gt;包括经典的依靠神经网络解决的下围棋、识别图片，都可以用这种不断优化程序的方式取得不错的成绩。&lt;br&gt;&lt;br&gt;还有引用机器手转笔，翁家翌给出的用 GPT 6.3 Astra 在仿真环境反复是动作、看轨迹、自己设计打分标准，最后训练出来的只有 365 字节的 Python 代码，效果已经相当惊人了。&lt;br&gt;&lt;br&gt;用代码比起神经网络还有一个很大的优势，就是反馈周期短，有没有效果马上就知道，已经调好的模块也不会改坏，相对于神经网络的黑盒子，代码更加透明和安全。&lt;br&gt;&lt;br&gt;但这种方式也有一些局限：&lt;br&gt;1. 必须依赖大模型，人是不可能靠这种方式来反复训练提升代码的，但是大模型可以不知疲倦还可以成千上万个 Agent 一起搞&lt;br&gt;2. 需要有一个可以量化的标准，这一点其实和现在强化学习很像，数学、编程这样有标准答案的就可以提升很快，但是没有统一标准的，比如写作风格之类，就很难&lt;br&gt;3. 视觉任务还比较难，纯代码目前还比不上专门的视觉神经网络&lt;br&gt;&lt;br&gt;不过这个观点启发还是挺大的，我们日常用 Agent，很多任务，没必要每次都用模型跑一遍，固定成代码来跑又快又便宜。&lt;br&gt;&lt;br&gt;比如说很多人喜欢用 computer use 来做 e2e 测试，速度慢成本高，大部分场景换成 playwright 这种写 e2e 代码，要快捷稳定多了。&lt;br&gt;&lt;br&gt;更多细节整理在了：网页链接 宝玉xp的微博视频&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/c250f72ff797e9d1.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://weibo.com/1727858283/RyrI8pDa3"&gt;查看微博原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;是的，借鉴思路最重要//@业务员小韩:我刚用这个思路解决了几个问题。果然他山之石 可以攻玉。&lt;/p&gt;
+&lt;blockquote style="border-left:3px solid #ccc;padding-left:10px;color:#555;"&gt;&lt;strong&gt;宝玉xp&lt;/strong&gt; &lt;br&gt;翁家翌最近提出了一个观点，就是启发式学习（Heuristic Learning，简称 HL），简单来说就是让代码不停的进化，从而能解决很多之前神经网络才能解决的问题。&lt;br&gt;&lt;br&gt;比如说让程序玩一个打砖块的游戏，一开始算法可能很简陋，只能追着小球跑，然后在玩的过程中，发现可以预判落点，再通过反复玩修复一些 edge cases，最终这段程序就能在打砖块上取得很不错的成绩。&lt;br&gt;&lt;br&gt;关键是这样的程序一旦训练成功，相比神经网络成本要低很多很多，只需要消耗 CPU 而不是 GPU。&lt;br&gt;&lt;br&gt;包括经典的依靠神经网络解决的下围棋、识别图片，都可以用这种不断优化程序的方式取得不错的成绩。&lt;br&gt;&lt;br&gt;还有引用机器手转笔，翁家翌给出的用 GPT 6.3 Astra 在仿真环境反复是动作、看轨迹、自己设计打分标准，最后训练出来的只有 365 字节的 Python 代码，效果已经相当惊人了。&lt;br&gt;&lt;br&gt;用代码比起神经网络还有一个很大的优势，就是反馈周期短，有没有效果马上就知道，已经调好的模块也不会改坏，相对于神经网络的黑盒子，代码更加透明和安全。&lt;br&gt;&lt;br&gt;但这种方式也有一些局限：&lt;br&gt;1. 必须依赖大模型，人是不可能靠这种方式来反复训练提升代码的，但是大模型可以不知疲倦还可以成千上万个 Agent 一起搞&lt;br&gt;2. 需要有一个可以量化的标准，这一点其实和现在强化学习很像，数学、编程这样有标准答案的就可以提升很快，但是没有统一标准的，比如写作风格之类，就很难&lt;br&gt;3. 视觉任务还比较难，纯代码目前还比不上专门的视觉神经网络&lt;br&gt;&lt;br&gt;不过这个观点启发还是挺大的，我们日常用 Agent，很多任务，没必要每次都用模型跑一遍，固定成代码来跑又快又便宜。&lt;br&gt;&lt;br&gt;比如说很多人喜欢用 computer use 来做 e2e 测试，速度慢成本高，大部分场景换成 playwright 这种写 e2e 代码，要快捷稳定多了。&lt;br&gt;&lt;br&gt;更多细节整理在了：网页链接 宝玉xp的微博视频&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/c250f72ff797e9d1.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://weibo.com/1727858283/RyrI8pDa3"&gt;查看微博原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>[微博] 修行的围脖: 只转。 ​​​</title>
+      <link>https://weibo.com/1751174744/RyrCFtQ3s</link>
+      <guid isPermaLink="false">weibo-RyrCFtQ3s</guid>
+      <author>修行的围脖 (微博)</author>
+      <category>微博</category>
+      <pubDate>Thu, 31 Dec 2026 07:48:00 +0800</pubDate>
+      <description>&lt;p&gt;只转。 ​​​&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/b9ff5e6935e6103e.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/4b5468e4fb60c5fc.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/bc5b80de5b3a07d9.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/619f2843ba48d6b5.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/b667810bb46159a4.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/c46621381d7789d8.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://weibo.com/1751174744/RyrCFtQ3s"&gt;查看微博原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;只转。 ​​​&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/b9ff5e6935e6103e.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/4b5468e4fb60c5fc.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/bc5b80de5b3a07d9.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/619f2843ba48d6b5.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/b667810bb46159a4.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/c46621381d7789d8.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://weibo.com/1751174744/RyrCFtQ3s"&gt;查看微博原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>[微博] 修行的围脖: 转。 ​​​</title>
+      <link>https://weibo.com/1751174744/Ryrq6haXR</link>
+      <guid isPermaLink="false">weibo-Ryrq6haXR</guid>
+      <author>修行的围脖 (微博)</author>
+      <category>微博</category>
+      <pubDate>Thu, 31 Dec 2026 07:17:00 +0800</pubDate>
+      <description>&lt;p&gt;转。 ​​​&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/0701a5efa1d2639c.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/8c6bf655c0845da6.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/c0597a7aba9a6deb.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/e9b68c5d76c864be.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/adb1f17acb308c63.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/a9e0dcadc85f0021.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://weibo.com/1751174744/Ryrq6haXR"&gt;查看微博原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;转。 ​​​&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/0701a5efa1d2639c.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/8c6bf655c0845da6.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/c0597a7aba9a6deb.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/e9b68c5d76c864be.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/adb1f17acb308c63.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/a9e0dcadc85f0021.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://weibo.com/1751174744/Ryrq6haXR"&gt;查看微博原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>[Instagram] unknowncomicbooks: Small pin. Big SNIKT energy. On sale NOW!</title>
+      <link>https://www.instagram.com/p/DhlyG6VtHjx/</link>
+      <guid isPermaLink="false">ig-DhlyG6VtHjx</guid>
+      <author>unknowncomicbooks (Instagram)</author>
+      <category>Instagram</category>
+      <pubDate>Wed, 30 Dec 2026 23:00:58 +0000</pubDate>
+      <description>&lt;p&gt;Small pin. Big SNIKT energy. On sale NOW!&lt;br&gt;&lt;br&gt;Bring Gabriele Dell’Otto’s artwork beyond the comic page with the X-23 3-Inch Enamel Pin—an Unknown Comics Exclusive! Featuring his take on Laura Kinney, this collectible puts the artist and character front and center on your jacket, bag, or pin board.&lt;br&gt;&lt;br&gt;Buy 2, Get 2 Free! Pick up extras to wear, display, or share with a fellow Dell’Otto fan.&lt;br&gt;&lt;br&gt;Tap the link in our bio to shop!&lt;br&gt;&lt;br&gt;#UnknownComics #X23 #GabrieleDellOtto #LauraKinney #EnamelPins #MarvelCollectors&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/instagram/images/b8701c5464f3d827.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.instagram.com/p/DhlyG6VtHjx/"&gt;查看Instagram原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Small pin. Big SNIKT energy. On sale NOW!&lt;br&gt;&lt;br&gt;Bring Gabriele Dell’Otto’s artwork beyond the comic page with the X-23 3-Inch Enamel Pin—an Unknown Comics Exclusive! Featuring his take on Laura Kinney, this collectible puts the artist and character front and center on your jacket, bag, or pin board.&lt;br&gt;&lt;br&gt;Buy 2, Get 2 Free! Pick up extras to wear, display, or share with a fellow Dell’Otto fan.&lt;br&gt;&lt;br&gt;Tap the link in our bio to shop!&lt;br&gt;&lt;br&gt;#UnknownComics #X23 #GabrieleDellOtto #LauraKinney #EnamelPins #MarvelCollectors&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/instagram/images/b8701c5464f3d827.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.instagram.com/p/DhlyG6VtHjx/"&gt;查看Instagram原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>[微博] 评述员詹俊: 英超超话曼联超话阿森纳超话切尔西超话利物浦超话 2026年的最后一个比赛日，传统豪门枪炮轰鸣。曼联收获不丢球的两连胜，积…</title>
+      <link>https://weibo.com/1664207987/RyrbKamoY</link>
+      <guid isPermaLink="false">weibo-RyrbKamoY</guid>
+      <author>评述员詹俊 (微博)</author>
+      <category>微博</category>
+      <pubDate>Thu, 31 Dec 2026 06:42:00 +0800</pubDate>
+      <description>&lt;p&gt;英超超话曼联超话阿森纳超话切尔西超话利物浦超话 2026年的最后一个比赛日，传统豪门枪炮轰鸣。曼联收获不丢球的两连胜，积分榜上冲到第15位，成功反弹的关键是拉什福德与B费的优异表现：近三轮拉什福德两球两助攻B费三球一助攻；切尔西也连赢两支升班马，慢慢逼近争四集团；利物浦破纪录了，成为英超历史上首支两球落后最后三球优势大胜的客场球队，上半场40分钟维拉队的明斯被罚下与阿利松的多次精彩扑救是转折点；阿森纳踢得并不理想，但伦敦德比战仍然完成逆转，布莱顿与曼城失分的情况下，阿尔特塔感觉又稳了！&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/2b8cc33ff88bc921.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/25d46325704c1460.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/58c1d1b44b1a154a.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/52600bc54a6504df.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/63292e90177758fa.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/66f680be0a56c8c3.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://weibo.com/1664207987/RyrbKamoY"&gt;查看微博原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;英超超话曼联超话阿森纳超话切尔西超话利物浦超话 2026年的最后一个比赛日，传统豪门枪炮轰鸣。曼联收获不丢球的两连胜，积分榜上冲到第15位，成功反弹的关键是拉什福德与B费的优异表现：近三轮拉什福德两球两助攻B费三球一助攻；切尔西也连赢两支升班马，慢慢逼近争四集团；利物浦破纪录了，成为英超历史上首支两球落后最后三球优势大胜的客场球队，上半场40分钟维拉队的明斯被罚下与阿利松的多次精彩扑救是转折点；阿森纳踢得并不理想，但伦敦德比战仍然完成逆转，布莱顿与曼城失分的情况下，阿尔特塔感觉又稳了！&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/2b8cc33ff88bc921.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/25d46325704c1460.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/58c1d1b44b1a154a.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/52600bc54a6504df.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/63292e90177758fa.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/66f680be0a56c8c3.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://weibo.com/1664207987/RyrbKamoY"&gt;查看微博原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>[Instagram] unknowncomicbooks: Would the Batmobile get the front spot on your shelf? Tell u…</title>
+      <link>https://www.instagram.com/p/DhlrRT1B5NI/</link>
+      <guid isPermaLink="false">ig-DhlrRT1B5NI</guid>
+      <author>unknowncomicbooks (Instagram)</author>
+      <category>Instagram</category>
+      <pubDate>Wed, 30 Dec 2026 22:01:17 +0000</pubDate>
+      <description>&lt;p&gt;Would the Batmobile get the front spot on your shelf? Tell us what’s in your Blokees lineup.&lt;br&gt;&lt;br&gt;Shop Blokees at UnknownComicBooks.com.&lt;br&gt;&lt;br&gt;#Blokees #Batmobile #UnknownComics&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/instagram/images/a042dbdb1e38b31c.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.instagram.com/p/DhlrRT1B5NI/"&gt;查看Instagram原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Would the Batmobile get the front spot on your shelf? Tell us what’s in your Blokees lineup.&lt;br&gt;&lt;br&gt;Shop Blokees at UnknownComicBooks.com.&lt;br&gt;&lt;br&gt;#Blokees #Batmobile #UnknownComics&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/instagram/images/a042dbdb1e38b31c.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.instagram.com/p/DhlrRT1B5NI/"&gt;查看Instagram原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>[X] TFW2005: TFW2005 x Hasbro End Of 2026 Interview – Nate &amp; Mark Talk Ge…</title>
+      <link>https://x.com/tfw2005/status/2138394902006510017</link>
+      <guid isPermaLink="false">x-2138394902006510017</guid>
+      <author>TFW2005 (X)</author>
+      <category>X</category>
+      <pubDate>Wed, 30 Dec 2026 22:00:48 +0000</pubDate>
+      <description>&lt;p&gt;TFW2005 x Hasbro End Of 2026 Interview – Nate &amp;amp; Mark Talk Generations, Studio Series &amp;amp; More! news.​tfw2005.​com/2026/12/30/tfw2005-x-hasbro-end-of-2026-interview-nate-mark-talk-generations-studio-series-more-580911&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/235a042f05535909.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/tfw2005/status/2138394902006510017"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;TFW2005 x Hasbro End Of 2026 Interview – Nate &amp;amp; Mark Talk Generations, Studio Series &amp;amp; More! news.​tfw2005.​com/2026/12/30/tfw2005-x-hasbro-end-of-2026-interview-nate-mark-talk-generations-studio-series-more-580911&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/235a042f05535909.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/tfw2005/status/2138394902006510017"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>[微博] 评述员詹俊: 英超超话利物浦超话你们今晚同时看几场？2026年的最后一个比赛日，我和张指在@咪咕视频 等候各位。维拉VS利物浦，一个生…</title>
+      <link>https://weibo.com/1664207987/RypX89oqR</link>
+      <guid isPermaLink="false">weibo-RypX89oqR</guid>
+      <author>评述员詹俊 (微博)</author>
+      <category>微博</category>
+      <pubDate>Thu, 31 Dec 2026 03:33:00 +0800</pubDate>
+      <description>&lt;p&gt;英超超话利物浦超话你们今晚同时看几场？2026年的最后一个比赛日，我和张指在@咪咕视频 等候各位。维拉VS利物浦，一个生龙活虎猛将如云，一个伤兵满营客场挣扎。难啊！红军必须有超水准表现才有机会拿分。 ​​​&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/43a46d43d72bd5da.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/f1a5d966486a1fb2.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://weibo.com/1664207987/RypX89oqR"&gt;查看微博原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;英超超话利物浦超话你们今晚同时看几场？2026年的最后一个比赛日，我和张指在@咪咕视频 等候各位。维拉VS利物浦，一个生龙活虎猛将如云，一个伤兵满营客场挣扎。难啊！红军必须有超水准表现才有机会拿分。 ​​​&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/43a46d43d72bd5da.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/f1a5d966486a1fb2.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://weibo.com/1664207987/RypX89oqR"&gt;查看微博原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>[X] TFW2005: Symbiote Studios: Transformers Optimus Prime, Starscream, Bu…</title>
+      <link>https://x.com/tfw2005/status/2138354453384429606</link>
+      <guid isPermaLink="false">x-2138354453384429606</guid>
+      <author>TFW2005 (X)</author>
+      <category>X</category>
+      <pubDate>Wed, 30 Dec 2026 19:20:05 +0000</pubDate>
+      <description>&lt;p&gt;Symbiote Studios: Transformers Optimus Prime, Starscream, Bumblebee and Shochwave Chibi Plushes Revealed news.​tfw2005.​com/2026/12/30/symbiote-studios-transformers-optimus-prime-starscream-bumblebee-and-shochwave-chibi-plushes-revealed-581300&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/a559ded667880f37.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/tfw2005/status/2138354453384429606"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Symbiote Studios: Transformers Optimus Prime, Starscream, Bumblebee and Shochwave Chibi Plushes Revealed news.​tfw2005.​com/2026/12/30/symbiote-studios-transformers-optimus-prime-starscream-bumblebee-and-shochwave-chibi-plushes-revealed-581300&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/a559ded667880f37.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/tfw2005/status/2138354453384429606"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>[X] TFW2005: Tania Gunadi To Attend TFNation 2027 news.​tfw2005.​com/2026…</title>
+      <link>https://x.com/tfw2005/status/2138343266894618904</link>
+      <guid isPermaLink="false">x-2138343266894618904</guid>
+      <author>TFW2005 (X)</author>
+      <category>X</category>
+      <pubDate>Wed, 30 Dec 2026 18:35:37 +0000</pubDate>
+      <description>&lt;p&gt;Tania Gunadi To Attend TFNation 2027 news.​tfw2005.​com/2026/12/30/tania-gunadi-to-attend-tfnation-2027-581293&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/35aabe83eb259694.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/tfw2005/status/2138343266894618904"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Tania Gunadi To Attend TFNation 2027 news.​tfw2005.​com/2026/12/30/tania-gunadi-to-attend-tfnation-2027-581293&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/35aabe83eb259694.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/tfw2005/status/2138343266894618904"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>[X] TFW2005: Transformers voice actor Paul Dobson to attend TFcon Los Ang…</title>
+      <link>https://x.com/tfw2005/status/2138338754729513222</link>
+      <guid isPermaLink="false">x-2138338754729513222</guid>
+      <author>TFW2005 (X)</author>
+      <category>X</category>
+      <pubDate>Wed, 30 Dec 2026 18:17:42 +0000</pubDate>
+      <description>&lt;p&gt;Transformers voice actor Paul Dobson to attend TFcon Los Angeles 2027 news.​tfw2005.​com/2026/12/30/transformers-voice-actor-paul-dobson-to-attend-tfcon-los-angeles-2027-581291&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/58b80ea311e15858.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/tfw2005/status/2138338754729513222"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Transformers voice actor Paul Dobson to attend TFcon Los Angeles 2027 news.​tfw2005.​com/2026/12/30/transformers-voice-actor-paul-dobson-to-attend-tfcon-los-angeles-2027-581291&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/58b80ea311e15858.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/tfw2005/status/2138338754729513222"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>[X] 郭宇 guoyu.eth: 我已经不知道我现在到底在 vibe 什么了。</title>
+      <link>https://x.com/turingou/status/2138337104858100116</link>
+      <guid isPermaLink="false">x-2138337104858100116</guid>
+      <author>郭宇 guoyu.eth (X)</author>
+      <category>X</category>
+      <pubDate>Wed, 30 Dec 2026 18:11:08 +0000</pubDate>
+      <description>&lt;p&gt;我已经不知道我现在到底在 vibe 什么了。&lt;br&gt;&lt;br&gt;刚刚在看央视一套的一个美食节目，突然想到，其实我们可以通过形式化证明的方法，把第一性原理用到食材以及食材创造的副食品的制作过程当中，来创造完全没有见过的菜谱。&lt;br&gt;&lt;br&gt;于是我就随口和 Claude project&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/1c5428e9401be65e.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/turingou/status/2138337104858100116"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;我已经不知道我现在到底在 vibe 什么了。&lt;br&gt;&lt;br&gt;刚刚在看央视一套的一个美食节目，突然想到，其实我们可以通过形式化证明的方法，把第一性原理用到食材以及食材创造的副食品的制作过程当中，来创造完全没有见过的菜谱。&lt;br&gt;&lt;br&gt;于是我就随口和 Claude project&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/1c5428e9401be65e.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/turingou/status/2138337104858100116"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>[X] TFW2005: Mochibots Transformers Plush Officially Available In The US …</title>
+      <link>https://x.com/tfw2005/status/2138308429546705078</link>
+      <guid isPermaLink="false">x-2138308429546705078</guid>
+      <author>TFW2005 (X)</author>
+      <category>X</category>
+      <pubDate>Wed, 30 Dec 2026 16:17:12 +0000</pubDate>
+      <description>&lt;p&gt;Mochibots Transformers Plush Officially Available In The US news.​tfw2005.​com/2026/12/30/mochibots-transformers-plush-officially-available-in-the-us-581281&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/ccdb6ad27a0cec9b.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/tfw2005/status/2138308429546705078"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Mochibots Transformers Plush Officially Available In The US news.​tfw2005.​com/2026/12/30/mochibots-transformers-plush-officially-available-in-the-us-581281&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/ccdb6ad27a0cec9b.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/tfw2005/status/2138308429546705078"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>[微博] 小白哥乌拉诺斯: JADATOYS 官方发布了一段 少年街霸 隆 的可动展示视频 小白哥乌拉诺斯的微博视频 ​​​</title>
+      <link>https://weibo.com/1918541453/RyowinbCi</link>
+      <guid isPermaLink="false">weibo-RyowinbCi</guid>
+      <author>小白哥乌拉诺斯 (微博)</author>
+      <category>微博</category>
+      <pubDate>Wed, 30 Dec 2026 23:54:00 +0800</pubDate>
+      <description>&lt;p&gt;JADATOYS 官方发布了一段 少年街霸 隆 的可动展示视频 小白哥乌拉诺斯的微博视频 ​​​&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/7750146d614ed7cc.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://weibo.com/1918541453/RyowinbCi"&gt;查看微博原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;JADATOYS 官方发布了一段 少年街霸 隆 的可动展示视频 小白哥乌拉诺斯的微博视频 ​​​&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/7750146d614ed7cc.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://weibo.com/1918541453/RyowinbCi"&gt;查看微博原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>[微博] 小白哥乌拉诺斯: 集美殿堂 发布 1/6 圣斗士星矢 天马座星矢雕像#圣斗士星矢# 小白哥乌拉诺斯的微博视频 ​​​</title>
+      <link>https://weibo.com/1918541453/RyotIzRzI</link>
+      <guid isPermaLink="false">weibo-RyotIzRzI</guid>
+      <author>小白哥乌拉诺斯 (微博)</author>
+      <category>微博</category>
+      <pubDate>Wed, 30 Dec 2026 23:48:00 +0800</pubDate>
+      <description>&lt;p&gt;集美殿堂 发布 1/6 圣斗士星矢 天马座星矢雕像#圣斗士星矢# 小白哥乌拉诺斯的微博视频 ​​​&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/e1bbf0672f67face.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://weibo.com/1918541453/RyotIzRzI"&gt;查看微博原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;集美殿堂 发布 1/6 圣斗士星矢 天马座星矢雕像#圣斗士星矢# 小白哥乌拉诺斯的微博视频 ​​​&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/e1bbf0672f67face.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://weibo.com/1918541453/RyotIzRzI"&gt;查看微博原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>[微博] 小白哥乌拉诺斯: Flame Toys 公布 Furai Model 风雷模型 DJD 黑狗队 Tarn 塔恩#变形金刚# ​​​</title>
+      <link>https://weibo.com/1918541453/RyopMwoA3</link>
+      <guid isPermaLink="false">weibo-RyopMwoA3</guid>
+      <author>小白哥乌拉诺斯 (微博)</author>
+      <category>微博</category>
+      <pubDate>Wed, 30 Dec 2026 23:38:00 +0800</pubDate>
+      <description>&lt;p&gt;Flame Toys 公布 Furai Model 风雷模型 DJD 黑狗队 Tarn 塔恩#变形金刚# ​​​&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/677417da1bd98a1a.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/21e82ec451962f05.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/9f3224ff7cd4c0d9.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/4d5d25c9c8a118cb.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/6b46dff1efefb354.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/12f6ebf6f81aedc9.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/5d9842a9522d7ff2.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/96026d96a4c64cd9.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/9142650c7e058cd2.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/9f1c39aeabb172e2.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/bac950e9f64fcf45.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://weibo.com/1918541453/RyopMwoA3"&gt;查看微博原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Flame Toys 公布 Furai Model 风雷模型 DJD 黑狗队 Tarn 塔恩#变形金刚# ​​​&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/677417da1bd98a1a.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/21e82ec451962f05.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/9f3224ff7cd4c0d9.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/4d5d25c9c8a118cb.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/6b46dff1efefb354.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/12f6ebf6f81aedc9.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/5d9842a9522d7ff2.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/96026d96a4c64cd9.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/9142650c7e058cd2.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/9f1c39aeabb172e2.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/bac950e9f64fcf45.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://weibo.com/1918541453/RyopMwoA3"&gt;查看微博原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>[微博] 小白哥乌拉诺斯: blitzway CARBOTIX 系列再次推出 VOLTRON 百兽王，高18cm 标准7寸 复古兼具美型的宇宙保护神…</title>
+      <link>https://weibo.com/1918541453/RyooqfboR</link>
+      <guid isPermaLink="false">weibo-RyooqfboR</guid>
+      <author>小白哥乌拉诺斯 (微博)</author>
+      <category>微博</category>
+      <pubDate>Wed, 30 Dec 2026 23:35:00 +0800</pubDate>
+      <description>&lt;p&gt;blitzway CARBOTIX 系列再次推出 VOLTRON 百兽王，高18cm 标准7寸 复古兼具美型的宇宙保护神 2027年第一季度发售，定价22万韩币，折合人民币1170元 ​​​&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/cabc955fc004474c.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/c3237d12db4875e9.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/20bf7f741fa62bf6.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/73dab838b4f33c39.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/404ae0e447b3d48e.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/bf2813c6b1c144d6.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/35352e95cb5a8458.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/987b300ad4961060.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/c634fb7a3cf2758a.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/10c6f49d349fa280.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/27be3196b6169ba6.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/077c0aaa8aaf826c.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/4ff77bb65cbe18c8.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/2234091cdf3570fb.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/5f14af83d50589fa.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/3d99ce3431dc2a3e.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/4a95e2a1d027dc82.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/3aee920154ea9db2.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://weibo.com/1918541453/RyooqfboR"&gt;查看微博原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;blitzway CARBOTIX 系列再次推出 VOLTRON 百兽王，高18cm 标准7寸 复古兼具美型的宇宙保护神 2027年第一季度发售，定价22万韩币，折合人民币1170元 ​​​&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/cabc955fc004474c.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/c3237d12db4875e9.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/20bf7f741fa62bf6.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/73dab838b4f33c39.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/404ae0e447b3d48e.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/bf2813c6b1c144d6.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/35352e95cb5a8458.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/987b300ad4961060.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/c634fb7a3cf2758a.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/10c6f49d349fa280.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/27be3196b6169ba6.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/077c0aaa8aaf826c.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/4ff77bb65cbe18c8.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/2234091cdf3570fb.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/5f14af83d50589fa.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/3d99ce3431dc2a3e.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/4a95e2a1d027dc82.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/3aee920154ea9db2.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://weibo.com/1918541453/RyooqfboR"&gt;查看微博原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>[Instagram] Hebe Tien: -</title>
+      <link>https://www.instagram.com/p/Dhk9v2miiOp/</link>
+      <guid isPermaLink="false">ig-Dhk9v2miiOp</guid>
+      <author>Hebe Tien (Instagram)</author>
+      <category>Instagram</category>
+      <pubDate>Wed, 30 Dec 2026 15:23:00 +0000</pubDate>
+      <description>&lt;p&gt;-&lt;br&gt;演唱會結束，本想透過出去走走，轉換走不出去的心情。&lt;br&gt;見山川湖水、吃喝玩樂，以為認真度日沒露出破綻。&lt;br&gt;殊不知「世上只有物理性的離開/不存在真正能放下的人/回憶多麼沉 /明白歸明白/又隨身攜帶」&lt;br&gt;&lt;br&gt;走不出來的我們，觸景總會不時掀起內心的波瀾；也像平靜湖面上的漣漪，互相交會後，產生細微而綿延的情緒。&lt;br&gt;不都是因為我們有那顆屬於彼此共同的金色記憶球在心底閃閃發光嗎！✨&lt;br&gt;往後，無論要去什麼地方，我都會好好珍藏它！🪩✨&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/instagram/images/af0987cb59ec645a.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/instagram/images/564afa13793ed989.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/instagram/images/3d2567b5d0dada26.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/instagram/images/8e2d7661b7f3e39e.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/instagram/images/3dee6ba3d6cdf473.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/instagram/images/908dd582db1b6b1f.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/instagram/images/c35c22303315442f.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/instagram/images/32e395b6a33433d6.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/instagram/images/1f0ae5ebc09866bc.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/instagram/images/2a2481e20441eff2.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/instagram/images/4f3255156e9eb094.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/instagram/images/6b4a79619c618368.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/instagram/images/d129ca359d32065c.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/instagram/images/fe92487475bcffc3.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/instagram/images/30477cd8e4fb8db2.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.instagram.com/p/Dhk9v2miiOp/"&gt;查看Instagram原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;-&lt;br&gt;演唱會結束，本想透過出去走走，轉換走不出去的心情。&lt;br&gt;見山川湖水、吃喝玩樂，以為認真度日沒露出破綻。&lt;br&gt;殊不知「世上只有物理性的離開/不存在真正能放下的人/回憶多麼沉 /明白歸明白/又隨身攜帶」&lt;br&gt;&lt;br&gt;走不出來的我們，觸景總會不時掀起內心的波瀾；也像平靜湖面上的漣漪，互相交會後，產生細微而綿延的情緒。&lt;br&gt;不都是因為我們有那顆屬於彼此共同的金色記憶球在心底閃閃發光嗎！✨&lt;br&gt;往後，無論要去什麼地方，我都會好好珍藏它！🪩✨&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/instagram/images/af0987cb59ec645a.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/instagram/images/564afa13793ed989.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/instagram/images/3d2567b5d0dada26.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/instagram/images/8e2d7661b7f3e39e.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/instagram/images/3dee6ba3d6cdf473.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/instagram/images/908dd582db1b6b1f.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/instagram/images/c35c22303315442f.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/instagram/images/32e395b6a33433d6.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/instagram/images/1f0ae5ebc09866bc.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/instagram/images/2a2481e20441eff2.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/instagram/images/4f3255156e9eb094.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/instagram/images/6b4a79619c618368.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/instagram/images/d129ca359d32065c.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/instagram/images/fe92487475bcffc3.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/instagram/images/30477cd8e4fb8db2.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.instagram.com/p/Dhk9v2miiOp/"&gt;查看Instagram原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>[Instagram] unknowncomicbooks: Make room for signed favorites. 🎄</title>
+      <link>https://www.instagram.com/p/Dhk7u5whiLE/</link>
+      <guid isPermaLink="false">ig-Dhk7u5whiLE</guid>
+      <author>unknowncomicbooks (Instagram)</author>
+      <category>Instagram</category>
+      <pubDate>Wed, 30 Dec 2026 15:05:34 +0000</pubDate>
+      <description>&lt;p&gt;Make room for signed favorites. 🎄&lt;br&gt;&lt;br&gt;David Nakayama, Tyler Kirkham and Nathan Szerdy signed picks give your shelf a personal touch. Add four eligible signed raw books; the two lowest-priced signed raw books are free.&lt;br&gt;&lt;br&gt;Christmas deals continue through January 1. No code needed.&lt;br&gt;&lt;br&gt;B2G2: eligible newer exclusives, signed raw, CGCs $500 or less each, plus individual pins + keychains. B3G5: eligible older exclusives and ratios. Eligible mystery boxes: 20% off automatically.&lt;br&gt;&lt;br&gt;Pins + keychains mix; other categories qualify separately. Add all paid + free items; lowest-priced qualifying items are free. Seasonal boxes, preorders, weekly books, partner items and bundles/multipacks excluded. While eligible stock lasts.&lt;br&gt;&lt;br&gt;Shop the sale—link in bio.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/instagram/images/53a6e4d99cd59855.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.instagram.com/p/Dhk7u5whiLE/"&gt;查看Instagram原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Make room for signed favorites. 🎄&lt;br&gt;&lt;br&gt;David Nakayama, Tyler Kirkham and Nathan Szerdy signed picks give your shelf a personal touch. Add four eligible signed raw books; the two lowest-priced signed raw books are free.&lt;br&gt;&lt;br&gt;Christmas deals continue through January 1. No code needed.&lt;br&gt;&lt;br&gt;B2G2: eligible newer exclusives, signed raw, CGCs $500 or less each, plus individual pins + keychains. B3G5: eligible older exclusives and ratios. Eligible mystery boxes: 20% off automatically.&lt;br&gt;&lt;br&gt;Pins + keychains mix; other categories qualify separately. Add all paid + free items; lowest-priced qualifying items are free. Seasonal boxes, preorders, weekly books, partner items and bundles/multipacks excluded. While eligible stock lasts.&lt;br&gt;&lt;br&gt;Shop the sale—link in bio.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/instagram/images/53a6e4d99cd59855.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.instagram.com/p/Dhk7u5whiLE/"&gt;查看Instagram原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
     <item>
       <title>[微博] 严锋: 我提供一个遥远的佐证吧。我看过解放后到改革开放前这几十年几乎所有代表性的小说，那个年代的文学当然是政治思想和宣传第一，革…</title>
       <link>https://weibo.com/1687198333/Ryo384cHk</link>
@@ -276,6 +656,28 @@
       <content:encoded>&lt;p&gt;今年夏威夷果特别便宜，十几块钱一斤，我觉得比开心果好吃😋//@冷漠老太桃乐丝:sad……早知道当时多给我爹买几包……&lt;/p&gt;
 &lt;blockquote style="border-left:3px solid #ccc;padding-left:10px;color:#555;"&gt;&lt;strong&gt;21世纪经济报道&lt;/strong&gt; &lt;br&gt;#山姆回应开心果涨价50%##这可考不倒我# 开心果的英文是？  ​​​&lt;/blockquote&gt;
 &lt;p&gt;&lt;a href="https://weibo.com/1733900197/RykTT0Zbg"&gt;查看微博原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>[Instagram] nasa: Achievement unlocked: Pump module replaced.  The space stati…</title>
+      <link>https://www.instagram.com/p/DhkBMRDFPog/</link>
+      <guid isPermaLink="false">ig-DhkBMRDFPog</guid>
+      <author>nasa (Instagram)</author>
+      <category>Instagram</category>
+      <pubDate>Wed, 30 Dec 2026 06:33:48 +0000</pubDate>
+      <description>&lt;p&gt;Achievement unlocked: Pump module replaced.  The space station has cooling restored which is required for avionics, temperature maintenance, and station function.  Here a a few photos from the outside as teams on the inside of station and NASA made the magic happen.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/instagram/images/d05af509b4742d6a.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/instagram/images/a977cfd850cd56d8.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/instagram/images/c8253029c76e9e4b.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/instagram/images/3e020ee16b7fc7ba.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/instagram/images/3b6c45766d75dd34.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.instagram.com/p/DhkBMRDFPog/"&gt;查看Instagram原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Achievement unlocked: Pump module replaced.  The space station has cooling restored which is required for avionics, temperature maintenance, and station function.  Here a a few photos from the outside as teams on the inside of station and NASA made the magic happen.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/instagram/images/d05af509b4742d6a.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/instagram/images/a977cfd850cd56d8.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/instagram/images/c8253029c76e9e4b.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/instagram/images/3e020ee16b7fc7ba.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/instagram/images/3b6c45766d75dd34.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.instagram.com/p/DhkBMRDFPog/"&gt;查看Instagram原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>[微博] sniper-china: 冬日暖阳，重温《彭德怀自述》。 他坦然记下自己在西北战场的两次指挥错误，这两次错误，都出现在连续取胜之后，是胜利催生的急…</title>
