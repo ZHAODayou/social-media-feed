@@ -1005,20 +1005,32 @@ a {
 }
 
 .x-layout {
-  display: flex;
-  gap: 12px;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  column-gap: 12px;
+  align-items: center;
 }
 
 .x-content {
-  flex: 1;
+  display: contents;
+}
+
+.x-content > :not(.x-header) {
+  grid-column: 1 / -1;
   min-width: 0;
 }
 
 .x-header {
+  min-width: 0;
+  overflow-wrap: anywhere;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 8px;
+}
+
+.x-header > :last-child {
+  flex-shrink: 0;
 }
 
 .x-author-line {
