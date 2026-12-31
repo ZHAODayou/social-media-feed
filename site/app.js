@@ -386,7 +386,13 @@
                 <a class="platform-badge badge-x" href="${escapeHtml(post.url || "#")}" target="_blank" rel="noopener noreferrer">X ↗</a>
               </div>
             </div>
-            <div class="x-text">${formatRichText(post.text || "")}</div>
+            ${
+              post.text_zh && post.text_zh !== post.text
+                ? `<div class="x-trans-tag">X 中文翻译</div>
+                   <div class="x-text">${formatRichText(post.text_zh)}</div>
+                   <div class="x-text-orig">${formatRichText(post.text || "")}</div>`
+                : `<div class="x-text">${formatRichText(post.text || "")}</div>`
+            }
             ${quoteHtml}
             ${gridHtml}
             <div class="x-footer">
@@ -509,6 +515,7 @@
           const hay = [
             p.title,
             p.text,
+            p.text_zh,
             p.author?.name,
             p.author?.handle,
             ...(p.tags || []),

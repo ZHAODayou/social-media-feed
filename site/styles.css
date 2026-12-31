@@ -1040,6 +1040,26 @@ a {
   word-break: break-word;
 }
 
+.x-text-orig {
+  margin: 6px 0 10px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: var(--surface-alt);
+  border-left: 2px solid var(--border);
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--text-muted);
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.x-trans-tag {
+  display: inline-block;
+  font-size: 11px;
+  color: var(--x-blue);
+  margin-top: 4px;
+}
+
 .x-quote {
   margin: 8px 0 10px;
   padding: 10px 12px;

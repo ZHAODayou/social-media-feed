@@ -529,6 +529,17 @@
       "avatar_url": "https://tva3.sinaimg.cn/crop.0.0.180.180.180/66fd066bjw1e8qgp5bmzyj2050050aa8.jpg?KID=imgbed,tva&Expires=1798621559&ssig=1wG2NEDjId",
       "verified": false,
       "enabled": true
+    },
+    {
+      "id": "x-teortaxestex",
+      "platform": "x",
+      "name": "teortaxesTex",
+      "handle": "@teortaxesTex",
+      "profile_url": "https://x.com/teortaxesTex",
+      "avatar": "https://pbs.twimg.com/profile_images/254361840/dayou100_normal.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/254361840/dayou100_normal.jpg",
+      "verified": false,
+      "enabled": true
     }
   ]
 }
