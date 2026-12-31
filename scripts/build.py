@@ -46,11 +46,18 @@ def build_rss_html(post: dict[str, Any], base_url: str) -> str:
     parts: list[str] = []
     title = (post.get("title") or "").strip()
     text = (post.get("text") or "").strip()
+    text_zh = (post.get("text_zh") or "").strip()
     if title:
         parts.append(f"<h3>{html.escape(title)}</h3>")
+    if text_zh and text_zh != text:
+        body_zh = html.escape(text_zh).replace("\n", "<br>")
+        parts.append(f"<p>{body_zh}</p>")
     if text:
         body = html.escape(text).replace("\n", "<br>")
-        parts.append(f"<p>{body}</p>")
+        if text_zh and text_zh != text:
+            parts.append(f'<p style="color:#666;font-size:0.92em;">{body}</p>')
+        else:
+            parts.append(f"<p>{body}</p>")
 
     media = post.get("media") or []
     for item in media:

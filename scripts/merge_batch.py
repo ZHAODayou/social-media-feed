@@ -284,6 +284,8 @@ def merge_batch(batch_path: Path) -> None:
             }
             if existing and existing.get("author", {}).get("avatar_local"):
                 norm_post["author"]["avatar_local"] = existing["author"]["avatar_local"]
+            if raw_post.get("text_zh"):
+                norm_post["text_zh"] = str(raw_post["text_zh"]).strip()
             if raw_post.get("quoted") and isinstance(raw_post["quoted"], dict):
                 q = dict(raw_post["quoted"])
                 existing_q_map = {}

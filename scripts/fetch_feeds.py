@@ -625,9 +625,34 @@ def scrape_x_creator(page: Page, blogger: dict[str, Any], known: set[str]) -> tu
                 created_at = (time_el.get_attribute("datetime") or "").strip()
 
             text = ""
+            text_zh = ""
             text_el = tw.locator("[data-testid='tweetText']").first
             if text_el.count() > 0:
                 text = (text_el.inner_text() or "").strip()
+
+                show_orig_btn = tw.locator("button:has-text('显示原文'), span[role='button']:has-text('显示原文')").first
+                show_trans_btn = tw.locator(
+                    "button:has-text('显示翻译'), span[role='button']:has-text('显示翻译'), "
+                    "button:has-text('翻译帖子'), span[role='button']:has-text('翻译帖子')"
+                ).first
+                try:
+                    if show_orig_btn.count() > 0 and show_orig_btn.is_visible():
+                        text_zh = text
+                        show_orig_btn.click(timeout=1500)
+                        page.wait_for_timeout(700)
+                        orig_t = (tw.locator("[data-testid='tweetText']").first.inner_text() or "").strip()
+                        if orig_t and orig_t != text_zh:
+                            text = orig_t
+                        else:
+                            text_zh = ""
+                    elif show_trans_btn.count() > 0 and show_trans_btn.is_visible():
+                        show_trans_btn.click(timeout=1500)
+                        page.wait_for_timeout(800)
+                        trans_t = (tw.locator("[data-testid='tweetText']").first.inner_text() or "").strip()
+                        if trans_t and trans_t != text:
+                            text_zh = trans_t
+                except Exception:
+                    pass
 
             image_urls: list[str] = []
             imgs = tw.locator("img[src*='pbs.twimg.com/media/']")
@@ -641,13 +666,16 @@ def scrape_x_creator(page: Page, blogger: dict[str, Any], known: set[str]) -> tu
                 if poster and poster not in image_urls:
                     image_urls.append(poster)
 
-            new_posts.append({
+            post_obj: dict[str, Any] = {
                 "id": pid,
                 "url": post_url,
                 "created_at": created_at,
                 "text": text,
                 "image_urls": image_urls,
-            })
+            }
+            if text_zh:
+                post_obj["text_zh"] = text_zh
+            new_posts.append(post_obj)
             if len(new_posts) >= MAX_POSTS_PER_CREATOR:
                 break
         if hit_known or len(new_posts) >= MAX_POSTS_PER_CREATOR:
