@@ -614,7 +614,7 @@ def clean_x_text(text: str) -> str:
     while prev != s:
         prev = s
         s = re.sub(
-            r"(https?://[^\s\n]+)\n([A-Za-z0-9\-._~/%?=&+#…]+)(?=\s|\n|$)",
+            r"(https?://[^\s\n]+)\n([^\s\n]*[-._~:/?#\[\]@!$&'()*+,;=%…][^\s\n]*)(?=\s|\n|$)",
             r"\1\2",
             s,
         )
