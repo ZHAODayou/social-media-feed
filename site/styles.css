@@ -1112,7 +1112,19 @@ a {
 }
 
 .x-quote-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  overflow-wrap: anywhere;
   margin-bottom: 4px;
+}
+
+.x-quote-header .badge-x {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
 }
 
 .x-media-grid {

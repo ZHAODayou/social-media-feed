@@ -448,10 +448,17 @@
       : [];
     const qGridHtml = renderXMediaGrid(qImgs, "quoted", "x-quote-media");
 
+    const quoteUrl = post.quoted?.url || "";
+    const quoteLink = /^https:\/\/(?:www\.)?(?:x|twitter)\.com\/(?:\w+|i\/web)\/status\/\d+(?:[/?#]|$)/i.test(quoteUrl)
+      ? `<a class="platform-badge badge-x" href="${escapeHtml(quoteUrl)}" target="_blank" rel="noopener noreferrer" aria-label="在 X 查看引用原帖" title="在 X 查看引用原帖">X ↗</a>`
+      : "";
     const quoteHtml =
-      post.quoted && (post.quoted.text || post.quoted.text_zh || qImgs.length)
+      post.quoted && (post.quoted.text || post.quoted.text_zh || qImgs.length || quoteLink)
         ? `<div class="x-quote">
-            <div class="x-quote-header"><strong>${escapeHtml(post.quoted.author_name || "")}</strong> <span class="x-handle">${escapeHtml(post.quoted.author_handle || "")}</span></div>
+            <div class="x-quote-header">
+              <span><strong>${escapeHtml(post.quoted.author_name || "")}</strong> <span class="x-handle">${escapeHtml(post.quoted.author_handle || "")}</span></span>
+              ${quoteLink}
+            </div>
             ${renderXTextBlock(post.quoted.text || "", post.quoted.text_zh || "", post.quoted.source_lang || post.source_lang || "")}
             ${qGridHtml}
           </div>`

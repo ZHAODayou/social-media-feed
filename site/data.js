@@ -16637,7 +16637,8 @@ window.__FEED_DATA__ = {
         "author_name": "Jiayi Weng",
         "author_handle": "Trinkle23897",
         "text": "No neural nets. No gradient descent. Just code.\nOn ImageNet, heuristic classifier beats AlexNet by 10 percentage points.\nAt Go, the LLM itself won 19% of its games against Pachi. The 2000 lines of C++ it wrote won 75%.\nMy bet is that the first AGI will be a neural net. And it’ll write the first one that isn’t. Here is why:\nhttps://trinkle23897.github.io/beating-neural-nets/",
-        "images": []
+        "images": [],
+        "url": "https://x.com/Trinkle23897/status/2136741783677829219"
       }
     },
     {
@@ -20780,7 +20781,8 @@ window.__FEED_DATA__ = {
             "url": "https://pbs.twimg.com/media/HaC-8fqa8AAnXd7.jpg?name=orig",
             "local": "assets/media/x/images/b2d315bd33847797.jpg"
           }
-        ]
+        ],
+        "url": "https://x.com/mingchikuo/status/2134918434643439888"
       },
       "metrics": {
         "likes": 258,
@@ -20820,7 +20822,8 @@ window.__FEED_DATA__ = {
             "url": "https://pbs.twimg.com/media/HaC-35gbUAAbBWE.jpg?name=orig",
             "local": "assets/media/x/images/6ece793f3c0ab8cc.jpg"
           }
-        ]
+        ],
+        "url": "https://x.com/mingchikuo/status/2134918419401089303"
       },
       "metrics": {
         "likes": 290,

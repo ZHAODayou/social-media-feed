@@ -205,7 +205,7 @@ def enrich_x_posts(posts: list[dict[str, Any]]) -> int:
                     q_imgs.append({"type": "image", "url": video["thumbnail_url"]})
             if q_imgs:
                 q_entry["images"] = q_imgs
-            if q_entry["text"]:
+            if q_entry["text"] or q_imgs or q_entry["url"]:
                 post["quoted"] = q_entry
                 changed = True
                 # If outer tweet has no own media in fxtwitter, remove any leaked quoted images from post["media"]
