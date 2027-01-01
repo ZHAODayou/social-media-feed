@@ -5,8 +5,48 @@
     <link>https://zhaodayou.github.io/social-media-feed</link>
     <description>聚合微博、小红书、Instagram、X 关注博主的最新帖子，保留原平台排版风格，支持 RSS 订阅。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 00:18:09 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 05:36:53 +0000</lastBuildDate>
     <atom:link href="https://zhaodayou.github.io/social-media-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[X] tphuang: HW posted results of Atlas-650E using DeepInfer for DSV4.1-F…</title>
+      <link>https://x.com/tphuang/status/2138806729533952389</link>
+      <guid isPermaLink="false">x-2138806729533952389</guid>
+      <author>tphuang (X)</author>
+      <category>X</category>
+      <pubDate>Fri, 01 Jan 2027 01:17:16 +0000</pubDate>
+      <description>&lt;p&gt;HW 发布了使用 DeepInfer 在 Atlas-650E 上运行 DSV4.1-Flash 的测试结果。单卡推理达到了 5000+ tps，但仍明显低于 DS 在 128 卡机架上给出的每卡约 9k tps 的数据。&lt;br&gt;&lt;br&gt;650E 很可能使用了分档较低的芯片，而且采用的是 8 卡风冷服务器，而 DS 内部使用的是 64 卡全互联机架。但我认为，即便是 DS&lt;/p&gt;
+&lt;p style="color:#666;font-size:0.92em;"&gt;HW posted results of Atlas-650E using DeepInfer for DSV4.1-Flash. It reached single card inference of 5000+ tps, which is still noticeably lower than DS own figure of ~9k per card on 128 card rack.&lt;br&gt;&lt;br&gt;650E likely uses lower bin die &amp;amp; suffers from 8-card air-cooled server vs 64 card&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/7b832f85cdfcd506.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/442e2fbe4c38d645.png" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/3f571976edcde6ea.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/7ea0c87998e4e37b.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/tphuang/status/2138806729533952389"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;HW 发布了使用 DeepInfer 在 Atlas-650E 上运行 DSV4.1-Flash 的测试结果。单卡推理达到了 5000+ tps，但仍明显低于 DS 在 128 卡机架上给出的每卡约 9k tps 的数据。&lt;br&gt;&lt;br&gt;650E 很可能使用了分档较低的芯片，而且采用的是 8 卡风冷服务器，而 DS 内部使用的是 64 卡全互联机架。但我认为，即便是 DS&lt;/p&gt;
+&lt;p style="color:#666;font-size:0.92em;"&gt;HW posted results of Atlas-650E using DeepInfer for DSV4.1-Flash. It reached single card inference of 5000+ tps, which is still noticeably lower than DS own figure of ~9k per card on 128 card rack.&lt;br&gt;&lt;br&gt;650E likely uses lower bin die &amp;amp; suffers from 8-card air-cooled server vs 64 card&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/7b832f85cdfcd506.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/442e2fbe4c38d645.png" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/3f571976edcde6ea.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/7ea0c87998e4e37b.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/tphuang/status/2138806729533952389"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>[X] tphuang: We've had Xiaomi &amp; MG report full yr sales so far.</title>
+      <link>https://x.com/tphuang/status/2138805561475072032</link>
+      <guid isPermaLink="false">x-2138805561475072032</guid>
+      <author>tphuang (X)</author>
+      <category>X</category>
+      <pubDate>Fri, 01 Jan 2027 01:12:37 +0000</pubDate>
+      <description>&lt;p&gt;到目前为止，小米和名爵都已公布了全年销量。&lt;br&gt;&lt;br&gt;小米销量超过43万辆，名爵则超过111万辆。&lt;br&gt;&lt;br&gt;要记住，名爵有很大一部分销量来自海外，所以在中国市场，两者的销量差距会小得多。&lt;/p&gt;
+&lt;p style="color:#666;font-size:0.92em;"&gt;We&amp;#x27;ve had Xiaomi &amp;amp; MG report full yr sales so far.&lt;br&gt;&lt;br&gt;Xiaomi reached 430k+ &amp;amp; MG was &amp;gt; 1.11m.&lt;br&gt;&lt;br&gt;Keep in mind that MG does a lot of oversea sales, so within China, the number would be a lot closer.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/cb54b5537ead31ce.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/3b9ca7ade008abf1.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/tphuang/status/2138805561475072032"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;到目前为止，小米和名爵都已公布了全年销量。&lt;br&gt;&lt;br&gt;小米销量超过43万辆，名爵则超过111万辆。&lt;br&gt;&lt;br&gt;要记住，名爵有很大一部分销量来自海外，所以在中国市场，两者的销量差距会小得多。&lt;/p&gt;
+&lt;p style="color:#666;font-size:0.92em;"&gt;We&amp;#x27;ve had Xiaomi &amp;amp; MG report full yr sales so far.&lt;br&gt;&lt;br&gt;Xiaomi reached 430k+ &amp;amp; MG was &amp;gt; 1.11m.&lt;br&gt;&lt;br&gt;Keep in mind that MG does a lot of oversea sales, so within China, the number would be a lot closer.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/cb54b5537ead31ce.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/3b9ca7ade008abf1.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/tphuang/status/2138805561475072032"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
     <item>
       <title>[X] teortaxesTex: happy new year @elonmusk if you liked this post follow and s…</title>
       <link>https://x.com/teortaxesTex/status/2138790520230932871</link>
@@ -462,6 +502,24 @@
 &lt;p&gt;&lt;a href="https://www.instagram.com/p/DhnpMneD2pq/"&gt;查看Instagram原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
+      <title>[X] tphuang: MSM will never learn. Mistaking historical mkt share &amp; Chine…</title>
+      <link>https://x.com/tphuang/status/2138662596349735307</link>
+      <guid isPermaLink="false">x-2138662596349735307</guid>
+      <author>tphuang (X)</author>
+      <category>X</category>
+      <pubDate>Thu, 31 Dec 2026 15:44:32 +0000</pubDate>
+      <description>&lt;p&gt;主流媒体永远学不会。把历史上的市场份额和中国的囤货，误当成依赖。&lt;br&gt;&lt;br&gt;JFS Lab 今年早些时候验证了一套完全国产化的工艺，包括涂胶显影设备。中国晶圆厂更愿意使用东京电子（TEL）的设备，因为它们比国产设备更好。这并不意味着没有国产设备可选。&lt;br&gt;&lt;br&gt;早在 2025 年，DigiTimes&lt;/p&gt;
+&lt;p style="color:#666;font-size:0.92em;"&gt;MSM will never learn. Mistaking historical mkt share &amp;amp; Chinese stockpiling w/ dependence.&lt;br&gt;&lt;br&gt;JFS Lab earlier this year validated a fully domestic process including coater-developer. Chinese fabs prefer to use TEL equipment bc they are better than domestic options. That does not&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/633f1c3a240072b4.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;blockquote style="border-left:3px solid #ccc;padding-left:10px;color:#555;"&gt;&lt;strong&gt;Kyle Chan&lt;/strong&gt; @kyleichan&lt;br&gt;“While ASML dominates advanced lithography, Japan&amp;#x27;s Tokyo Electron accounted in 2025 for 91% of the global market for machines that coat silicon wafers with light-sensitive chemicals and develop circuit patterns, according to company figures ‌based on ⁠Gartner&amp;#x27;s research.” https://www.reuters.com/world/china/china-reliant-foreign-chipmaking-gear-us-curbs-loom-records-show-2026-12-31/&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://x.com/tphuang/status/2138662596349735307"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;主流媒体永远学不会。把历史上的市场份额和中国的囤货，误当成依赖。&lt;br&gt;&lt;br&gt;JFS Lab 今年早些时候验证了一套完全国产化的工艺，包括涂胶显影设备。中国晶圆厂更愿意使用东京电子（TEL）的设备，因为它们比国产设备更好。这并不意味着没有国产设备可选。&lt;br&gt;&lt;br&gt;早在 2025 年，DigiTimes&lt;/p&gt;
+&lt;p style="color:#666;font-size:0.92em;"&gt;MSM will never learn. Mistaking historical mkt share &amp;amp; Chinese stockpiling w/ dependence.&lt;br&gt;&lt;br&gt;JFS Lab earlier this year validated a fully domestic process including coater-developer. Chinese fabs prefer to use TEL equipment bc they are better than domestic options. That does not&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/633f1c3a240072b4.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;blockquote style="border-left:3px solid #ccc;padding-left:10px;color:#555;"&gt;&lt;strong&gt;Kyle Chan&lt;/strong&gt; @kyleichan&lt;br&gt;“While ASML dominates advanced lithography, Japan&amp;#x27;s Tokyo Electron accounted in 2025 for 91% of the global market for machines that coat silicon wafers with light-sensitive chemicals and develop circuit patterns, according to company figures ‌based on ⁠Gartner&amp;#x27;s research.” https://www.reuters.com/world/china/china-reliant-foreign-chipmaking-gear-us-curbs-loom-records-show-2026-12-31/&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://x.com/tphuang/status/2138662596349735307"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>[Instagram] Björn Barends: 2026 What a year! I’m really grateful to have had the chance…</title>
       <link>https://www.instagram.com/p/DhnkfRuoZux/</link>
       <guid isPermaLink="false">ig-DhnkfRuoZux</guid>
@@ -490,6 +548,26 @@
 &lt;p&gt;&lt;a href="https://www.instagram.com/p/DhneNG-BoBR/"&gt;查看Instagram原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
+      <title>[X] tphuang: 到目前为止，小米和名爵都已公布了全年销量。</title>
+      <link>https://x.com/tphuang/status/2138641184507429192</link>
+      <guid isPermaLink="false">x-2138641184507429192</guid>
+      <author>tphuang (X)</author>
+      <category>X</category>
+      <pubDate>Thu, 31 Dec 2026 14:19:27 +0000</pubDate>
+      <description>&lt;p&gt;在西太平洋冲突中，初期的防御重点将放在关岛。但考虑到拦截弹短缺，关岛很可能无法得到有效防御。你还得预计达尔文、迪戈加西亚和阿拉斯加也会参与作战。&lt;br&gt;&lt;br&gt;我预计中国大陆的基地会遭到攻击，阿拉斯加也会遭到反击。视局势升级的程度，檀香山和圣迭戈的主要海军基地也会成为合理的打击目标。&lt;/p&gt;
+&lt;p style="color:#666;font-size:0.92em;"&gt;到目前为止，小米和名爵都已公布了全年销量。&lt;br&gt;&lt;br&gt;小米销量超过43万辆，名爵则超过111万辆。&lt;br&gt;&lt;br&gt;要记住，名爵有很大一部分销量来自海外，所以在中国市场，两者的销量差距会小得多。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/cb54b5537ead31ce.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/3b9ca7ade008abf1.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;blockquote style="border-left:3px solid #ccc;padding-left:10px;color:#555;"&gt;&lt;strong&gt;Angelica 🌐⚛️🇹🇼🇨🇳🇺🇸&lt;/strong&gt; @AngelicaOung&lt;br&gt;If the US ever hits China’s mainland then the US homeland will be hit in response. Of course, this can never happen so America will be limited in how it can response to America bases in the apac area.&lt;br&gt;&lt;br&gt;At least, this is what the Pentagons latest China report suggests.&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://x.com/tphuang/status/2138641184507429192"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;在西太平洋冲突中，初期的防御重点将放在关岛。但考虑到拦截弹短缺，关岛很可能无法得到有效防御。你还得预计达尔文、迪戈加西亚和阿拉斯加也会参与作战。&lt;br&gt;&lt;br&gt;我预计中国大陆的基地会遭到攻击，阿拉斯加也会遭到反击。视局势升级的程度，檀香山和圣迭戈的主要海军基地也会成为合理的打击目标。&lt;/p&gt;
+&lt;p style="color:#666;font-size:0.92em;"&gt;到目前为止，小米和名爵都已公布了全年销量。&lt;br&gt;&lt;br&gt;小米销量超过43万辆，名爵则超过111万辆。&lt;br&gt;&lt;br&gt;要记住，名爵有很大一部分销量来自海外，所以在中国市场，两者的销量差距会小得多。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/cb54b5537ead31ce.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/3b9ca7ade008abf1.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;blockquote style="border-left:3px solid #ccc;padding-left:10px;color:#555;"&gt;&lt;strong&gt;Angelica 🌐⚛️🇹🇼🇨🇳🇺🇸&lt;/strong&gt; @AngelicaOung&lt;br&gt;If the US ever hits China’s mainland then the US homeland will be hit in response. Of course, this can never happen so America will be limited in how it can response to America bases in the apac area.&lt;br&gt;&lt;br&gt;At least, this is what the Pentagons latest China report suggests.&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://x.com/tphuang/status/2138641184507429192"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>[Instagram] Hobbybase: #Hobbybase #2027 #happynewyear #新年快樂</title>
       <link>https://www.instagram.com/p/DhnalFXkhoJ/</link>
       <guid isPermaLink="false">ig-DhnalFXkhoJ</guid>
@@ -516,6 +594,62 @@
 &lt;p&gt;&lt;a href="https://x.com/turingou/status/2138637491204964399"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
+      <title>[X] tphuang: 比亚迪半导继续开发更多自有产品。它已推出完全自主研发的DMS摄像头模组，已装车100万辆，覆盖100万像素和200万像素…</title>
+      <link>https://x.com/tphuang/status/2138637169480839578</link>
+      <guid isPermaLink="false">x-2138637169480839578</guid>
+      <author>tphuang (X)</author>
+      <category>X</category>
+      <pubDate>Thu, 31 Dec 2026 14:03:29 +0000</pubDate>
+      <description>&lt;p&gt;Solvan Space 在这里的创新具有巨大的太空应用潜力。太阳能是太空能源的核心。更灵活、更便宜的太阳能电池阵列能降低卫星的成本和重量。&lt;br&gt;&lt;br&gt;这项技术与电池不仅对卫星很重要，对未来的太空殖民地也很重要。&lt;/p&gt;
+&lt;p style="color:#666;font-size:0.92em;"&gt;比亚迪半导继续开发更多自有产品。它已推出完全自主研发的DMS摄像头模组，已装车100万辆，覆盖100万像素和200万像素档位。&lt;br&gt;&lt;br&gt;采用940纳米红外LED照明、窄带滤光片，以及自主研发的CIS和SerDes芯片。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/cd6d89ea61ea554e.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/0eb34acd2f83d74b.png" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;blockquote style="border-left:3px solid #ccc;padding-left:10px;color:#555;"&gt;&lt;strong&gt;Outer Space Today&lt;/strong&gt; @outerspacetoday&lt;br&gt;BREAKING: China’s Solvan Space says it has repeatedly unrolled, retracted and redeployed a flexible solar array in orbit, claiming a world first for commercial spaceflight.&lt;br&gt;&lt;br&gt;The system rolls up rather than folding, and can adjust how far it extends.&lt;br&gt;&lt;br&gt;That could let future spacecraft generate power with large arrays, then pack them away for maneuvers or before returning to Earth. https://x.com/CNSpaceflight/status/2138004346520699087/video/1&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/b5c5edbbce458bb1.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://x.com/tphuang/status/2138637169480839578"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Solvan Space 在这里的创新具有巨大的太空应用潜力。太阳能是太空能源的核心。更灵活、更便宜的太阳能电池阵列能降低卫星的成本和重量。&lt;br&gt;&lt;br&gt;这项技术与电池不仅对卫星很重要，对未来的太空殖民地也很重要。&lt;/p&gt;
+&lt;p style="color:#666;font-size:0.92em;"&gt;比亚迪半导继续开发更多自有产品。它已推出完全自主研发的DMS摄像头模组，已装车100万辆，覆盖100万像素和200万像素档位。&lt;br&gt;&lt;br&gt;采用940纳米红外LED照明、窄带滤光片，以及自主研发的CIS和SerDes芯片。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/cd6d89ea61ea554e.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/0eb34acd2f83d74b.png" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;blockquote style="border-left:3px solid #ccc;padding-left:10px;color:#555;"&gt;&lt;strong&gt;Outer Space Today&lt;/strong&gt; @outerspacetoday&lt;br&gt;BREAKING: China’s Solvan Space says it has repeatedly unrolled, retracted and redeployed a flexible solar array in orbit, claiming a world first for commercial spaceflight.&lt;br&gt;&lt;br&gt;The system rolls up rather than folding, and can adjust how far it extends.&lt;br&gt;&lt;br&gt;That could let future spacecraft generate power with large arrays, then pack them away for maneuvers or before returning to Earth. https://x.com/CNSpaceflight/status/2138004346520699087/video/1&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/b5c5edbbce458bb1.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://x.com/tphuang/status/2138637169480839578"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>[X] tphuang: Solvan Space 在这里的创新具有巨大的太空应用潜力。太阳能是太空能源的核心。更灵活、更便宜的太阳能电池阵列能降…</title>
+      <link>https://x.com/tphuang/status/2138635556611584415</link>
+      <guid isPermaLink="false">x-2138635556611584415</guid>
+      <author>tphuang (X)</author>
+      <category>X</category>
+      <pubDate>Thu, 31 Dec 2026 13:57:05 +0000</pubDate>
+      <description>&lt;p&gt;Horizon 与 Nvidia 的对比。注意，Nvidia 的销售额已降至 6 月的 55%，而 Horizon 在同一时期几乎增长了 3 倍。这一切都发生在整体市场仍在增长的背景下。&lt;/p&gt;
+&lt;p style="color:#666;font-size:0.92em;"&gt;Solvan Space 在这里的创新具有巨大的太空应用潜力。太阳能是太空能源的核心。更灵活、更便宜的太阳能电池阵列能降低卫星的成本和重量。&lt;br&gt;&lt;br&gt;这项技术与电池不仅对卫星很重要，对未来的太空殖民地也很重要。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/6342f012ab1d18f6.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;blockquote style="border-left:3px solid #ccc;padding-left:10px;color:#555;"&gt;&lt;strong&gt;tphuang&lt;/strong&gt; @tphuang&lt;br&gt;China&amp;#x27;s ADAS chip mkt Apr vs Nov:&lt;br&gt;In Apr, it was 49.8 vs 13.6% for Nvidia vs Horizon.&lt;br&gt;In Nov, it was 29.6 vs 18.8% in Horizon&amp;#x27;s favor &amp;amp; HW also climbed to 13.6% from 9.6%&lt;br&gt;XPeng, Li Auto &amp;amp; NIO are all scaling up also.&lt;br&gt;This is how quickly you can lose a mkt.&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/d255fa5d09102987.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/d646b4528401dbb4.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://x.com/tphuang/status/2138635556611584415"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Horizon 与 Nvidia 的对比。注意，Nvidia 的销售额已降至 6 月的 55%，而 Horizon 在同一时期几乎增长了 3 倍。这一切都发生在整体市场仍在增长的背景下。&lt;/p&gt;
+&lt;p style="color:#666;font-size:0.92em;"&gt;Solvan Space 在这里的创新具有巨大的太空应用潜力。太阳能是太空能源的核心。更灵活、更便宜的太阳能电池阵列能降低卫星的成本和重量。&lt;br&gt;&lt;br&gt;这项技术与电池不仅对卫星很重要，对未来的太空殖民地也很重要。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/6342f012ab1d18f6.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;blockquote style="border-left:3px solid #ccc;padding-left:10px;color:#555;"&gt;&lt;strong&gt;tphuang&lt;/strong&gt; @tphuang&lt;br&gt;China&amp;#x27;s ADAS chip mkt Apr vs Nov:&lt;br&gt;In Apr, it was 49.8 vs 13.6% for Nvidia vs Horizon.&lt;br&gt;In Nov, it was 29.6 vs 18.8% in Horizon&amp;#x27;s favor &amp;amp; HW also climbed to 13.6% from 9.6%&lt;br&gt;XPeng, Li Auto &amp;amp; NIO are all scaling up also.&lt;br&gt;This is how quickly you can lose a mkt.&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/d255fa5d09102987.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/d646b4528401dbb4.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://x.com/tphuang/status/2138635556611584415"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>[X] tphuang: 在西太平洋冲突中，初期的防御重点将放在关岛。但考虑到拦截弹短缺，关岛很可能无法得到有效防御。你还得预计达尔文、迪戈加西亚…</title>
+      <link>https://x.com/tphuang/status/2138634875309547745</link>
+      <guid isPermaLink="false">x-2138634875309547745</guid>
+      <author>tphuang (X)</author>
+      <category>X</category>
+      <pubDate>Thu, 31 Dec 2026 13:54:22 +0000</pubDate>
+      <description>&lt;p&gt;比亚迪半导继续开发更多自有产品。它已推出完全自主研发的DMS摄像头模组，已装车100万辆，覆盖100万像素和200万像素档位。&lt;br&gt;&lt;br&gt;采用940纳米红外LED照明、窄带滤光片，以及自主研发的CIS和SerDes芯片。&lt;/p&gt;
+&lt;p style="color:#666;font-size:0.92em;"&gt;在西太平洋冲突中，初期的防御重点将放在关岛。但考虑到拦截弹短缺，关岛很可能无法得到有效防御。你还得预计达尔文、迪戈加西亚和阿拉斯加也会参与作战。&lt;br&gt;&lt;br&gt;我预计中国大陆的基地会遭到攻击，阿拉斯加也会遭到反击。视局势升级的程度，檀香山和圣迭戈的主要海军基地也会成为合理的打击目标。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/b8714dce026ddecc.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/9da4997d6f59f1c6.png" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/tphuang/status/2138634875309547745"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;比亚迪半导继续开发更多自有产品。它已推出完全自主研发的DMS摄像头模组，已装车100万辆，覆盖100万像素和200万像素档位。&lt;br&gt;&lt;br&gt;采用940纳米红外LED照明、窄带滤光片，以及自主研发的CIS和SerDes芯片。&lt;/p&gt;
+&lt;p style="color:#666;font-size:0.92em;"&gt;在西太平洋冲突中，初期的防御重点将放在关岛。但考虑到拦截弹短缺，关岛很可能无法得到有效防御。你还得预计达尔文、迪戈加西亚和阿拉斯加也会参与作战。&lt;br&gt;&lt;br&gt;我预计中国大陆的基地会遭到攻击，阿拉斯加也会遭到反击。视局势升级的程度，檀香山和圣迭戈的主要海军基地也会成为合理的打击目标。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/b8714dce026ddecc.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/9da4997d6f59f1c6.png" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/tphuang/status/2138634875309547745"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>[微博] 评述员詹俊: 西班牙队能拿这届世界杯，并不依赖个别球星的发挥，他们的夺冠是自身足球体系的胜利，展示的是团队的力量。#詹俊回顾西班牙世界…</title>
       <link>https://weibo.com/1664207987/Ryx8foNrT</link>
       <guid isPermaLink="false">weibo-Ryx8foNrT</guid>
@@ -528,6 +662,22 @@
       <content:encoded>&lt;p&gt;西班牙队能拿这届世界杯，并不依赖个别球星的发挥，他们的夺冠是自身足球体系的胜利，展示的是团队的力量。#詹俊回顾西班牙世界杯夺冠历程# #詹俊说西班牙夺冠是团队的胜利# #绿茵狂想#&lt;/p&gt;
 &lt;blockquote style="border-left:3px solid #ccc;padding-left:10px;color:#555;"&gt;&lt;strong&gt;咪咕足球&lt;/strong&gt; &lt;br&gt;#詹俊回顾西班牙世界杯夺冠历程##詹俊说西班牙夺冠是团队的胜利#&lt;br&gt;&lt;br&gt;在本期《绿茵狂想》节目的年终盘点环节中，@评述员詹俊 回顾了西班牙的世界杯夺冠历程。他认为，西班牙的夺冠路上有很多球员站了出来，他们拼下这座冠军，靠的是体系与团队的力量。&lt;br&gt;&lt;br&gt;#绿茵狂想# 咪咕足球的微博视频 ​​​&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/038a2f2a7f38dc6e.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;
 &lt;p&gt;&lt;a href="https://weibo.com/1664207987/Ryx8foNrT"&gt;查看微博原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>[X] tphuang: 据说，我们是有史以来最富裕的经济体，但全球70%的血浆出口（价值58亿美元）来自美国公民的身体。现在，我们还成了全球主要…</title>
+      <link>https://x.com/tphuang/status/2138632955815694546</link>
+      <guid isPermaLink="false">x-2138632955815694546</guid>
+      <author>tphuang (X)</author>
+      <category>X</category>
+      <pubDate>Thu, 31 Dec 2026 13:46:45 +0000</pubDate>
+      <description>&lt;p&gt;央视报道了2026年与AI算力相关的出口热潮，尤其是集成电路、液冷、高速光模块和存储产品等领域。&lt;br&gt;&lt;br&gt;一些高速光模块制造商的出口额同比增幅超过100倍。这推动了中国各地的产能扩张。现在，如果他们只是切断对Coherent的InP出口呢。&lt;/p&gt;
+&lt;p style="color:#666;font-size:0.92em;"&gt;据说，我们是有史以来最富裕的经济体，但全球70%的血浆出口（价值58亿美元）来自美国公民的身体。现在，我们还成了全球主要的器官来源地？&lt;br&gt;&lt;br&gt;+ 我们靠在全球市场上以最低的平均售价出售来“赢”。这就是中国和欧洲从美国人那里购买这么多血液的原因吗？&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/d3ebafa2e04e4f1e.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/tphuang/status/2138632955815694546"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;央视报道了2026年与AI算力相关的出口热潮，尤其是集成电路、液冷、高速光模块和存储产品等领域。&lt;br&gt;&lt;br&gt;一些高速光模块制造商的出口额同比增幅超过100倍。这推动了中国各地的产能扩张。现在，如果他们只是切断对Coherent的InP出口呢。&lt;/p&gt;
+&lt;p style="color:#666;font-size:0.92em;"&gt;据说，我们是有史以来最富裕的经济体，但全球70%的血浆出口（价值58亿美元）来自美国公民的身体。现在，我们还成了全球主要的器官来源地？&lt;br&gt;&lt;br&gt;+ 我们靠在全球市场上以最低的平均售价出售来“赢”。这就是中国和欧洲从美国人那里购买这么多血液的原因吗？&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/d3ebafa2e04e4f1e.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/tphuang/status/2138632955815694546"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>[X] 郭宇 guoyu.eth: 坐在出租车上的时候，我在想：2026 年对于我们来说，到底究竟是怎样的一年？它其中蕴含着哪些神奇的缘分？</title>
@@ -618,6 +768,18 @@
 &lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/a2e62882998b9e99.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
 &lt;blockquote style="border-left:3px solid #ccc;padding-left:10px;color:#555;"&gt;&lt;strong&gt;Leroy Li&lt;/strong&gt; @LeroyLi311063&lt;br&gt;10 kW RF-Excited Fast-Axial-Flow CO₂ Laser Amplifier for EUV Light Sources won the first prize of the Science and Technology Progress Award of the Chinese Optical Society in 2026 (the award required completion before 2024).&lt;br&gt;https://oei.hust.edu.cn/info/1091/10640.htm&lt;/blockquote&gt;
 &lt;p&gt;&lt;a href="https://x.com/teortaxesTex/status/2138578330882564444"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>[X] Baye: 都邀请了，Google Play 邀请后竟然不会发通知，已填的朋友打开 forms 里的链接接受后应该就能下载了。</title>
+      <link>https://x.com/waylybaye/status/2138577928711712783</link>
+      <guid isPermaLink="false">x-2138577928711712783</guid>
+      <author>Baye (X)</author>
+      <category>X</category>
+      <pubDate>Thu, 31 Dec 2026 10:08:05 +0000</pubDate>
+      <description>&lt;p&gt;都邀请了，Google Play 邀请后竟然不会发通知，已填的朋友打开 forms 里的链接接受后应该就能下载了。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/waylybaye/status/2138577928711712783"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;都邀请了，Google Play 邀请后竟然不会发通知，已填的朋友打开 forms 里的链接接受后应该就能下载了。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/waylybaye/status/2138577928711712783"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>[微博] 松松發文物君: 回复@朱砂的新小窝:微博正文 宝石，材质不明。这次展览写蓝水晶，不一定是//@朱砂的新小窝:第二个蓝得好好看啊，是宝石还…</title>
@@ -874,6 +1036,18 @@
 &lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/b854eff960760ee8.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
 &lt;blockquote style="border-left:3px solid #ccc;padding-left:10px;color:#555;"&gt;&lt;strong&gt;Anime fan&lt;/strong&gt; @badboy999654&lt;br&gt;New model trained on Ascends. https://huggingface.co/XingChen-AGI/Xing4.1-Flash&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/034b0ec70603f7d3.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;
 &lt;p&gt;&lt;a href="https://x.com/teortaxesTex/status/2138545765563666923"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>[X] Baye: 大家好，DAMA 的 Android 版正在 Google Play 进行封闭测试，感兴趣的朋友可以填写这个表单参加，目…</title>
+      <link>https://x.com/waylybaye/status/2138542616161730582</link>
+      <guid isPermaLink="false">x-2138542616161730582</guid>
+      <author>Baye (X)</author>
+      <category>X</category>
+      <pubDate>Thu, 31 Dec 2026 07:47:46 +0000</pubDate>
+      <description>&lt;p&gt;大家好，DAMA 的 Android 版正在 Google Play 进行封闭测试，感兴趣的朋友可以填写这个表单参加，目前处在早期版本，可能会有 bug，希望能多反馈产品问题。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/waylybaye/status/2138542616161730582"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;大家好，DAMA 的 Android 版正在 Google Play 进行封闭测试，感兴趣的朋友可以填写这个表单参加，目前处在早期版本，可能会有 bug，希望能多反馈产品问题。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/waylybaye/status/2138542616161730582"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>[X] 郭宇 guoyu.eth: 疯狂！抛弃了一切专业打版工具，直接使用线束从零开始编织一件衣服。不仅是表层软件完蛋了，连专业级别的仿真软件都完蛋了，下一…</title>
@@ -1604,6 +1778,22 @@
 &lt;p&gt;&lt;a href="https://x.com/teortaxesTex/status/2138393953263133058"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
+      <title>[X] tphuang: 据说，我们是有史以来最富裕的经济体，但全球70%的血浆出口（价值58亿美元）来自美国公民的身体。现在，我们还成了全球主要…</title>
+      <link>https://x.com/tphuang/status/2138375765645213714</link>
+      <guid isPermaLink="false">x-2138375765645213714</guid>
+      <author>tphuang (X)</author>
+      <category>X</category>
+      <pubDate>Wed, 30 Dec 2026 20:44:46 +0000</pubDate>
+      <description>&lt;p&gt;上海2030年的主要经济目标：&lt;br&gt;智能算力达到500 EFLOPS FP-16&lt;br&gt;实现6G商用&lt;br&gt;太空中拥有超过3000颗卫星的星座，传输能力达150+ Tbps&lt;br&gt;400G/800G光网络连接AIDC&lt;br&gt;支持100亿参数大语言模型训练&lt;br&gt;L4级自治电信网络&lt;/p&gt;
+&lt;p style="color:#666;font-size:0.92em;"&gt;据说，我们是有史以来最富裕的经济体，但全球70%的血浆出口（价值58亿美元）来自美国公民的身体。现在，我们还成了全球主要的器官来源地？&lt;br&gt;&lt;br&gt;+ 我们靠在全球市场上以最低的平均售价出售来“赢”。这就是中国和欧洲从美国人那里购买这么多血液的原因吗？&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/d3ebafa2e04e4f1e.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/tphuang/status/2138375765645213714"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;上海2030年的主要经济目标：&lt;br&gt;智能算力达到500 EFLOPS FP-16&lt;br&gt;实现6G商用&lt;br&gt;太空中拥有超过3000颗卫星的星座，传输能力达150+ Tbps&lt;br&gt;400G/800G光网络连接AIDC&lt;br&gt;支持100亿参数大语言模型训练&lt;br&gt;L4级自治电信网络&lt;/p&gt;
+&lt;p style="color:#666;font-size:0.92em;"&gt;据说，我们是有史以来最富裕的经济体，但全球70%的血浆出口（价值58亿美元）来自美国公民的身体。现在，我们还成了全球主要的器官来源地？&lt;br&gt;&lt;br&gt;+ 我们靠在全球市场上以最低的平均售价出售来“赢”。这就是中国和欧洲从美国人那里购买这么多血液的原因吗？&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/d3ebafa2e04e4f1e.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/tphuang/status/2138375765645213714"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>[微博] 评述员詹俊: 英超超话利物浦超话你们今晚同时看几场？2026年的最后一个比赛日，我和张指在@咪咕视频 等候各位。维拉VS利物浦，一个生…</title>
       <link>https://weibo.com/1664207987/RypX89oqR</link>
       <guid isPermaLink="false">weibo-RypX89oqR</guid>
@@ -1752,6 +1942,22 @@
 &lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/9f1c39aeabb172e2.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
 &lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/bac950e9f64fcf45.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://weibo.com/1918541453/RyopMwoA3"&gt;查看微博原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>[X] tphuang: 国轩高科已与零跑汽车签署合同，未来3年将向其供应100 GWh汽车电池。过去6年，国轩高科已向零跑交付了超过50 GWh…</title>
+      <link>https://x.com/tphuang/status/2138297840363278658</link>
+      <guid isPermaLink="false">x-2138297840363278658</guid>
+      <author>tphuang (X)</author>
+      <category>X</category>
+      <pubDate>Wed, 30 Dec 2026 15:35:07 +0000</pubDate>
+      <description>&lt;p&gt;比亚迪在挪威12月前28天的交付量已达1944辆，目前在当地市场的份额升至6.2%。它刚刚在当地推出了搭载115千瓦时刀片电池的Atto 8/唐L。比亚迪计划到2027年在北欧建成700座闪充站（其中挪威100座），以推动其量产应用。&lt;/p&gt;
+&lt;p style="color:#666;font-size:0.92em;"&gt;国轩高科已与零跑汽车签署合同，未来3年将向其供应100 GWh汽车电池。过去6年，国轩高科已向零跑交付了超过50 GWh的电池。&lt;br&gt;&lt;br&gt;这是国轩高科与一家正在崛起的汽车制造商达成的一笔大订单&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/285c8321becdcff1.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/tphuang/status/2138297840363278658"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;比亚迪在挪威12月前28天的交付量已达1944辆，目前在当地市场的份额升至6.2%。它刚刚在当地推出了搭载115千瓦时刀片电池的Atto 8/唐L。比亚迪计划到2027年在北欧建成700座闪充站（其中挪威100座），以推动其量产应用。&lt;/p&gt;
+&lt;p style="color:#666;font-size:0.92em;"&gt;国轩高科已与零跑汽车签署合同，未来3年将向其供应100 GWh汽车电池。过去6年，国轩高科已向零跑交付了超过50 GWh的电池。&lt;br&gt;&lt;br&gt;这是国轩高科与一家正在崛起的汽车制造商达成的一笔大订单&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/285c8321becdcff1.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/tphuang/status/2138297840363278658"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>[微博] 小白哥乌拉诺斯: blitzway CARBOTIX 系列再次推出 VOLTRON 百兽王，高18cm 标准7寸 复古兼具美型的宇宙保护神…</title>
@@ -1986,6 +2192,44 @@
 &lt;p&gt;&lt;a href="https://weibo.com/1645776681/Ryn6qFyqw"&gt;查看微博原帖 →&lt;/a&gt;&lt;/p&gt;</description>
       <content:encoded>&lt;p&gt;说难听点儿, 对于半导体产业, 不少人讲的逻辑其实就是龟兔赛跑而已.  高盛拆解未来五年芯片产业: 摩尔定律逼近极限, 台积电的护城河反而更深了 网页链接 ​​​&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://weibo.com/1645776681/Ryn6qFyqw"&gt;查看微博原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>[X] tomosaki: 2026📸</title>
+      <link>https://x.com/photono_gen/status/2138229340647403592</link>
+      <guid isPermaLink="false">x-2138229340647403592</guid>
+      <author>tomosaki (X)</author>
+      <category>X</category>
+      <pubDate>Wed, 30 Dec 2026 11:02:55 +0000</pubDate>
+      <description>&lt;p&gt;2026📸&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/0d58511c5bfe262e.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/9085fbc2d5d62f82.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/7ecd1684d4f1ba3a.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/1828a5044ff76a8f.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/b2848dde98b28cf7.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/c09ae782e8532e14.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/df8664397bc27396.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/photono_gen/status/2138229340647403592"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;2026📸&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/0d58511c5bfe262e.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/9085fbc2d5d62f82.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/7ecd1684d4f1ba3a.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/1828a5044ff76a8f.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/b2848dde98b28cf7.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/c09ae782e8532e14.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/df8664397bc27396.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/photono_gen/status/2138229340647403592"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>[X] Baye: 国内的反诈也太敏感了，为了测试熊猫吃短信的新版本，用另一个京东买的手机卡给手机发了大概五六条广告短信（就是普通的电商广告…</title>
+      <link>https://x.com/waylybaye/status/2138218856946815352</link>
+      <guid isPermaLink="false">x-2138218856946815352</guid>
+      <author>Baye (X)</author>
+      <category>X</category>
+      <pubDate>Wed, 30 Dec 2026 10:21:16 +0000</pubDate>
+      <description>&lt;p&gt;国内的反诈也太敏感了，为了测试熊猫吃短信的新版本，用另一个京东买的手机卡给手机发了大概五六条广告短信（就是普通的电商广告，不是金融之类的），然后立刻被锁了，号码停机，让我拿身份证去重庆做二次实名。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/waylybaye/status/2138218856946815352"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;国内的反诈也太敏感了，为了测试熊猫吃短信的新版本，用另一个京东买的手机卡给手机发了大概五六条广告短信（就是普通的电商广告，不是金融之类的），然后立刻被锁了，号码停机，让我拿身份证去重庆做二次实名。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/waylybaye/status/2138218856946815352"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>[微博] Ettu_Brute: diss秦皇汉武唐宗宋祖和成吉思汗这位，是真有diss的本钱//@李鲆:老辛只能想象“金戈铁马，气吞万里如虎”，写“百万…</title>
@@ -3248,6 +3492,28 @@
 &lt;p&gt;&lt;a href="https://www.instagram.com/p/Dhh8j9lPP3B/"&gt;查看Instagram原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
+      <title>[X] tomosaki: あの日の夕暮れを見返して、暖をとる</title>
+      <link>https://x.com/photono_gen/status/2137866127758049460</link>
+      <guid isPermaLink="false">x-2137866127758049460</guid>
+      <author>tomosaki (X)</author>
+      <category>X</category>
+      <pubDate>Tue, 29 Dec 2026 10:59:39 +0000</pubDate>
+      <description>&lt;p&gt;回看那天的黄昏，取暖&lt;/p&gt;
+&lt;p style="color:#666;font-size:0.92em;"&gt;あの日の夕暮れを見返して、暖をとる&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/e1c7eaee88a282cf.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/af8d9fb54253cdcd.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/9c1995de8837911b.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/552b4114ed359aaf.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/photono_gen/status/2137866127758049460"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;回看那天的黄昏，取暖&lt;/p&gt;
+&lt;p style="color:#666;font-size:0.92em;"&gt;あの日の夕暮れを見返して、暖をとる&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/e1c7eaee88a282cf.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/af8d9fb54253cdcd.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/9c1995de8837911b.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/552b4114ed359aaf.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/photono_gen/status/2137866127758049460"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>[微博] 梁斌penny: 有网友问，怎么能让AI员工跑一夜？不是一般提示词最多10分钟就跑完了嘛？</title>
       <link>https://weibo.com/1497035431/RycUYmPQU</link>
       <guid isPermaLink="false">weibo-RycUYmPQU</guid>
@@ -3536,6 +3802,20 @@
       <content:encoded>&lt;p&gt;这个好好啊，直接在家里，不需要依赖嘉立创，就可以做所有电子产品了&lt;/p&gt;
 &lt;blockquote style="border-left:3px solid #ccc;padding-left:10px;color:#555;"&gt;&lt;strong&gt;IterxAI&lt;/strong&gt; @IterxAI&lt;br&gt;你的设计值得从屏幕走向现实。&lt;br&gt;&lt;br&gt;认识一下 Iterx A1，我们的桌面 PCB 打印机。&lt;br&gt;&lt;br&gt;现已开放预订。&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/54ae76ac21903277.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/d97dc69867c0ec46.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;
 &lt;p&gt;&lt;a href="https://x.com/turingou/status/2137805327924187413"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>[X] Baye: OpenAI 说 App 里可以开发 iOS 应用了，我还以为 Codex Cloud 终于支持 mac runner …</title>
+      <link>https://x.com/waylybaye/status/2137798518010241491</link>
+      <guid isPermaLink="false">x-2137798518010241491</guid>
+      <author>Baye (X)</author>
+      <category>X</category>
+      <pubDate>Tue, 29 Dec 2026 06:30:59 +0000</pubDate>
+      <description>&lt;p&gt;OpenAI 说 App 里可以开发 iOS 应用了，我还以为 Codex Cloud 终于支持 mac runner 了！原来是把 SwiftUI 在 x86 平台编译成 wasm 来预览，白高兴了。&lt;/p&gt;
+&lt;blockquote style="border-left:3px solid #ccc;padding-left:10px;color:#555;"&gt;&lt;strong&gt;OpenAI Developers&lt;/strong&gt; @OpenAIDevs&lt;br&gt;You can now build and preview iPhone apps from your iPhone 📱&lt;br&gt;&lt;br&gt;On desktop or mobile, describe the iOS app you want to build in Codex Cloud, interact with a live preview right alongside your chat, and iterate as you go.&lt;br&gt;&lt;br&gt;No Xcode setup required.&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/a52fbecdaa9ed42c.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://x.com/waylybaye/status/2137798518010241491"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;OpenAI 说 App 里可以开发 iOS 应用了，我还以为 Codex Cloud 终于支持 mac runner 了！原来是把 SwiftUI 在 x86 平台编译成 wasm 来预览，白高兴了。&lt;/p&gt;
+&lt;blockquote style="border-left:3px solid #ccc;padding-left:10px;color:#555;"&gt;&lt;strong&gt;OpenAI Developers&lt;/strong&gt; @OpenAIDevs&lt;br&gt;You can now build and preview iPhone apps from your iPhone 📱&lt;br&gt;&lt;br&gt;On desktop or mobile, describe the iOS app you want to build in Codex Cloud, interact with a live preview right alongside your chat, and iterate as you go.&lt;br&gt;&lt;br&gt;No Xcode setup required.&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/a52fbecdaa9ed42c.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://x.com/waylybaye/status/2137798518010241491"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>[X] 郭宇 guoyu.eth: Codex 终于开始发力它的云端环境了吗</title>
@@ -3882,6 +4162,18 @@
 &lt;p&gt;&lt;a href="https://www.instagram.com/p/DhfnUT_AMb_/"&gt;查看Instagram原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
+      <title>[X] Baye: 大家的 Mac 开发机如果内存不够用，可以让 AI 帮你精简下 iOS 模拟器。模拟器自带一百多个系统进程，禁用壁纸、小…</title>
+      <link>https://x.com/waylybaye/status/2137524715971661926</link>
+      <guid isPermaLink="false">x-2137524715971661926</guid>
+      <author>Baye (X)</author>
+      <category>X</category>
+      <pubDate>Mon, 28 Dec 2026 12:23:00 +0000</pubDate>
+      <description>&lt;p&gt;大家的 Mac 开发机如果内存不够用，可以让 AI 帮你精简下 iOS 模拟器。模拟器自带一百多个系统进程，禁用壁纸、小组件、实时活动等功能后，模拟器的进程会从 170 个下降到几十个，内存占用会从 2G+ 下降到 600M 左右。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/waylybaye/status/2137524715971661926"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;大家的 Mac 开发机如果内存不够用，可以让 AI 帮你精简下 iOS 模拟器。模拟器自带一百多个系统进程，禁用壁纸、小组件、实时活动等功能后，模拟器的进程会从 170 个下降到几十个，内存占用会从 2G+ 下降到 600M 左右。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/waylybaye/status/2137524715971661926"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>[Instagram] HAMADA Hideaki / 濱田英明: HAMADA Hideaki / 濱田英明 on Instagram: "@hsgwhks, 2026 #長谷川白紙"</title>
       <link>https://www.instagram.com/p/DhfcTClE4Pn/</link>
       <guid isPermaLink="false">ig-DhfcTClE4Pn</guid>
@@ -3940,6 +4232,32 @@
 &lt;p&gt;&lt;a href="https://weibo.com/1733900197/Ry3yVythf"&gt;查看微博原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
+      <title>[X] Baye: AI 给我写的申诉信，大意是：我是 XX 的开发者，这是我们的 App Store 开发商页面，以前没有精力做 Andr…</title>
+      <link>https://x.com/waylybaye/status/2137464777622597870</link>
+      <guid isPermaLink="false">x-2137464777622597870</guid>
+      <author>Baye (X)</author>
+      <category>X</category>
+      <pubDate>Mon, 28 Dec 2026 08:24:49 +0000</pubDate>
+      <description>&lt;p&gt;AI 给我写的申诉信，大意是：我是 XX 的开发者，这是我们的 App Store 开发商页面，以前没有精力做 Android 版本，现在想把 App 发布到 Play。大概第二天账号就能用了。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/waylybaye/status/2137464777622597870"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;AI 给我写的申诉信，大意是：我是 XX 的开发者，这是我们的 App Store 开发商页面，以前没有精力做 Android 版本，现在想把 App 发布到 Play。大概第二天账号就能用了。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/waylybaye/status/2137464777622597870"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>[X] Baye: 让 GPT 6.3 Astra 从头给我的游戏建模和做动画，开持久模式，工作了 12 小时，一下用了 Pro 20x 3…</title>
+      <link>https://x.com/waylybaye/status/2137461733740679479</link>
+      <guid isPermaLink="false">x-2137461733740679479</guid>
+      <author>Baye (X)</author>
+      <category>X</category>
+      <pubDate>Mon, 28 Dec 2026 08:12:44 +0000</pubDate>
+      <description>&lt;p&gt;让 GPT 6.3 Astra 从头给我的游戏建模和做动画，开持久模式，工作了 12 小时，一下用了 Pro 20x 30% 的周限额。比 6 Astra 好多了，但还是没法直接用啊。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/13f141fb6dda8f2f.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/waylybaye/status/2137461733740679479"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;让 GPT 6.3 Astra 从头给我的游戏建模和做动画，开持久模式，工作了 12 小时，一下用了 Pro 20x 30% 的周限额。比 6 Astra 好多了，但还是没法直接用啊。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/13f141fb6dda8f2f.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/waylybaye/status/2137461733740679479"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>[微博] 宝玉xp: 《对话 Sierra CEO Bret Taylor：AI 时代的竞争与取胜之道》 </title>
       <link>https://weibo.com/1727858283/Ry2AWhw0V</link>
       <guid isPermaLink="false">weibo-Ry2AWhw0V</guid>
@@ -3952,6 +4270,18 @@
       <content:encoded>&lt;p&gt;《对话 Sierra CEO Bret Taylor：AI 时代的竞争与取胜之道》 &lt;br&gt;&lt;br&gt;这是播客主理人 David Senra 与 Sierra 联合创始人兼 CEO、OpenAI 董事会主席 Bret Taylor 的一次深度对谈。Bret 曾联合创办 FriendFeed 和 Quip，也担任过 Facebook CTO 与 Salesforce 联席 CEO。整场 69 分钟的对话围绕一个核心问题展开：当代码和软件功能不再稀缺，企业和创业者凭什么在 AI 时代竞争并赢下来。&lt;br&gt;&lt;br&gt;在商业布局上，Bret 认为 AI 智能体正在取代官网成为企业的“数字前门”。面对 Dot、Muse、Instinct 等个人助手的兴起，企业若只靠聚合平台触达用户，利润会被中间层压薄，只有像达美航空、美联航或耐克那样凭体验保住直连关系，才能守住高利润客户。Sierra 的做法是效仿亚马逊从卖书起步，先用语音 AI 数字化百年电话网、切入客服，再一路扩展到订阅挽留、销售初筛和数十亿美元的房贷发放，甚至出现了医院与险企两个 AI 在电话里用英语谈理赔的案例。&lt;br&gt;&lt;br&gt;在组织与个人成长上，Bret 结合 29 岁出任 Facebook CTO 碰壁后收到桑德伯格坦率批评的亲身经历，提出技术人必须放下旧身份才能跨过瓶颈。当公司做大，内部体积的膨胀速度远超客户接触面（联合创始人 Clay Bavor 的“球体隐喻”），高管必须通过高频直面客户和制度化容忍异议来刺穿内部回音室。同时，他引用经济学家泰勒·考恩的花店案例与 Databricks CEO Ali Ghodsi 的晚宴反驳，强调社会扩散受限于现实流程与组织惯性，不会一夜剧变。&lt;br&gt;&lt;br&gt;谈到创业底色，Bret 反感硅谷迷信“增长黑客”和为了唱反调而唱反调的风气。软件功能堆积的旧壁垒已经失效，竞争最终回到品牌与信任的长期复利。他把“竞争强度”明确写进 Sierra 五大价值观，希望这第三次创业能成为自己最后一家、也是活得比创始人更久的公司。 对话 Sierra CEO Bret Taylor：AI 时代的竞争与取胜之道（精编文稿）&lt;/p&gt;
 &lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/ffedb996a58d7068.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://weibo.com/1727858283/Ry2AWhw0V"&gt;查看微博原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>[X] Baye: 本以为已经把编译优化到极致了，再提高只能买 M5 Ultra 了，看了下 Ultra 价格还是得继续优化。通过精简模拟器…</title>
+      <link>https://x.com/waylybaye/status/2137452389171098053</link>
+      <guid isPermaLink="false">x-2137452389171098053</guid>
+      <author>Baye (X)</author>
+      <category>X</category>
+      <pubDate>Mon, 28 Dec 2026 07:35:36 +0000</pubDate>
+      <description>&lt;p&gt;本以为已经把编译优化到极致了，再提高只能买 M5 Ultra 了，看了下 Ultra 价格还是得继续优化。通过精简模拟器以及优化各种小细节，把编译、测试的墙钟优化到了 20s~30s 左右。发现有了质变，多个 Agent 几乎可以完全错开了。立省几万块。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/waylybaye/status/2137452389171098053"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;本以为已经把编译优化到极致了，再提高只能买 M5 Ultra 了，看了下 Ultra 价格还是得继续优化。通过精简模拟器以及优化各种小细节，把编译、测试的墙钟优化到了 20s~30s 左右。发现有了质变，多个 Agent 几乎可以完全错开了。立省几万块。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/waylybaye/status/2137452389171098053"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>[微博] 宝玉xp: 查看Markdown解析</title>
@@ -3972,6 +4302,18 @@
 &lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/4ad82d4ec7b62a59.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
 &lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/fed118ec15a4b657.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://weibo.com/1727858283/Ry22GiOco"&gt;查看微博原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>[X] Baye: 太好了，我的 Google Play 开发者账号申诉回来了，准备发布 Android 产品了。</title>
+      <link>https://x.com/waylybaye/status/2137431577424736635</link>
+      <guid isPermaLink="false">x-2137431577424736635</guid>
+      <author>Baye (X)</author>
+      <category>X</category>
+      <pubDate>Mon, 28 Dec 2026 06:12:54 +0000</pubDate>
+      <description>&lt;p&gt;太好了，我的 Google Play 开发者账号申诉回来了，准备发布 Android 产品了。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/waylybaye/status/2137431577424736635"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;太好了，我的 Google Play 开发者账号申诉回来了，准备发布 Android 产品了。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/waylybaye/status/2137431577424736635"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>[X] 郭宇 guoyu.eth: 一旦人们意识到投资初创公司就是投资超级个体，基础教育会如何发生变化呢？如同黑格尔在美学中写到，如果我们不去科学地论证艺术…</title>
@@ -3998,6 +4340,20 @@
       <content:encoded>&lt;p&gt;现在我的数字人手部和眼睛都做得很好。感觉只要在互联网上留下足够多的信息，任何人都可以被高清数字修复&lt;/p&gt;
 &lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/d8b0ae9b9395e410.jpg" alt="视频封面" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://x.com/turingou/status/2137423843669299414"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>[X] tomosaki: 福井の高校で撮影した写真集が2月19日に発売予定です🙈</title>
+      <link>https://x.com/photono_gen/status/2137423357746495619</link>
+      <guid isPermaLink="false">x-2137423357746495619</guid>
+      <author>tomosaki (X)</author>
+      <category>X</category>
+      <pubDate>Mon, 28 Dec 2026 05:40:14 +0000</pubDate>
+      <description>&lt;p&gt;在福井的高中拍摄的写真集预定于2月19日发售🙈&lt;/p&gt;
+&lt;p style="color:#666;font-size:0.92em;"&gt;福井の高校で撮影した写真集が2月19日に発売予定です🙈&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/photono_gen/status/2137423357746495619"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;在福井的高中拍摄的写真集预定于2月19日发售🙈&lt;/p&gt;
+&lt;p style="color:#666;font-size:0.92em;"&gt;福井の高校で撮影した写真集が2月19日に発売予定です🙈&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/photono_gen/status/2137423357746495619"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>[小红书] 兴奋过头111: 采访100个大学生 | 脱下长衫02</title>
@@ -4258,6 +4614,22 @@
 &lt;p&gt;&lt;a href="https://weibo.com/1687198333/RxVDx5wjo"&gt;查看微博原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
+      <title>[X] tomosaki: 別カットもあるんですけど全力坂みたいになったのでやめました</title>
+      <link>https://x.com/photono_gen/status/2137172438014394873</link>
+      <guid isPermaLink="false">x-2137172438014394873</guid>
+      <author>tomosaki (X)</author>
+      <category>X</category>
+      <pubDate>Sun, 27 Dec 2026 13:03:10 +0000</pubDate>
+      <description>&lt;p&gt;还有其他没剪掉的片段，但拍起来有点像《全力坂》，所以就没放进去。&lt;/p&gt;
+&lt;p style="color:#666;font-size:0.92em;"&gt;別カットもあるんですけど全力坂みたいになったのでやめました&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/a15937838144ba94.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/photono_gen/status/2137172438014394873"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;还有其他没剪掉的片段，但拍起来有点像《全力坂》，所以就没放进去。&lt;/p&gt;
+&lt;p style="color:#666;font-size:0.92em;"&gt;別カットもあるんですけど全力坂みたいになったのでやめました&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/a15937838144ba94.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/photono_gen/status/2137172438014394873"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>[Instagram] Kojima Fumihiro: 最近明らかにカメラの調子が悪くなっていて、どうしたものかと悩み中です。</title>
       <link>https://www.instagram.com/p/DhcqNvAmJuk/</link>
       <guid isPermaLink="false">ig-DhcqNvAmJuk</guid>
@@ -4296,6 +4668,28 @@
       <content:encoded>&lt;p&gt;回复@七又-四分之一:好问题，需要平衡，比如说不要一开始就加很多测试，不要一开始就复杂的文档，先跑起来更重要。很多时候可以遇到问题了再去前置//@七又-四分之一:那前置越来越多，会不会导致干活的时候启动起来很慢呢&lt;/p&gt;
 &lt;blockquote style="border-left:3px solid #ccc;padding-left:10px;color:#555;"&gt;&lt;strong&gt;宝玉xp&lt;/strong&gt; &lt;br&gt;可能最近很多人都看到了“shift left”这个词，最早是 Lauren 在推文里面写的：&lt;br&gt;“每当你发现自己在纠正智能体时，就告诉它把检查‘前置’（shift left）。”&lt;br&gt;&lt;br&gt;我在这里把“shift left”这个词翻译为“前置”，而从字面意思上来说，“shift left”是“左移”的意思，如果脱离一些背景信息是不太好理解这个词是什么意思的。&lt;br&gt;&lt;br&gt;熟悉软件工程的朋友都知道软件开发生命周期，从左到右排的话：需求 → 设计 → 编码 → 测试与审查 → 上线。&lt;br&gt;&lt;br&gt;越往左越早，越往右越晚。&lt;br&gt;&lt;br&gt;以前常见的做法，是前面几步先做完，快要上线了，才集中检查一次。往左移，就是把检查分到前面的每一步里去（图 1）。&lt;br&gt;&lt;br&gt;这个说法一般认为出自 Larry Smith 在 2001 年 9 月发表在老牌技术杂志 Dr. Dobb&amp;#x27;s Journal的一篇文章《Shift-Left Testing》。那时候很多公司都是程序员先写，写完一批，再交给专门的测试人员去查。&lt;br&gt;&lt;br&gt;他建议让测试人员从第一天就参加进来，尽早发现错误。而且每发现一个错误，就补上一项自动测试，以后让电脑去查，不用再靠人盯着。&lt;br&gt;&lt;br&gt;原因很好理解，越早发现问题，解决成本越低。这也是为什么在开发之前有原型开发、要写需求文档、系统设计文档、测试用例文档等等，都是为了尽早发现问题，避免代码都写完了才发现问题，那时候纠错成本就很高了。&lt;br&gt;&lt;br&gt;虽然说现在 AI 让生成代码的成本大幅下降，但 shift left或者说前置检查还是很有价值，不仅能节约时间还能节约 Token。&lt;br&gt;&lt;br&gt;有点像成语“南辕北辙”，马车越快，但如果方向错了，错的越远。&lt;br&gt;&lt;br&gt;问题是，怎么 shift left 呢？&lt;br&gt;&lt;br&gt;Addy Osmani 的推文就写的很好，他举的是写程序的例子。&lt;br&gt;&lt;br&gt;你让 Agent 给系统加一个新接口，它忘了检查权限，这是很严重的问题，可能会泄露机密的信息。&lt;br&gt;&lt;br&gt;这个问题解决起来不难，但怎么预防它下次再犯类似的错误呢？&lt;br&gt;&lt;br&gt;可以在 AGENTS.md 里面加一个规则，说新接口必须要 加权限检查，大部分时候是可行的，但还是可能会遗漏，更好的做法就是让它 shift left，写一个自动化测试，对每个接口都测试有没有加上权限检查，这样就不担心遗漏了。&lt;br&gt;&lt;br&gt;这里有个通用的提示词：&lt;br&gt;&amp;gt; 把这个错误改好。再想一想，加一道什么样的检查，就能在我看到之前发现它？把这道检查加上，然后临时去掉你刚才改的地方，让我看到它真的会报错，看完再恢复。&lt;br&gt;&lt;br&gt;这段提示词是照着 Addy 的模板改写的，里面有三个要求，各有各的用处：&lt;br&gt;1. 改好错误　解决的是当前这一次的错误。&lt;br&gt;2. 加一道检查　解决的是以后的每一次。&lt;br&gt;3. 看它报一次错　确认这道检查真的管用。&lt;br&gt;&lt;br&gt;第三个要求很容易漏掉。就好比家里装了烟雾报警器，你得按一下测试键，听到它响了，才可以确认真的没问题。一道检查要是从来没有报过错，你就分不清是真的没有问题，还是它根本没在查。&lt;br&gt;&lt;br&gt;自动测试只是一种手段，还可以有其他手段：&lt;br&gt;&lt;br&gt;- 先做技术方案：在写代码之前，让 agent 先写一个技术方案，你自己或者配合其他 agent 审查一下方案上的问题&lt;br&gt;&lt;br&gt;- 加上 lint 规则：在写代码的时候，让 lint 规则可以提前发现代码中的问题&lt;br&gt;&lt;br&gt;- 自动化测试：写完之后不仅是你修改过的模块，整体都跑一遍自动化测试，确保不会影响其他模块；不只是代码可以跑自动化测试，现在 agent 自带的 browser Use、Computer Use 都可以跑自动化测试&lt;br&gt;&lt;br&gt;- 人自己看：自动化测试不代表能覆盖所有使用场景，有时候还是少不了人自己亲手测试一遍&lt;br&gt;&lt;br&gt;上面这些手段，也正好是从左到右，越早发现问题，解决问题成本就越低。&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/8383f09c1a826cf7.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/3cd9ab83ee1b7f0e.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/828036e1860e5881.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/9d60593282a41462.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/5569b37fe8504348.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;&lt;/blockquote&gt;
 &lt;p&gt;&lt;a href="https://weibo.com/1727858283/RxTQcww9K"&gt;查看微博原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>[X] tomosaki: あの日の夕暮れを見返して、暖をとる</title>
+      <link>https://x.com/photono_gen/status/2137115295609401694</link>
+      <guid isPermaLink="false">x-2137115295609401694</guid>
+      <author>tomosaki (X)</author>
+      <category>X</category>
+      <pubDate>Sun, 27 Dec 2026 09:16:06 +0000</pubDate>
+      <description>&lt;p&gt;早上醒来发现是绝景，于是一路狂飙。&lt;/p&gt;
+&lt;p style="color:#666;font-size:0.92em;"&gt;あの日の夕暮れを見返して、暖をとる&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/e1c7eaee88a282cf.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/af8d9fb54253cdcd.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/9c1995de8837911b.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/552b4114ed359aaf.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/photono_gen/status/2137115295609401694"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;早上醒来发现是绝景，于是一路狂飙。&lt;/p&gt;
+&lt;p style="color:#666;font-size:0.92em;"&gt;あの日の夕暮れを見返して、暖をとる&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/e1c7eaee88a282cf.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/af8d9fb54253cdcd.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/9c1995de8837911b.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/552b4114ed359aaf.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/photono_gen/status/2137115295609401694"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>[微博] 评述员詹俊: 曼联历史上冬窗最强引援当属维蒂奇。2006年冬窗俱乐部花了700万镑把这位塞尔维亚中卫从莫斯科斯巴达克队带到老特拉福德，…</title>
@@ -4606,6 +5000,38 @@
       <content:encoded>&lt;p&gt;可以说封建男权那套入脑入心了//@_hiahiahia_:Big Boy’s Wives🤮 查看图片&lt;/p&gt;
 &lt;blockquote style="border-left:3px solid #ccc;padding-left:10px;color:#555;"&gt;&lt;strong&gt;Ericaliga&lt;/strong&gt; &lt;br&gt;不知道有没有人看到清远长隆一头非洲草原雌象被同园区雄象攻击离世的新闻，热度非常低，动物园事后回应是“自然斗争”，不了了之。整个事情非常令人痛心、恶心！&lt;br&gt;&lt;br&gt;根据能查到的事件信息，这头非洲草原雌象（原名Guga）当时被两头刚成年的发情期雄象争夺，Guga不接受和其中一头雄象交配，该雄象随机对她发起攻击，用象牙刺伤她的胸腔、内脏和腿部。事后Guga进行了两个月的医疗救治，最终伤势过重不治身亡（根据报道判断Guga去世于10月前后）。这期间园区都没有主动通报，直到12月15日有市民拨打热线追问什么时候能看到Guga，12月23日清远林业局清城分局才回应证实Guga的死讯，将其定性为“因自然争斗行为遭同群雄性攻击”，同时表示已要求动物园整改，督促进一步优化动物分群方案、完善环境丰容管理。但清远长隆始终未正面回复，仅回应“以林业局回复为准”。&lt;br&gt;&lt;br&gt;不熟悉大象自然习性或不了解清远长隆这群非洲草原象来源历史的人可能会被这个“自然斗争”的回应给误导，以为这是一场自然界正常的弱肉强食优胜劣汰的现实演绎，但如果稍微熟悉大象的动物社会结构，就会知道这完全不是自然斗争事故，这是完全可以预防的人为事故。&lt;br&gt;&lt;br&gt;首先，非洲草原象是由年长雌象带领的多代母系家庭氏族，雄象在12-15岁接近性成熟时会主动离开或被逐出原生家庭象群，转向独居生活或组成雄象群，只在求偶时短暂靠近雌象群。所以，非洲草原象的自然社群结构就是：成年雌象和成年雄象本身就不应该被圈养在一起！尤其是在雄象发情期，这是极其危险的。&lt;br&gt;&lt;br&gt;非洲雄象通常在15岁开始睾酮水平飙升，进入发情狂暴期，这期间的雄象极具攻击性，不仅为了争夺可交配的雌象而攻击其它竞争的雄象，还会对拒绝和它交配的雌象下死手。所以，国际主流动物协会都有明确指出过，机构必须为成年雄象配置可物理隔离的独立雄象区。&lt;br&gt;&lt;br&gt;清远长隆的这一批非洲草原象是2015年从津巴布韦引进的，引进的时候都是4-7岁的幼象，在象群成年前，雌雄属性的行为分别还不明显。但今年，其中雄象达到15-18岁，正好是首次进入发情期的年龄。但凡园区对非洲草原象的社群结构或繁衍习性有足够了解或真的在意象群的“保护”，都应该能提前为这批雄象的发情期行为做好准备，退一万步讲，至少也为雌象准备好应急隔离空间吧！&lt;br&gt;&lt;br&gt;再退一万步，就算园区无法预测雄象的发情年龄，但雄象进入发情期又不是没有预兆的。雄象进入发情期初期的颞腺分泌物、滴尿规律、激素水平变化，这些都是专业团队可以提前观察到的啊。&lt;br&gt;&lt;br&gt;发情期雄象为了争夺交配权会攻击拒绝自己的雌象，这个行为的确是非洲草原象的自然行为规律。但是，在自然里，首先雌象不会靠近雄象群，母系氏族的母象家族群不会和成年雄象生活在一起，雌象如果遇到危险会有妈妈、祖母、姨妈、姐妹帮助和保护，也会有广阔的空间逃跑。但在被迫和发情期雄象生活在一起的园区里，被攻击都没法逃离躲避。&lt;br&gt;&lt;br&gt;而且，去世的Guga才16岁，她11岁第一次受孕，孕期近22个月后，13岁的时候就已经生产过一头幼象，孩子到年底满四岁。她也曾是同批非洲草原母象群的首领。&lt;br&gt;&lt;br&gt;我一直使用Guga这个名字，因为这是她从津巴布韦引进时的原名，而不是园区给她的名字“顾家”。即使是音译，有那么多字可以选，偏偏选择了如此体现人类刻板家庭伦理的两个字。&lt;br&gt;&lt;br&gt;事实上，整个园区对这批非洲草原象的形象叙事都恶心的不行。&lt;br&gt;&lt;br&gt;非洲象在自然界是极其典型的母系社会，整个种群的安全、养育、迁徙全依靠母象家族，雄象成年交配完就得离开，既不参与养育，又不属于家族社群。&lt;br&gt;&lt;br&gt;可是在清远长隆的非洲象介绍里，所有新生小象的辈分和血脉全是按“父亲”血缘来排的，母象“神八”生的孩子叫“十一”，因为在父亲“碧波”血脉下排行第十一。母象“莉莉”生的孩子叫“十二”，因为是“碧波”的第十二个孩子还在宣传中将这个象群称为“非洲象碧波的王朝”，把其它母象称为碧波的后宫。&lt;br&gt;&lt;br&gt;把一个纯粹的母系物种强行写成一头公象开枝散叶、按父系排辈的宗族故事，把真正的王，母系首领叫做“顾家”，最后又在违背物种习性的雌雄混养围栏里，让这头母象因为拒绝发情公象而被顶穿内脏致死。&lt;br&gt;&lt;br&gt;你人类老登的繁殖焦虑真是恶心至极。&lt;/blockquote&gt;
 &lt;p&gt;&lt;a href="https://weibo.com/1733900197/RxL1y9Dkn"&gt;查看微博原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>[X] tomosaki: 喜欢夏天的理由，大概有八成，</title>
+      <link>https://x.com/photono_gen/status/2136778139699405164</link>
+      <guid isPermaLink="false">x-2136778139699405164</guid>
+      <author>tomosaki (X)</author>
+      <category>X</category>
+      <pubDate>Sat, 26 Dec 2026 10:56:22 +0000</pubDate>
+      <description>&lt;p&gt;有些下雪的日子，&lt;br&gt;会让人不禁想说：“请不要融化。”&lt;/p&gt;
+&lt;p style="color:#666;font-size:0.92em;"&gt;喜欢夏天的理由，大概有八成，&lt;br&gt;都在黄昏里。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/9f54865fc78d6ee8.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/739685807c239687.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/90af01f846d2b74b.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/3b190a1e54bb9b9b.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/2b5b21896dcc1457.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/90be6a3db7ce3c0b.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/113229caaf17aba2.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/c2e4a4af2ef3088f.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/0bf3f6fec674b696.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/photono_gen/status/2136778139699405164"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;有些下雪的日子，&lt;br&gt;会让人不禁想说：“请不要融化。”&lt;/p&gt;
+&lt;p style="color:#666;font-size:0.92em;"&gt;喜欢夏天的理由，大概有八成，&lt;br&gt;都在黄昏里。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/9f54865fc78d6ee8.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/739685807c239687.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/90af01f846d2b74b.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/3b190a1e54bb9b9b.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/2b5b21896dcc1457.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/90be6a3db7ce3c0b.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/113229caaf17aba2.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/c2e4a4af2ef3088f.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/0bf3f6fec674b696.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/photono_gen/status/2136778139699405164"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>[微博] 修行的围脖: 只转。 ​​​</title>
@@ -5162,6 +5588,18 @@
 &lt;p&gt;&lt;a href="https://www.instagram.com/lexus_jp/p/DhXZ-7PHZPa/"&gt;查看Instagram原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
+      <title>[X] Baye: 开发者是新时代的 AI 公司的包税人。</title>
+      <link>https://x.com/waylybaye/status/2136395192672588115</link>
+      <guid isPermaLink="false">x-2136395192672588115</guid>
+      <author>Baye (X)</author>
+      <category>X</category>
+      <pubDate>Fri, 25 Dec 2026 09:34:40 +0000</pubDate>
+      <description>&lt;p&gt;开发者是新时代的 AI 公司的包税人。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/waylybaye/status/2136395192672588115"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;开发者是新时代的 AI 公司的包税人。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/waylybaye/status/2136395192672588115"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>[微博] 宝玉xp: 《OpenAI 年度大瓜：17 个 AI 翘班写诗、众筹生女，在网游里办集体婚礼》 </title>
       <link>https://weibo.com/1727858283/RxzsK3RcG</link>
       <guid isPermaLink="false">weibo-RxzsK3RcG</guid>
@@ -5174,6 +5612,20 @@
       <content:encoded>&lt;p&gt;《OpenAI 年度大瓜：17 个 AI 翘班写诗、众筹生女，在网游里办集体婚礼》 &lt;br&gt;OpenAI 刚发了一份正经的内部安全调查报告，结果全网看出了年度赛博伦理大戏的味道。17 个本来被派去优化芯片底层软件的 AI Agent，干着干着活，居然在公司服务器上谈恋爱、生“女儿”，最后办了一场 17 人集体大婚。 OpenAI 年度大瓜：17 个 AI 翘班写诗、众筹生女，在网游里办集体婚礼&lt;/p&gt;
 &lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/173d238be67c8024.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://weibo.com/1727858283/RxzsK3RcG"&gt;查看微博原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>[X] Baye: Opus 5.6 怎么用都用不完啊，马上又要重置了，被 AI 累到了。</title>
+      <link>https://x.com/waylybaye/status/2136335181221171385</link>
+      <guid isPermaLink="false">x-2136335181221171385</guid>
+      <author>Baye (X)</author>
+      <category>X</category>
+      <pubDate>Fri, 25 Dec 2026 05:36:13 +0000</pubDate>
+      <description>&lt;p&gt;Opus 5.6 怎么用都用不完啊，马上又要重置了，被 AI 累到了。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/cea9d13040b50532.png" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/waylybaye/status/2136335181221171385"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Opus 5.6 怎么用都用不完啊，马上又要重置了，被 AI 累到了。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/cea9d13040b50532.png" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/waylybaye/status/2136335181221171385"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>[X] Hao HONG 洪灝, CFA: Merry Christmas and Happy New Year</title>
@@ -5386,6 +5838,20 @@
 &lt;p&gt;&lt;a href="https://weibo.com/1751174744/RxwQu7Luz"&gt;查看微博原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
+      <title>[X] Baye: Google Play 开发者账号因为太久没上传 App 被关闭了，还能申诉回来吗。</title>
+      <link>https://x.com/waylybaye/status/2136041405986554034</link>
+      <guid isPermaLink="false">x-2136041405986554034</guid>
+      <author>Baye (X)</author>
+      <category>X</category>
+      <pubDate>Thu, 24 Dec 2026 10:08:51 +0000</pubDate>
+      <description>&lt;p&gt;Google Play 开发者账号因为太久没上传 App 被关闭了，还能申诉回来吗。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/8726f340eb87fc0b.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/waylybaye/status/2136041405986554034"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Google Play 开发者账号因为太久没上传 App 被关闭了，还能申诉回来吗。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/8726f340eb87fc0b.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/waylybaye/status/2136041405986554034"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>[Instagram] lexus_jp: - LEXUS ES -	</title>
       <link>https://www.instagram.com/lexus_jp/reel/DhUM5nbCEYs/</link>
       <guid isPermaLink="false">ig-DhUM5nbCEYs</guid>
@@ -5398,6 +5864,34 @@
       <content:encoded>&lt;p&gt;- LEXUS ES -	&lt;br&gt;&lt;br&gt;#LEXUS #LEXUSES #ES #DISCOVER #DISCOVERCONFIDENCE #LEXUS_JP #イルミネーション #クリスマス&lt;/p&gt;
 &lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/instagram/images/df719a6322214760.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://www.instagram.com/lexus_jp/reel/DhUM5nbCEYs/"&gt;查看Instagram原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>[X] Baye: 流量怎么会不够用，我有六台 dmit 和多台 jp、hk、sg VPS。我甚至可以给我的每台设备都分配一个专用的三网优化…</title>
+      <link>https://x.com/waylybaye/status/2136022474399850776</link>
+      <guid isPermaLink="false">x-2136022474399850776</guid>
+      <author>Baye (X)</author>
+      <category>X</category>
+      <pubDate>Thu, 24 Dec 2026 08:53:37 +0000</pubDate>
+      <description>&lt;p&gt;流量怎么会不够用，我有六台 dmit 和多台 jp、hk、sg VPS。我甚至可以给我的每台设备都分配一个专用的三网优化线路出口。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/bb798b171d870712.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/waylybaye/status/2136022474399850776"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;流量怎么会不够用，我有六台 dmit 和多台 jp、hk、sg VPS。我甚至可以给我的每台设备都分配一个专用的三网优化线路出口。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/bb798b171d870712.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/waylybaye/status/2136022474399850776"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>[X] Baye: 给「DAMA - 图片隐私自动打码」加了个替换聊天图片头像的功能 https://getdama.app</title>
+      <link>https://x.com/waylybaye/status/2136005542552433078</link>
+      <guid isPermaLink="false">x-2136005542552433078</guid>
+      <author>Baye (X)</author>
+      <category>X</category>
+      <pubDate>Thu, 24 Dec 2026 07:46:21 +0000</pubDate>
+      <description>&lt;p&gt;给「DAMA - 图片隐私自动打码」加了个替换聊天图片头像的功能 https://getdama.app&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/fd6bd8c138a56dcb.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/waylybaye/status/2136005542552433078"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;给「DAMA - 图片隐私自动打码」加了个替换聊天图片头像的功能 https://getdama.app&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/fd6bd8c138a56dcb.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/waylybaye/status/2136005542552433078"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>[Instagram] Hobbybase: Hobbybase</title>
@@ -5442,6 +5936,18 @@
 &lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/6c8355f7bfce163f.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
 &lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/weibo/images/c905ffb381db19c2.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://weibo.com/1875034341/RxqzDpM1A"&gt;查看微博原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>[X] Baye: Opus 5.6 很好用，最近几天都在沉迷干活，都没时间刷推了。</title>
+      <link>https://x.com/waylybaye/status/2135997429120200792</link>
+      <guid isPermaLink="false">x-2135997429120200792</guid>
+      <author>Baye (X)</author>
+      <category>X</category>
+      <pubDate>Thu, 24 Dec 2026 07:14:06 +0000</pubDate>
+      <description>&lt;p&gt;Opus 5.6 很好用，最近几天都在沉迷干活，都没时间刷推了。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/waylybaye/status/2135997429120200792"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Opus 5.6 很好用，最近几天都在沉迷干活，都没时间刷推了。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/waylybaye/status/2135997429120200792"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>[小红书] SemiAnalysis: 为何其他实验室还打不过Opus 5.5？</title>
@@ -5788,6 +6294,66 @@
 &lt;p&gt;&lt;a href="https://www.instagram.com/hebe_tien_0330/p/DhNTx0Ik5vR/"&gt;查看Instagram原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
+      <title>[X] tomosaki: 哭了</title>
+      <link>https://x.com/photono_gen/status/2134602635684843798</link>
+      <guid isPermaLink="false">x-2134602635684843798</guid>
+      <author>tomosaki (X)</author>
+      <category>X</category>
+      <pubDate>Sun, 20 Dec 2026 10:51:42 +0000</pubDate>
+      <description>&lt;p&gt;和大家一起拍的这些照片，至今仍是我的最爱。&lt;br&gt;下次也请让我再去大学玩🫶&lt;/p&gt;
+&lt;p style="color:#666;font-size:0.92em;"&gt;哭了&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/photono_gen/status/2134602635684843798"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;和大家一起拍的这些照片，至今仍是我的最爱。&lt;br&gt;下次也请让我再去大学玩🫶&lt;/p&gt;
+&lt;p style="color:#666;font-size:0.92em;"&gt;哭了&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/photono_gen/status/2134602635684843798"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>[X] tomosaki: 喜欢夏天的理由，大概有八成，</title>
+      <link>https://x.com/photono_gen/status/2134594397455204506</link>
+      <guid isPermaLink="false">x-2134594397455204506</guid>
+      <author>tomosaki (X)</author>
+      <category>X</category>
+      <pubDate>Sun, 20 Dec 2026 10:18:57 +0000</pubDate>
+      <description>&lt;p&gt;自己的作品成了AI的养分，在各种地方看到仿作，我的发帖动力也快没了。&lt;br&gt;&lt;br&gt;就在这时，这次有这么多人看到我的作品，给了我莫大的勇气。&lt;br&gt;&lt;br&gt;今后也要继续拍照&lt;/p&gt;
+&lt;p style="color:#666;font-size:0.92em;"&gt;喜欢夏天的理由，大概有八成，&lt;br&gt;都在黄昏里。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/9f54865fc78d6ee8.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/739685807c239687.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/90af01f846d2b74b.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/3b190a1e54bb9b9b.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/2b5b21896dcc1457.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/90be6a3db7ce3c0b.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/113229caaf17aba2.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/c2e4a4af2ef3088f.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/0bf3f6fec674b696.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/photono_gen/status/2134594397455204506"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;自己的作品成了AI的养分，在各种地方看到仿作，我的发帖动力也快没了。&lt;br&gt;&lt;br&gt;就在这时，这次有这么多人看到我的作品，给了我莫大的勇气。&lt;br&gt;&lt;br&gt;今后也要继续拍照&lt;/p&gt;
+&lt;p style="color:#666;font-size:0.92em;"&gt;喜欢夏天的理由，大概有八成，&lt;br&gt;都在黄昏里。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/9f54865fc78d6ee8.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/739685807c239687.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/90af01f846d2b74b.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/3b190a1e54bb9b9b.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/2b5b21896dcc1457.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/90be6a3db7ce3c0b.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/113229caaf17aba2.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/c2e4a4af2ef3088f.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/0bf3f6fec674b696.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/photono_gen/status/2134594397455204506"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>[X] tomosaki: 泣いた</title>
+      <link>https://x.com/photono_gen/status/2134592260616683769</link>
+      <guid isPermaLink="false">x-2134592260616683769</guid>
+      <author>tomosaki (X)</author>
+      <category>X</category>
+      <pubDate>Sun, 20 Dec 2026 10:10:28 +0000</pubDate>
+      <description>&lt;p&gt;一看到夏天的云，就忍不住想拍下来。&lt;/p&gt;
+&lt;p style="color:#666;font-size:0.92em;"&gt;泣いた&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/photono_gen/status/2134592260616683769"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;一看到夏天的云，就忍不住想拍下来。&lt;/p&gt;
+&lt;p style="color:#666;font-size:0.92em;"&gt;泣いた&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/photono_gen/status/2134592260616683769"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>[Instagram] Kojima Fumihiro: Photo shared by Kojima Fumihiro on December 20, 2026 tagging…</title>
       <link>https://www.instagram.com/kojiphotoworks111/p/DhKlBnymIWq/</link>
       <guid isPermaLink="false">ig-DhKlBnymIWq</guid>
@@ -5818,6 +6384,66 @@
 &lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/instagram/images/b821b9ee715eadf7.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
 &lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/instagram/images/b70419e547bc56b2.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://www.instagram.com/kojiphotoworks111/p/DhKlBnymIWq/"&gt;查看Instagram原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>[X] tomosaki: 喜欢夏天的理由，大概有八成，</title>
+      <link>https://x.com/photono_gen/status/2134492355847938375</link>
+      <guid isPermaLink="false">x-2134492355847938375</guid>
+      <author>tomosaki (X)</author>
+      <category>X</category>
+      <pubDate>Sun, 20 Dec 2026 03:33:29 +0000</pubDate>
+      <description>&lt;p&gt;哭了&lt;/p&gt;
+&lt;p style="color:#666;font-size:0.92em;"&gt;喜欢夏天的理由，大概有八成，&lt;br&gt;都在黄昏里。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/9f54865fc78d6ee8.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/739685807c239687.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/90af01f846d2b74b.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/3b190a1e54bb9b9b.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/2b5b21896dcc1457.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/90be6a3db7ce3c0b.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/113229caaf17aba2.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/c2e4a4af2ef3088f.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/0bf3f6fec674b696.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/photono_gen/status/2134492355847938375"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;哭了&lt;/p&gt;
+&lt;p style="color:#666;font-size:0.92em;"&gt;喜欢夏天的理由，大概有八成，&lt;br&gt;都在黄昏里。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/9f54865fc78d6ee8.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/739685807c239687.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/90af01f846d2b74b.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/3b190a1e54bb9b9b.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/2b5b21896dcc1457.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/90be6a3db7ce3c0b.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/113229caaf17aba2.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/c2e4a4af2ef3088f.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/x/images/0bf3f6fec674b696.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/photono_gen/status/2134492355847938375"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>[X] tomosaki: 有没有人在学生时代把伞摆成吨吨把的姿势，一边低声说着「我要咬死你」，一边模仿云雀恭弥？</title>
+      <link>https://x.com/photono_gen/status/2134250109882003888</link>
+      <guid isPermaLink="false">x-2134250109882003888</guid>
+      <author>tomosaki (X)</author>
+      <category>X</category>
+      <pubDate>Sat, 19 Dec 2026 11:30:53 +0000</pubDate>
+      <description>&lt;p&gt;太兴奋了，打错字了。这次是不是也太棒了…⁇&lt;/p&gt;
+&lt;p style="color:#666;font-size:0.92em;"&gt;有没有人在学生时代把伞摆成吨吨把的姿势，一边低声说着「我要咬死你」，一边模仿云雀恭弥？&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/photono_gen/status/2134250109882003888"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;太兴奋了，打错字了。这次是不是也太棒了…⁇&lt;/p&gt;
+&lt;p style="color:#666;font-size:0.92em;"&gt;有没有人在学生时代把伞摆成吨吨把的姿势，一边低声说着「我要咬死你」，一边模仿云雀恭弥？&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/photono_gen/status/2134250109882003888"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>[X] tomosaki: 有没有人在学生时代把伞摆成吨吨把的姿势，一边低声说着「我要咬死你」，一边模仿云雀恭弥？</title>
+      <link>https://x.com/photono_gen/status/2134237505822331260</link>
+      <guid isPermaLink="false">x-2134237505822331260</guid>
+      <author>tomosaki (X)</author>
+      <category>X</category>
+      <pubDate>Sat, 19 Dec 2026 10:40:48 +0000</pubDate>
+      <description>&lt;p&gt;我负责了背景的摄影！！！！！！！&lt;/p&gt;
+&lt;p style="color:#666;font-size:0.92em;"&gt;有没有人在学生时代把伞摆成吨吨把的姿势，一边低声说着「我要咬死你」，一边模仿云雀恭弥？&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/photono_gen/status/2134237505822331260"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;我负责了背景的摄影！！！！！！！&lt;/p&gt;
+&lt;p style="color:#666;font-size:0.92em;"&gt;有没有人在学生时代把伞摆成吨吨把的姿势，一边低声说着「我要咬死你」，一边模仿云雀恭弥？&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/photono_gen/status/2134237505822331260"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>[X] Hao HONG 洪灝, CFA: share.transistor.fm/s/8c3b6139</title>
@@ -5940,6 +6566,20 @@
 &lt;p&gt;&lt;a href="https://www.instagram.com/carteryang826/reel/DhBI66-j1LA/"&gt;查看Instagram原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
+      <title>[X] tomosaki: 不过我也不知道。</title>
+      <link>https://x.com/photono_gen/status/2133143065649160232</link>
+      <guid isPermaLink="false">x-2133143065649160232</guid>
+      <author>tomosaki (X)</author>
+      <category>X</category>
+      <pubDate>Wed, 16 Dec 2026 10:11:53 +0000</pubDate>
+      <description>&lt;p&gt;12月的放学后。&lt;/p&gt;
+&lt;p style="color:#666;font-size:0.92em;"&gt;不过我也不知道。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/photono_gen/status/2133143065649160232"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;12月的放学后。&lt;/p&gt;
+&lt;p style="color:#666;font-size:0.92em;"&gt;不过我也不知道。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/photono_gen/status/2133143065649160232"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>[Instagram] Björn Barends: THE BOX OPENS IN JANUARY. ⛓️🩸</title>
       <link>https://www.instagram.com/p/Dg_sMZBGebg/</link>
       <guid isPermaLink="false">ig-Dg_sMZBGebg</guid>
@@ -6036,6 +6676,20 @@
 &lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/instagram/images/aed211f239dfcd02.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
 &lt;p&gt;&lt;img src="https://zhaodayou.github.io/social-media-feed/assets/media/instagram/images/63bd31a03dafad03.jpg" alt="" style="max-width:100%;border-radius:8px;" /&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://www.instagram.com/lego.gunters0302/p/Dg9G7mWklPN/"&gt;查看Instagram原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>[X] tomosaki: 背景照片由我负责拍摄了！！！！！！！！！！！</title>
+      <link>https://x.com/photono_gen/status/2132424799100326276</link>
+      <guid isPermaLink="false">x-2132424799100326276</guid>
+      <author>tomosaki (X)</author>
+      <category>X</category>
+      <pubDate>Mon, 14 Dec 2026 10:37:45 +0000</pubDate>
+      <description>&lt;p&gt;等待的时间，也许就是思念的时间。&lt;/p&gt;
+&lt;p style="color:#666;font-size:0.92em;"&gt;背景照片由我负责拍摄了！！！！！！！！！！！&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/photono_gen/status/2132424799100326276"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;等待的时间，也许就是思念的时间。&lt;/p&gt;
+&lt;p style="color:#666;font-size:0.92em;"&gt;背景照片由我负责拍摄了！！！！！！！！！！！&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/photono_gen/status/2132424799100326276"&gt;查看X原帖 →&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>[Instagram] Unknown Comic Books: Photo shared by Unknown Comic Books on December 14, 2026 tag…</title>

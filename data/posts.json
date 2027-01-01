@@ -17059,5 +17059,1609 @@
       "reposts": 0,
       "bookmarks": 0
     }
+  },
+  {
+    "id": "x-2138542616161730582",
+    "platform": "x",
+    "author": {
+      "id": "x-waylybaye",
+      "name": "Baye",
+      "handle": "@waylybaye",
+      "avatar": "assets/media/x/avatars/7b8713d932beb4bb.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1807439424009175040/F2mBMzcN_200x200.jpg",
+      "profile_url": "https://x.com/waylybaye",
+      "verified": true,
+      "avatar_local": "assets/media/x/avatars/7b8713d932beb4bb.jpg"
+    },
+    "created_at": "2026-12-31T07:47:46.000Z",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "大家好，DAMA 的 Android 版正在 Google Play 进行封闭测试，感兴趣的朋友可以填写这个表单参加，目前处在早期版本，可能会有 bug，希望能多反馈产品问题。",
+    "tags": [],
+    "media": [],
+    "url": "https://x.com/waylybaye/status/2138542616161730582",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    }
+  },
+  {
+    "id": "x-2138577928711712783",
+    "platform": "x",
+    "author": {
+      "id": "x-waylybaye",
+      "name": "Baye",
+      "handle": "@waylybaye",
+      "avatar": "assets/media/x/avatars/7b8713d932beb4bb.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1807439424009175040/F2mBMzcN_200x200.jpg",
+      "profile_url": "https://x.com/waylybaye",
+      "verified": true,
+      "avatar_local": "assets/media/x/avatars/7b8713d932beb4bb.jpg"
+    },
+    "created_at": "2026-12-31T10:08:05.000Z",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "都邀请了，Google Play 邀请后竟然不会发通知，已填的朋友打开 forms 里的链接接受后应该就能下载了。",
+    "tags": [],
+    "media": [],
+    "url": "https://x.com/waylybaye/status/2138577928711712783",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    }
+  },
+  {
+    "id": "x-2138218856946815352",
+    "platform": "x",
+    "author": {
+      "id": "x-waylybaye",
+      "name": "Baye",
+      "handle": "@waylybaye",
+      "avatar": "assets/media/x/avatars/7b8713d932beb4bb.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1807439424009175040/F2mBMzcN_200x200.jpg",
+      "profile_url": "https://x.com/waylybaye",
+      "verified": true,
+      "avatar_local": "assets/media/x/avatars/7b8713d932beb4bb.jpg"
+    },
+    "created_at": "2026-12-30T10:21:16.000Z",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "国内的反诈也太敏感了，为了测试熊猫吃短信的新版本，用另一个京东买的手机卡给手机发了大概五六条广告短信（就是普通的电商广告，不是金融之类的），然后立刻被锁了，号码停机，让我拿身份证去重庆做二次实名。",
+    "tags": [],
+    "media": [],
+    "url": "https://x.com/waylybaye/status/2138218856946815352",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    }
+  },
+  {
+    "id": "x-2137798518010241491",
+    "platform": "x",
+    "author": {
+      "id": "x-waylybaye",
+      "name": "Baye",
+      "handle": "@waylybaye",
+      "avatar": "assets/media/x/avatars/7b8713d932beb4bb.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1807439424009175040/F2mBMzcN_200x200.jpg",
+      "profile_url": "https://x.com/waylybaye",
+      "verified": true,
+      "avatar_local": "assets/media/x/avatars/7b8713d932beb4bb.jpg"
+    },
+    "created_at": "2026-12-29T06:30:59.000Z",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "OpenAI 说 App 里可以开发 iOS 应用了，我还以为 Codex Cloud 终于支持 mac runner 了！原来是把 SwiftUI 在 x86 平台编译成 wasm 来预览，白高兴了。",
+    "tags": [],
+    "media": [],
+    "url": "https://x.com/waylybaye/status/2137798518010241491",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    },
+    "quoted": {
+      "author_name": "OpenAI Developers",
+      "author_handle": "@OpenAIDevs",
+      "url": "https://x.com/OpenAIDevs/status/2137619257206976604",
+      "text": "You can now build and preview iPhone apps from your iPhone 📱\n\nOn desktop or mobile, describe the iOS app you want to build in Codex Cloud, interact with a live preview right alongside your chat, and iterate as you go.\n\nNo Xcode setup required.",
+      "source_lang": "en",
+      "created_at": "2026-12-29T02:38:40+08:00",
+      "images": [
+        {
+          "type": "image",
+          "url": "https://pbs.twimg.com/media/Hapa11KawAA3nPI.jpg",
+          "local": "assets/media/x/images/a52fbecdaa9ed42c.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "x-2137524715971661926",
+    "platform": "x",
+    "author": {
+      "id": "x-waylybaye",
+      "name": "Baye",
+      "handle": "@waylybaye",
+      "avatar": "assets/media/x/avatars/7b8713d932beb4bb.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1807439424009175040/F2mBMzcN_200x200.jpg",
+      "profile_url": "https://x.com/waylybaye",
+      "verified": true,
+      "avatar_local": "assets/media/x/avatars/7b8713d932beb4bb.jpg"
+    },
+    "created_at": "2026-12-28T12:23:00.000Z",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "大家的 Mac 开发机如果内存不够用，可以让 AI 帮你精简下 iOS 模拟器。模拟器自带一百多个系统进程，禁用壁纸、小组件、实时活动等功能后，模拟器的进程会从 170 个下降到几十个，内存占用会从 2G+ 下降到 600M 左右。",
+    "tags": [],
+    "media": [],
+    "url": "https://x.com/waylybaye/status/2137524715971661926",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    }
+  },
+  {
+    "id": "x-2137461733740679479",
+    "platform": "x",
+    "author": {
+      "id": "x-waylybaye",
+      "name": "Baye",
+      "handle": "@waylybaye",
+      "avatar": "assets/media/x/avatars/7b8713d932beb4bb.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1807439424009175040/F2mBMzcN_200x200.jpg",
+      "profile_url": "https://x.com/waylybaye",
+      "verified": true,
+      "avatar_local": "assets/media/x/avatars/7b8713d932beb4bb.jpg"
+    },
+    "created_at": "2026-12-28T08:12:44.000Z",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "让 GPT 6.3 Astra 从头给我的游戏建模和做动画，开持久模式，工作了 12 小时，一下用了 Pro 20x 30% 的周限额。比 6 Astra 好多了，但还是没法直接用啊。",
+    "tags": [],
+    "media": [
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2137461339048300545/img/91Ze4tBakSR--7Zr.jpg",
+        "alt": "",
+        "local": "assets/media/x/images/13f141fb6dda8f2f.jpg"
+      }
+    ],
+    "url": "https://x.com/waylybaye/status/2137461733740679479",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    }
+  },
+  {
+    "id": "x-2137452389171098053",
+    "platform": "x",
+    "author": {
+      "id": "x-waylybaye",
+      "name": "Baye",
+      "handle": "@waylybaye",
+      "avatar": "assets/media/x/avatars/7b8713d932beb4bb.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1807439424009175040/F2mBMzcN_200x200.jpg",
+      "profile_url": "https://x.com/waylybaye",
+      "verified": true,
+      "avatar_local": "assets/media/x/avatars/7b8713d932beb4bb.jpg"
+    },
+    "created_at": "2026-12-28T07:35:36.000Z",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "本以为已经把编译优化到极致了，再提高只能买 M5 Ultra 了，看了下 Ultra 价格还是得继续优化。通过精简模拟器以及优化各种小细节，把编译、测试的墙钟优化到了 20s~30s 左右。发现有了质变，多个 Agent 几乎可以完全错开了。立省几万块。",
+    "tags": [],
+    "media": [],
+    "url": "https://x.com/waylybaye/status/2137452389171098053",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    }
+  },
+  {
+    "id": "x-2137431577424736635",
+    "platform": "x",
+    "author": {
+      "id": "x-waylybaye",
+      "name": "Baye",
+      "handle": "@waylybaye",
+      "avatar": "assets/media/x/avatars/7b8713d932beb4bb.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1807439424009175040/F2mBMzcN_200x200.jpg",
+      "profile_url": "https://x.com/waylybaye",
+      "verified": true,
+      "avatar_local": "assets/media/x/avatars/7b8713d932beb4bb.jpg"
+    },
+    "created_at": "2026-12-28T06:12:54.000Z",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "太好了，我的 Google Play 开发者账号申诉回来了，准备发布 Android 产品了。",
+    "tags": [],
+    "media": [],
+    "url": "https://x.com/waylybaye/status/2137431577424736635",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    }
+  },
+  {
+    "id": "x-2137464777622597870",
+    "platform": "x",
+    "author": {
+      "id": "x-waylybaye",
+      "name": "Baye",
+      "handle": "@waylybaye",
+      "avatar": "assets/media/x/avatars/7b8713d932beb4bb.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1807439424009175040/F2mBMzcN_200x200.jpg",
+      "profile_url": "https://x.com/waylybaye",
+      "verified": true,
+      "avatar_local": "assets/media/x/avatars/7b8713d932beb4bb.jpg"
+    },
+    "created_at": "2026-12-28T08:24:49.000Z",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "AI 给我写的申诉信，大意是：我是 XX 的开发者，这是我们的 App Store 开发商页面，以前没有精力做 Android 版本，现在想把 App 发布到 Play。大概第二天账号就能用了。",
+    "tags": [],
+    "media": [],
+    "url": "https://x.com/waylybaye/status/2137464777622597870",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    }
+  },
+  {
+    "id": "x-2136395192672588115",
+    "platform": "x",
+    "author": {
+      "id": "x-waylybaye",
+      "name": "Baye",
+      "handle": "@waylybaye",
+      "avatar": "assets/media/x/avatars/7b8713d932beb4bb.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1807439424009175040/F2mBMzcN_200x200.jpg",
+      "profile_url": "https://x.com/waylybaye",
+      "verified": true,
+      "avatar_local": "assets/media/x/avatars/7b8713d932beb4bb.jpg"
+    },
+    "created_at": "2026-12-25T09:34:40.000Z",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "开发者是新时代的 AI 公司的包税人。",
+    "tags": [],
+    "media": [],
+    "url": "https://x.com/waylybaye/status/2136395192672588115",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    }
+  },
+  {
+    "id": "x-2136335181221171385",
+    "platform": "x",
+    "author": {
+      "id": "x-waylybaye",
+      "name": "Baye",
+      "handle": "@waylybaye",
+      "avatar": "assets/media/x/avatars/7b8713d932beb4bb.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1807439424009175040/F2mBMzcN_200x200.jpg",
+      "profile_url": "https://x.com/waylybaye",
+      "verified": true,
+      "avatar_local": "assets/media/x/avatars/7b8713d932beb4bb.jpg"
+    },
+    "created_at": "2026-12-25T05:36:13.000Z",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "Opus 5.6 怎么用都用不完啊，马上又要重置了，被 AI 累到了。",
+    "tags": [],
+    "media": [
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HaXJKmebAAAbW3z?format=png&name=large",
+        "alt": "",
+        "local": "assets/media/x/images/cea9d13040b50532.png"
+      }
+    ],
+    "url": "https://x.com/waylybaye/status/2136335181221171385",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    }
+  },
+  {
+    "id": "x-2136041405986554034",
+    "platform": "x",
+    "author": {
+      "id": "x-waylybaye",
+      "name": "Baye",
+      "handle": "@waylybaye",
+      "avatar": "assets/media/x/avatars/7b8713d932beb4bb.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1807439424009175040/F2mBMzcN_200x200.jpg",
+      "profile_url": "https://x.com/waylybaye",
+      "verified": true,
+      "avatar_local": "assets/media/x/avatars/7b8713d932beb4bb.jpg"
+    },
+    "created_at": "2026-12-24T10:08:51.000Z",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "Google Play 开发者账号因为太久没上传 App 被关闭了，还能申诉回来吗。",
+    "tags": [],
+    "media": [
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HaS38yDagAANGKs?format=jpg&name=large",
+        "alt": "",
+        "local": "assets/media/x/images/8726f340eb87fc0b.jpg"
+      }
+    ],
+    "url": "https://x.com/waylybaye/status/2136041405986554034",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    }
+  },
+  {
+    "id": "x-2136022474399850776",
+    "platform": "x",
+    "author": {
+      "id": "x-waylybaye",
+      "name": "Baye",
+      "handle": "@waylybaye",
+      "avatar": "assets/media/x/avatars/7b8713d932beb4bb.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1807439424009175040/F2mBMzcN_200x200.jpg",
+      "profile_url": "https://x.com/waylybaye",
+      "verified": true,
+      "avatar_local": "assets/media/x/avatars/7b8713d932beb4bb.jpg"
+    },
+    "created_at": "2026-12-24T08:53:37.000Z",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "流量怎么会不够用，我有六台 dmit 和多台 jp、hk、sg VPS。我甚至可以给我的每台设备都分配一个专用的三网优化线路出口。",
+    "tags": [],
+    "media": [
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HaSs3YtasAAujyj?format=jpg&name=large",
+        "alt": "",
+        "local": "assets/media/x/images/bb798b171d870712.jpg"
+      }
+    ],
+    "url": "https://x.com/waylybaye/status/2136022474399850776",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    }
+  },
+  {
+    "id": "x-2136005542552433078",
+    "platform": "x",
+    "author": {
+      "id": "x-waylybaye",
+      "name": "Baye",
+      "handle": "@waylybaye",
+      "avatar": "assets/media/x/avatars/7b8713d932beb4bb.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1807439424009175040/F2mBMzcN_200x200.jpg",
+      "profile_url": "https://x.com/waylybaye",
+      "verified": true,
+      "avatar_local": "assets/media/x/avatars/7b8713d932beb4bb.jpg"
+    },
+    "created_at": "2026-12-24T07:46:21.000Z",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "给「DAMA - 图片隐私自动打码」加了个替换聊天图片头像的功能 https://getdama.app",
+    "tags": [],
+    "media": [
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2136005309210775552/img/5Taj4AjC5la7PbMI.jpg",
+        "alt": "",
+        "local": "assets/media/x/images/fd6bd8c138a56dcb.jpg"
+      }
+    ],
+    "url": "https://x.com/waylybaye/status/2136005542552433078",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    }
+  },
+  {
+    "id": "x-2135997429120200792",
+    "platform": "x",
+    "author": {
+      "id": "x-waylybaye",
+      "name": "Baye",
+      "handle": "@waylybaye",
+      "avatar": "assets/media/x/avatars/7b8713d932beb4bb.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1807439424009175040/F2mBMzcN_200x200.jpg",
+      "profile_url": "https://x.com/waylybaye",
+      "verified": true,
+      "avatar_local": "assets/media/x/avatars/7b8713d932beb4bb.jpg"
+    },
+    "created_at": "2026-12-24T07:14:06.000Z",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "Opus 5.6 很好用，最近几天都在沉迷干活，都没时间刷推了。",
+    "tags": [],
+    "media": [],
+    "url": "https://x.com/waylybaye/status/2135997429120200792",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    }
+  },
+  {
+    "id": "x-2138229340647403592",
+    "platform": "x",
+    "author": {
+      "id": "x-photono_gen",
+      "name": "tomosaki",
+      "handle": "@photono_gen",
+      "avatar": "assets/media/x/avatars/3fd3907f651a85b5.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1266059840649957376/KPNo17xB_200x200.jpg",
+      "profile_url": "https://x.com/photono_gen",
+      "verified": true,
+      "avatar_local": "assets/media/x/avatars/3fd3907f651a85b5.jpg"
+    },
+    "created_at": "2026-12-30T11:02:55.000Z",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "2026📸",
+    "tags": [],
+    "media": [
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HayEOt3bAAAJhKP?format=jpg&name=large",
+        "alt": "",
+        "local": "assets/media/x/images/0d58511c5bfe262e.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HayEOttboAEdg2x?format=jpg&name=large",
+        "alt": "",
+        "local": "assets/media/x/images/9085fbc2d5d62f82.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HayEOtxacAEnYaf?format=jpg&name=large",
+        "alt": "",
+        "local": "assets/media/x/images/7ecd1684d4f1ba3a.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HayEOtxaUAA9yNY?format=jpg&name=large",
+        "alt": "",
+        "local": "assets/media/x/images/1828a5044ff76a8f.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HayEOt9bYAAU_HQ?format=jpg&name=large",
+        "alt": "",
+        "local": "assets/media/x/images/b2848dde98b28cf7.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HayEOuLbMAA-5Cj?format=jpg&name=large",
+        "alt": "",
+        "local": "assets/media/x/images/c09ae782e8532e14.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HayEOuLaMAALo-1?format=jpg&name=large",
+        "alt": "",
+        "local": "assets/media/x/images/df8664397bc27396.jpg"
+      }
+    ],
+    "url": "https://x.com/photono_gen/status/2138229340647403592",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    }
+  },
+  {
+    "id": "x-2137866127758049460",
+    "platform": "x",
+    "author": {
+      "id": "x-photono_gen",
+      "name": "tomosaki",
+      "handle": "@photono_gen",
+      "avatar": "assets/media/x/avatars/3fd3907f651a85b5.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1266059840649957376/KPNo17xB_200x200.jpg",
+      "profile_url": "https://x.com/photono_gen",
+      "verified": true,
+      "avatar_local": "assets/media/x/avatars/3fd3907f651a85b5.jpg"
+    },
+    "created_at": "2026-12-29T10:59:39.000Z",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "あの日の夕暮れを見返して、暖をとる",
+    "tags": [],
+    "media": [
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2137865982249148417/img/LvfFIAGj9SUwuKMk.jpg",
+        "alt": "",
+        "local": "assets/media/x/images/e1c7eaee88a282cf.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2137865982312124416/img/Ark9DZ7HoFJfQA9S.jpg",
+        "alt": "",
+        "local": "assets/media/x/images/af8d9fb54253cdcd.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2137865982316294144/img/DU6fbCi25r9mR10J.jpg",
+        "alt": "",
+        "local": "assets/media/x/images/9c1995de8837911b.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2137865982307905536/img/hblWRna5JrVXbNtG.jpg",
+        "alt": "",
+        "local": "assets/media/x/images/552b4114ed359aaf.jpg"
+      }
+    ],
+    "url": "https://x.com/photono_gen/status/2137866127758049460",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    },
+    "text_zh": "回看那天的黄昏，取暖",
+    "source_lang": "ja"
+  },
+  {
+    "id": "x-2137172438014394873",
+    "platform": "x",
+    "author": {
+      "id": "x-photono_gen",
+      "name": "tomosaki",
+      "handle": "@photono_gen",
+      "avatar": "assets/media/x/avatars/3fd3907f651a85b5.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1266059840649957376/KPNo17xB_200x200.jpg",
+      "profile_url": "https://x.com/photono_gen",
+      "verified": true,
+      "avatar_local": "assets/media/x/avatars/3fd3907f651a85b5.jpg"
+    },
+    "created_at": "2026-12-27T13:03:10.000Z",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "別カットもあるんですけど全力坂みたいになったのでやめました",
+    "tags": [],
+    "media": [
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2137172409170132992/img/0zoO41VfxQgOANMp.jpg",
+        "alt": "",
+        "local": "assets/media/x/images/a15937838144ba94.jpg"
+      }
+    ],
+    "url": "https://x.com/photono_gen/status/2137172438014394873",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    },
+    "text_zh": "还有其他没剪掉的片段，但拍起来有点像《全力坂》，所以就没放进去。"
+  },
+  {
+    "id": "x-2137115295609401694",
+    "platform": "x",
+    "author": {
+      "id": "x-photono_gen",
+      "name": "tomosaki",
+      "handle": "@photono_gen",
+      "avatar": "assets/media/x/avatars/3fd3907f651a85b5.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1266059840649957376/KPNo17xB_200x200.jpg",
+      "profile_url": "https://x.com/photono_gen",
+      "verified": true,
+      "avatar_local": "assets/media/x/avatars/3fd3907f651a85b5.jpg"
+    },
+    "created_at": "2026-12-27T09:16:06.000Z",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "あの日の夕暮れを見返して、暖をとる",
+    "tags": [],
+    "media": [
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2137865982249148417/img/LvfFIAGj9SUwuKMk.jpg",
+        "alt": "",
+        "local": "assets/media/x/images/e1c7eaee88a282cf.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2137865982312124416/img/Ark9DZ7HoFJfQA9S.jpg",
+        "alt": "",
+        "local": "assets/media/x/images/af8d9fb54253cdcd.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2137865982316294144/img/DU6fbCi25r9mR10J.jpg",
+        "alt": "",
+        "local": "assets/media/x/images/9c1995de8837911b.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2137865982307905536/img/hblWRna5JrVXbNtG.jpg",
+        "alt": "",
+        "local": "assets/media/x/images/552b4114ed359aaf.jpg"
+      }
+    ],
+    "url": "https://x.com/photono_gen/status/2137115295609401694",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    },
+    "text_zh": "早上醒来发现是绝景，于是一路狂飙。"
+  },
+  {
+    "id": "x-2137423357746495619",
+    "platform": "x",
+    "author": {
+      "id": "x-photono_gen",
+      "name": "tomosaki",
+      "handle": "@photono_gen",
+      "avatar": "assets/media/x/avatars/3fd3907f651a85b5.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1266059840649957376/KPNo17xB_200x200.jpg",
+      "profile_url": "https://x.com/photono_gen",
+      "verified": true,
+      "avatar_local": "assets/media/x/avatars/3fd3907f651a85b5.jpg"
+    },
+    "created_at": "2026-12-28T05:40:14.000Z",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "福井の高校で撮影した写真集が2月19日に発売予定です🙈",
+    "tags": [],
+    "media": [],
+    "url": "https://x.com/photono_gen/status/2137423357746495619",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    },
+    "text_zh": "在福井的高中拍摄的写真集预定于2月19日发售🙈"
+  },
+  {
+    "id": "x-2136778139699405164",
+    "platform": "x",
+    "author": {
+      "id": "x-photono_gen",
+      "name": "tomosaki",
+      "handle": "@photono_gen",
+      "avatar": "assets/media/x/avatars/3fd3907f651a85b5.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1266059840649957376/KPNo17xB_200x200.jpg",
+      "profile_url": "https://x.com/photono_gen",
+      "verified": true,
+      "avatar_local": "assets/media/x/avatars/3fd3907f651a85b5.jpg"
+    },
+    "created_at": "2026-12-26T10:56:22.000Z",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "喜欢夏天的理由，大概有八成，\n都在黄昏里。",
+    "tags": [],
+    "media": [
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HaI1_p9bYAAQnqs?format=jpg&name=large",
+        "alt": "",
+        "local": "assets/media/x/images/9f54865fc78d6ee8.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HaI1_p-aEAA-HM8?format=jpg&name=large",
+        "alt": "",
+        "local": "assets/media/x/images/739685807c239687.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HaI1_p7bQAEN0_z?format=jpg&name=large",
+        "alt": "",
+        "local": "assets/media/x/images/90af01f846d2b74b.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HaI1_p6bsAAktNp?format=jpg&name=large",
+        "alt": "",
+        "local": "assets/media/x/images/3b190a1e54bb9b9b.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HaI1_qAbMAANzoq?format=jpg&name=large",
+        "alt": "",
+        "local": "assets/media/x/images/2b5b21896dcc1457.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HaI1_p8bcAAr6lQ?format=jpg&name=large",
+        "alt": "",
+        "local": "assets/media/x/images/90be6a3db7ce3c0b.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HaI1_p7bcAAra0w?format=jpg&name=large",
+        "alt": "",
+        "local": "assets/media/x/images/113229caaf17aba2.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HaI1_qAawAAb7Zy?format=jpg&name=large",
+        "alt": "",
+        "local": "assets/media/x/images/c2e4a4af2ef3088f.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HaI1_qAasAAMdJB?format=jpg&name=large",
+        "alt": "",
+        "local": "assets/media/x/images/0bf3f6fec674b696.jpg"
+      }
+    ],
+    "url": "https://x.com/photono_gen/status/2136778139699405164",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    },
+    "text_zh": "有些下雪的日子，\n会让人不禁想说：“请不要融化。”"
+  },
+  {
+    "id": "x-2134602635684843798",
+    "platform": "x",
+    "author": {
+      "id": "x-photono_gen",
+      "name": "tomosaki",
+      "handle": "@photono_gen",
+      "avatar": "assets/media/x/avatars/3fd3907f651a85b5.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1266059840649957376/KPNo17xB_200x200.jpg",
+      "profile_url": "https://x.com/photono_gen",
+      "verified": true,
+      "avatar_local": "assets/media/x/avatars/3fd3907f651a85b5.jpg"
+    },
+    "created_at": "2026-12-20T10:51:42.000Z",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "哭了",
+    "tags": [],
+    "media": [],
+    "url": "https://x.com/photono_gen/status/2134602635684843798",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    },
+    "text_zh": "和大家一起拍的这些照片，至今仍是我的最爱。\n下次也请让我再去大学玩🫶"
+  },
+  {
+    "id": "x-2134237505822331260",
+    "platform": "x",
+    "author": {
+      "id": "x-photono_gen",
+      "name": "tomosaki",
+      "handle": "@photono_gen",
+      "avatar": "assets/media/x/avatars/3fd3907f651a85b5.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1266059840649957376/KPNo17xB_200x200.jpg",
+      "profile_url": "https://x.com/photono_gen",
+      "verified": true,
+      "avatar_local": "assets/media/x/avatars/3fd3907f651a85b5.jpg"
+    },
+    "created_at": "2026-12-19T10:40:48.000Z",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "有没有人在学生时代把伞摆成吨吨把的姿势，一边低声说着「我要咬死你」，一边模仿云雀恭弥？",
+    "tags": [],
+    "media": [],
+    "url": "https://x.com/photono_gen/status/2134237505822331260",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    },
+    "text_zh": "我负责了背景的摄影！！！！！！！"
+  },
+  {
+    "id": "x-2134492355847938375",
+    "platform": "x",
+    "author": {
+      "id": "x-photono_gen",
+      "name": "tomosaki",
+      "handle": "@photono_gen",
+      "avatar": "assets/media/x/avatars/3fd3907f651a85b5.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1266059840649957376/KPNo17xB_200x200.jpg",
+      "profile_url": "https://x.com/photono_gen",
+      "verified": true,
+      "avatar_local": "assets/media/x/avatars/3fd3907f651a85b5.jpg"
+    },
+    "created_at": "2026-12-20T03:33:29.000Z",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "喜欢夏天的理由，大概有八成，\n都在黄昏里。",
+    "tags": [],
+    "media": [
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HaI1_p9bYAAQnqs?format=jpg&name=large",
+        "alt": "",
+        "local": "assets/media/x/images/9f54865fc78d6ee8.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HaI1_p-aEAA-HM8?format=jpg&name=large",
+        "alt": "",
+        "local": "assets/media/x/images/739685807c239687.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HaI1_p7bQAEN0_z?format=jpg&name=large",
+        "alt": "",
+        "local": "assets/media/x/images/90af01f846d2b74b.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HaI1_p6bsAAktNp?format=jpg&name=large",
+        "alt": "",
+        "local": "assets/media/x/images/3b190a1e54bb9b9b.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HaI1_qAbMAANzoq?format=jpg&name=large",
+        "alt": "",
+        "local": "assets/media/x/images/2b5b21896dcc1457.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HaI1_p8bcAAr6lQ?format=jpg&name=large",
+        "alt": "",
+        "local": "assets/media/x/images/90be6a3db7ce3c0b.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HaI1_p7bcAAra0w?format=jpg&name=large",
+        "alt": "",
+        "local": "assets/media/x/images/113229caaf17aba2.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HaI1_qAawAAb7Zy?format=jpg&name=large",
+        "alt": "",
+        "local": "assets/media/x/images/c2e4a4af2ef3088f.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HaI1_qAasAAMdJB?format=jpg&name=large",
+        "alt": "",
+        "local": "assets/media/x/images/0bf3f6fec674b696.jpg"
+      }
+    ],
+    "url": "https://x.com/photono_gen/status/2134492355847938375",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    },
+    "text_zh": "哭了"
+  },
+  {
+    "id": "x-2134594397455204506",
+    "platform": "x",
+    "author": {
+      "id": "x-photono_gen",
+      "name": "tomosaki",
+      "handle": "@photono_gen",
+      "avatar": "assets/media/x/avatars/3fd3907f651a85b5.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1266059840649957376/KPNo17xB_200x200.jpg",
+      "profile_url": "https://x.com/photono_gen",
+      "verified": true,
+      "avatar_local": "assets/media/x/avatars/3fd3907f651a85b5.jpg"
+    },
+    "created_at": "2026-12-20T10:18:57.000Z",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "喜欢夏天的理由，大概有八成，\n都在黄昏里。",
+    "tags": [],
+    "media": [
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HaI1_p9bYAAQnqs?format=jpg&name=large",
+        "alt": "",
+        "local": "assets/media/x/images/9f54865fc78d6ee8.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HaI1_p-aEAA-HM8?format=jpg&name=large",
+        "alt": "",
+        "local": "assets/media/x/images/739685807c239687.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HaI1_p7bQAEN0_z?format=jpg&name=large",
+        "alt": "",
+        "local": "assets/media/x/images/90af01f846d2b74b.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HaI1_p6bsAAktNp?format=jpg&name=large",
+        "alt": "",
+        "local": "assets/media/x/images/3b190a1e54bb9b9b.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HaI1_qAbMAANzoq?format=jpg&name=large",
+        "alt": "",
+        "local": "assets/media/x/images/2b5b21896dcc1457.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HaI1_p8bcAAr6lQ?format=jpg&name=large",
+        "alt": "",
+        "local": "assets/media/x/images/90be6a3db7ce3c0b.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HaI1_p7bcAAra0w?format=jpg&name=large",
+        "alt": "",
+        "local": "assets/media/x/images/113229caaf17aba2.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HaI1_qAawAAb7Zy?format=jpg&name=large",
+        "alt": "",
+        "local": "assets/media/x/images/c2e4a4af2ef3088f.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HaI1_qAasAAMdJB?format=jpg&name=large",
+        "alt": "",
+        "local": "assets/media/x/images/0bf3f6fec674b696.jpg"
+      }
+    ],
+    "url": "https://x.com/photono_gen/status/2134594397455204506",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    },
+    "text_zh": "自己的作品成了AI的养分，在各种地方看到仿作，我的发帖动力也快没了。\n\n就在这时，这次有这么多人看到我的作品，给了我莫大的勇气。\n\n今后也要继续拍照"
+  },
+  {
+    "id": "x-2134592260616683769",
+    "platform": "x",
+    "author": {
+      "id": "x-photono_gen",
+      "name": "tomosaki",
+      "handle": "@photono_gen",
+      "avatar": "assets/media/x/avatars/3fd3907f651a85b5.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1266059840649957376/KPNo17xB_200x200.jpg",
+      "profile_url": "https://x.com/photono_gen",
+      "verified": true,
+      "avatar_local": "assets/media/x/avatars/3fd3907f651a85b5.jpg"
+    },
+    "created_at": "2026-12-20T10:10:28.000Z",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "泣いた",
+    "tags": [],
+    "media": [],
+    "url": "https://x.com/photono_gen/status/2134592260616683769",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    },
+    "text_zh": "一看到夏天的云，就忍不住想拍下来。"
+  },
+  {
+    "id": "x-2134250109882003888",
+    "platform": "x",
+    "author": {
+      "id": "x-photono_gen",
+      "name": "tomosaki",
+      "handle": "@photono_gen",
+      "avatar": "assets/media/x/avatars/3fd3907f651a85b5.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1266059840649957376/KPNo17xB_200x200.jpg",
+      "profile_url": "https://x.com/photono_gen",
+      "verified": true,
+      "avatar_local": "assets/media/x/avatars/3fd3907f651a85b5.jpg"
+    },
+    "created_at": "2026-12-19T11:30:53.000Z",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "有没有人在学生时代把伞摆成吨吨把的姿势，一边低声说着「我要咬死你」，一边模仿云雀恭弥？",
+    "tags": [],
+    "media": [],
+    "url": "https://x.com/photono_gen/status/2134250109882003888",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    },
+    "text_zh": "太兴奋了，打错字了。这次是不是也太棒了…⁇"
+  },
+  {
+    "id": "x-2133143065649160232",
+    "platform": "x",
+    "author": {
+      "id": "x-photono_gen",
+      "name": "tomosaki",
+      "handle": "@photono_gen",
+      "avatar": "assets/media/x/avatars/3fd3907f651a85b5.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1266059840649957376/KPNo17xB_200x200.jpg",
+      "profile_url": "https://x.com/photono_gen",
+      "verified": true,
+      "avatar_local": "assets/media/x/avatars/3fd3907f651a85b5.jpg"
+    },
+    "created_at": "2026-12-16T10:11:53.000Z",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "不过我也不知道。",
+    "tags": [],
+    "media": [],
+    "url": "https://x.com/photono_gen/status/2133143065649160232",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    },
+    "text_zh": "12月的放学后。"
+  },
+  {
+    "id": "x-2132424799100326276",
+    "platform": "x",
+    "author": {
+      "id": "x-photono_gen",
+      "name": "tomosaki",
+      "handle": "@photono_gen",
+      "avatar": "assets/media/x/avatars/3fd3907f651a85b5.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1266059840649957376/KPNo17xB_200x200.jpg",
+      "profile_url": "https://x.com/photono_gen",
+      "verified": true,
+      "avatar_local": "assets/media/x/avatars/3fd3907f651a85b5.jpg"
+    },
+    "created_at": "2026-12-14T10:37:45.000Z",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "背景照片由我负责拍摄了！！！！！！！！！！！",
+    "tags": [],
+    "media": [],
+    "url": "https://x.com/photono_gen/status/2132424799100326276",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    },
+    "text_zh": "等待的时间，也许就是思念的时间。"
+  },
+  {
+    "id": "x-2138806729533952389",
+    "platform": "x",
+    "author": {
+      "id": "x-tphuang",
+      "name": "tphuang",
+      "handle": "@tphuang",
+      "avatar": "assets/media/x/avatars/d16451c2bc623b65.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1941247081915559936/HzZR1oFr_200x200.jpg",
+      "profile_url": "https://x.com/tphuang",
+      "verified": true,
+      "avatar_local": "assets/media/x/avatars/d16451c2bc623b65.jpg"
+    },
+    "created_at": "2027-01-01T01:17:16.000Z",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "HW posted results of Atlas-650E using DeepInfer for DSV4.1-Flash. It reached single card inference of 5000+ tps, which is still noticeably lower than DS own figure of ~9k per card on 128 card rack.\n\n650E likely uses lower bin die & suffers from 8-card air-cooled server vs 64 card",
+    "tags": [],
+    "media": [
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/Ha6QYytXAAACvJM?format=jpg&name=large",
+        "alt": "",
+        "local": "assets/media/x/images/7b832f85cdfcd506.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/Ha6QZd8XUAAaj6J?format=png&name=large",
+        "alt": "",
+        "local": "assets/media/x/images/442e2fbe4c38d645.png"
+      },
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/Ha6Qcz0XAAEiYih?format=jpg&name=large",
+        "alt": "",
+        "local": "assets/media/x/images/3f571976edcde6ea.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/Ha6QczwWAAA0Zlt?format=jpg&name=large",
+        "alt": "",
+        "local": "assets/media/x/images/7ea0c87998e4e37b.jpg"
+      }
+    ],
+    "url": "https://x.com/tphuang/status/2138806729533952389",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    },
+    "text_zh": "HW 发布了使用 DeepInfer 在 Atlas-650E 上运行 DSV4.1-Flash 的测试结果。单卡推理达到了 5000+ tps，但仍明显低于 DS 在 128 卡机架上给出的每卡约 9k tps 的数据。\n\n650E 很可能使用了分档较低的芯片，而且采用的是 8 卡风冷服务器，而 DS 内部使用的是 64 卡全互联机架。但我认为，即便是 DS",
+    "source_lang": "en"
+  },
+  {
+    "id": "x-2138805561475072032",
+    "platform": "x",
+    "author": {
+      "id": "x-tphuang",
+      "name": "tphuang",
+      "handle": "@tphuang",
+      "avatar": "assets/media/x/avatars/d16451c2bc623b65.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1941247081915559936/HzZR1oFr_200x200.jpg",
+      "profile_url": "https://x.com/tphuang",
+      "verified": true,
+      "avatar_local": "assets/media/x/avatars/d16451c2bc623b65.jpg"
+    },
+    "created_at": "2027-01-01T01:12:37.000Z",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "We've had Xiaomi & MG report full yr sales so far.\n\nXiaomi reached 430k+ & MG was > 1.11m.\n\nKeep in mind that MG does a lot of oversea sales, so within China, the number would be a lot closer.",
+    "tags": [],
+    "media": [
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/Ha6QFiXXYAAXZRq?format=jpg&name=large",
+        "alt": "",
+        "local": "assets/media/x/images/cb54b5537ead31ce.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/Ha6QG1mXoAAy0pu?format=jpg&name=large",
+        "alt": "",
+        "local": "assets/media/x/images/3b9ca7ade008abf1.jpg"
+      }
+    ],
+    "url": "https://x.com/tphuang/status/2138805561475072032",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    },
+    "text_zh": "到目前为止，小米和名爵都已公布了全年销量。\n\n小米销量超过43万辆，名爵则超过111万辆。\n\n要记住，名爵有很大一部分销量来自海外，所以在中国市场，两者的销量差距会小得多。",
+    "source_lang": "en"
+  },
+  {
+    "id": "x-2138662596349735307",
+    "platform": "x",
+    "author": {
+      "id": "x-tphuang",
+      "name": "tphuang",
+      "handle": "@tphuang",
+      "avatar": "assets/media/x/avatars/d16451c2bc623b65.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1941247081915559936/HzZR1oFr_200x200.jpg",
+      "profile_url": "https://x.com/tphuang",
+      "verified": true,
+      "avatar_local": "assets/media/x/avatars/d16451c2bc623b65.jpg"
+    },
+    "created_at": "2026-12-31T15:44:32.000Z",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "MSM will never learn. Mistaking historical mkt share & Chinese stockpiling w/ dependence.\n\nJFS Lab earlier this year validated a fully domestic process including coater-developer. Chinese fabs prefer to use TEL equipment bc they are better than domestic options. That does not",
+    "tags": [],
+    "media": [
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/Ha4NGKfWgAAVtuy?format=jpg&name=large",
+        "alt": "",
+        "local": "assets/media/x/images/633f1c3a240072b4.jpg"
+      }
+    ],
+    "url": "https://x.com/tphuang/status/2138662596349735307",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    },
+    "text_zh": "主流媒体永远学不会。把历史上的市场份额和中国的囤货，误当成依赖。\n\nJFS Lab 今年早些时候验证了一套完全国产化的工艺，包括涂胶显影设备。中国晶圆厂更愿意使用东京电子（TEL）的设备，因为它们比国产设备更好。这并不意味着没有国产设备可选。\n\n早在 2025 年，DigiTimes",
+    "source_lang": "en",
+    "quoted": {
+      "author_name": "Kyle Chan",
+      "author_handle": "@kyleichan",
+      "url": "https://x.com/kyleichan/status/2138608294885298654",
+      "text": "“While ASML dominates advanced lithography, Japan's Tokyo Electron accounted in 2025 for 91% of the global market for machines that coat silicon wafers with light-sensitive chemicals and develop circuit patterns, according to company figures ‌based on ⁠Gartner's research.” https://www.reuters.com/world/china/china-reliant-foreign-chipmaking-gear-us-curbs-loom-records-show-2026-12-31/",
+      "source_lang": "en",
+      "created_at": "2026-12-31T20:08:45+08:00"
+    }
+  },
+  {
+    "id": "x-2138641184507429192",
+    "platform": "x",
+    "author": {
+      "id": "x-tphuang",
+      "name": "tphuang",
+      "handle": "@tphuang",
+      "avatar": "assets/media/x/avatars/d16451c2bc623b65.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1941247081915559936/HzZR1oFr_200x200.jpg",
+      "profile_url": "https://x.com/tphuang",
+      "verified": true,
+      "avatar_local": "assets/media/x/avatars/d16451c2bc623b65.jpg"
+    },
+    "created_at": "2026-12-31T14:19:27.000Z",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "到目前为止，小米和名爵都已公布了全年销量。\n\n小米销量超过43万辆，名爵则超过111万辆。\n\n要记住，名爵有很大一部分销量来自海外，所以在中国市场，两者的销量差距会小得多。",
+    "tags": [],
+    "media": [
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/Ha6QFiXXYAAXZRq?format=jpg&name=large",
+        "alt": "",
+        "local": "assets/media/x/images/cb54b5537ead31ce.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/Ha6QG1mXoAAy0pu?format=jpg&name=large",
+        "alt": "",
+        "local": "assets/media/x/images/3b9ca7ade008abf1.jpg"
+      }
+    ],
+    "url": "https://x.com/tphuang/status/2138641184507429192",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    },
+    "text_zh": "在西太平洋冲突中，初期的防御重点将放在关岛。但考虑到拦截弹短缺，关岛很可能无法得到有效防御。你还得预计达尔文、迪戈加西亚和阿拉斯加也会参与作战。\n\n我预计中国大陆的基地会遭到攻击，阿拉斯加也会遭到反击。视局势升级的程度，檀香山和圣迭戈的主要海军基地也会成为合理的打击目标。",
+    "source_lang": "en",
+    "quoted": {
+      "author_name": "Angelica 🌐⚛️🇹🇼🇨🇳🇺🇸",
+      "author_handle": "@AngelicaOung",
+      "url": "https://x.com/AngelicaOung/status/2138282296562315285",
+      "text": "If the US ever hits China’s mainland then the US homeland will be hit in response. Of course, this can never happen so America will be limited in how it can response to America bases in the apac area.\n\nAt least, this is what the Pentagons latest China report suggests.",
+      "source_lang": "en",
+      "created_at": "2026-12-30T22:33:21+08:00"
+    }
+  },
+  {
+    "id": "x-2138637169480839578",
+    "platform": "x",
+    "author": {
+      "id": "x-tphuang",
+      "name": "tphuang",
+      "handle": "@tphuang",
+      "avatar": "assets/media/x/avatars/d16451c2bc623b65.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1941247081915559936/HzZR1oFr_200x200.jpg",
+      "profile_url": "https://x.com/tphuang",
+      "verified": true,
+      "avatar_local": "assets/media/x/avatars/d16451c2bc623b65.jpg"
+    },
+    "created_at": "2026-12-31T14:03:29.000Z",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "比亚迪半导继续开发更多自有产品。它已推出完全自主研发的DMS摄像头模组，已装车100万辆，覆盖100万像素和200万像素档位。\n\n采用940纳米红外LED照明、窄带滤光片，以及自主研发的CIS和SerDes芯片。",
+    "tags": [],
+    "media": [
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/Ha3z7g8XgAE6Jsy?format=jpg&name=large",
+        "alt": "",
+        "local": "assets/media/x/images/cd6d89ea61ea554e.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/Ha3z7hDWUAAo2-E?format=png&name=large",
+        "alt": "",
+        "local": "assets/media/x/images/0eb34acd2f83d74b.png"
+      }
+    ],
+    "url": "https://x.com/tphuang/status/2138637169480839578",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    },
+    "text_zh": "Solvan Space 在这里的创新具有巨大的太空应用潜力。太阳能是太空能源的核心。更灵活、更便宜的太阳能电池阵列能降低卫星的成本和重量。\n\n这项技术与电池不仅对卫星很重要，对未来的太空殖民地也很重要。",
+    "source_lang": "en",
+    "quoted": {
+      "author_name": "Outer Space Today",
+      "author_handle": "@outerspacetoday",
+      "url": "https://x.com/outerspacetoday/status/2138010781853564998",
+      "text": "BREAKING: China’s Solvan Space says it has repeatedly unrolled, retracted and redeployed a flexible solar array in orbit, claiming a world first for commercial spaceflight.\n\nThe system rolls up rather than folding, and can adjust how far it extends.\n\nThat could let future spacecraft generate power with large arrays, then pack them away for maneuvers or before returning to Earth. https://x.com/CNSpaceflight/status/2138004346520699087/video/1",
+      "source_lang": "en",
+      "created_at": "2026-12-30T04:34:27+08:00",
+      "images": [
+        {
+          "type": "image",
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2138004134196555776/img/YA6gJiFEBf94H8oh.jpg",
+          "local": "assets/media/x/images/b5c5edbbce458bb1.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "x-2138632955815694546",
+    "platform": "x",
+    "author": {
+      "id": "x-tphuang",
+      "name": "tphuang",
+      "handle": "@tphuang",
+      "avatar": "assets/media/x/avatars/d16451c2bc623b65.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1941247081915559936/HzZR1oFr_200x200.jpg",
+      "profile_url": "https://x.com/tphuang",
+      "verified": true,
+      "avatar_local": "assets/media/x/avatars/d16451c2bc623b65.jpg"
+    },
+    "created_at": "2026-12-31T13:46:45.000Z",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "据说，我们是有史以来最富裕的经济体，但全球70%的血浆出口（价值58亿美元）来自美国公民的身体。现在，我们还成了全球主要的器官来源地？\n\n+ 我们靠在全球市场上以最低的平均售价出售来“赢”。这就是中国和欧洲从美国人那里购买这么多血液的原因吗？",
+    "tags": [],
+    "media": [
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HazI0UhWcAAY7b4?format=jpg&name=large",
+        "alt": "",
+        "local": "assets/media/x/images/d3ebafa2e04e4f1e.jpg"
+      }
+    ],
+    "url": "https://x.com/tphuang/status/2138632955815694546",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    },
+    "text_zh": "央视报道了2026年与AI算力相关的出口热潮，尤其是集成电路、液冷、高速光模块和存储产品等领域。\n\n一些高速光模块制造商的出口额同比增幅超过100倍。这推动了中国各地的产能扩张。现在，如果他们只是切断对Coherent的InP出口呢。",
+    "source_lang": "en"
+  },
+  {
+    "id": "x-2138634875309547745",
+    "platform": "x",
+    "author": {
+      "id": "x-tphuang",
+      "name": "tphuang",
+      "handle": "@tphuang",
+      "avatar": "assets/media/x/avatars/d16451c2bc623b65.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1941247081915559936/HzZR1oFr_200x200.jpg",
+      "profile_url": "https://x.com/tphuang",
+      "verified": true,
+      "avatar_local": "assets/media/x/avatars/d16451c2bc623b65.jpg"
+    },
+    "created_at": "2026-12-31T13:54:22.000Z",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "在西太平洋冲突中，初期的防御重点将放在关岛。但考虑到拦截弹短缺，关岛很可能无法得到有效防御。你还得预计达尔文、迪戈加西亚和阿拉斯加也会参与作战。\n\n我预计中国大陆的基地会遭到攻击，阿拉斯加也会遭到反击。视局势升级的程度，檀香山和圣迭戈的主要海军基地也会成为合理的打击目标。",
+    "tags": [],
+    "media": [
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/Ha3z7g8XgAE6Jsy.jpg?name=orig",
+        "alt": "",
+        "local": "assets/media/x/images/b8714dce026ddecc.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/Ha3z7hDWUAAo2-E.png?name=orig",
+        "alt": "",
+        "local": "assets/media/x/images/9da4997d6f59f1c6.png"
+      }
+    ],
+    "url": "https://x.com/tphuang/status/2138634875309547745",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    },
+    "text_zh": "比亚迪半导继续开发更多自有产品。它已推出完全自主研发的DMS摄像头模组，已装车100万辆，覆盖100万像素和200万像素档位。\n\n采用940纳米红外LED照明、窄带滤光片，以及自主研发的CIS和SerDes芯片。",
+    "source_lang": "en"
+  },
+  {
+    "id": "x-2138635556611584415",
+    "platform": "x",
+    "author": {
+      "id": "x-tphuang",
+      "name": "tphuang",
+      "handle": "@tphuang",
+      "avatar": "assets/media/x/avatars/d16451c2bc623b65.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1941247081915559936/HzZR1oFr_200x200.jpg",
+      "profile_url": "https://x.com/tphuang",
+      "verified": true,
+      "avatar_local": "assets/media/x/avatars/d16451c2bc623b65.jpg"
+    },
+    "created_at": "2026-12-31T13:57:05.000Z",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "Solvan Space 在这里的创新具有巨大的太空应用潜力。太阳能是太空能源的核心。更灵活、更便宜的太阳能电池阵列能降低卫星的成本和重量。\n\n这项技术与电池不仅对卫星很重要，对未来的太空殖民地也很重要。",
+    "tags": [],
+    "media": [
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/Ha310gpW8AEVbS7?format=jpg&name=large",
+        "alt": "",
+        "local": "assets/media/x/images/6342f012ab1d18f6.jpg"
+      }
+    ],
+    "url": "https://x.com/tphuang/status/2138635556611584415",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    },
+    "text_zh": "Horizon 与 Nvidia 的对比。注意，Nvidia 的销售额已降至 6 月的 55%，而 Horizon 在同一时期几乎增长了 3 倍。这一切都发生在整体市场仍在增长的背景下。",
+    "source_lang": "en",
+    "quoted": {
+      "author_name": "tphuang",
+      "author_handle": "@tphuang",
+      "url": "https://x.com/tphuang/status/2138053258945954275",
+      "text": "China's ADAS chip mkt Apr vs Nov:\nIn Apr, it was 49.8 vs 13.6% for Nvidia vs Horizon.\nIn Nov, it was 29.6 vs 18.8% in Horizon's favor & HW also climbed to 13.6% from 9.6%\nXPeng, Li Auto & NIO are all scaling up also.\nThis is how quickly you can lose a mkt.",
+      "source_lang": "en",
+      "created_at": "2026-12-30T07:23:14+08:00",
+      "images": [
+        {
+          "type": "image",
+          "url": "https://pbs.twimg.com/media/HavjwYGXUAAnQoi.jpg?name=orig",
+          "local": "assets/media/x/images/d255fa5d09102987.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://pbs.twimg.com/media/HavjwYAXEAAIqca.jpg?name=orig",
+          "local": "assets/media/x/images/d646b4528401dbb4.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "x-2138375765645213714",
+    "platform": "x",
+    "author": {
+      "id": "x-tphuang",
+      "name": "tphuang",
+      "handle": "@tphuang",
+      "avatar": "assets/media/x/avatars/d16451c2bc623b65.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1941247081915559936/HzZR1oFr_200x200.jpg",
+      "profile_url": "https://x.com/tphuang",
+      "verified": true,
+      "avatar_local": "assets/media/x/avatars/d16451c2bc623b65.jpg"
+    },
+    "created_at": "2026-12-30T20:44:46.000Z",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "据说，我们是有史以来最富裕的经济体，但全球70%的血浆出口（价值58亿美元）来自美国公民的身体。现在，我们还成了全球主要的器官来源地？\n\n+ 我们靠在全球市场上以最低的平均售价出售来“赢”。这就是中国和欧洲从美国人那里购买这么多血液的原因吗？",
+    "tags": [],
+    "media": [
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HazI0UhWcAAY7b4?format=jpg&name=large",
+        "alt": "",
+        "local": "assets/media/x/images/d3ebafa2e04e4f1e.jpg"
+      }
+    ],
+    "url": "https://x.com/tphuang/status/2138375765645213714",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    },
+    "text_zh": "上海2030年的主要经济目标：\n智能算力达到500 EFLOPS FP-16\n实现6G商用\n太空中拥有超过3000颗卫星的星座，传输能力达150+ Tbps\n400G/800G光网络连接AIDC\n支持100亿参数大语言模型训练\nL4级自治电信网络",
+    "source_lang": "en"
+  },
+  {
+    "id": "x-2138297840363278658",
+    "platform": "x",
+    "author": {
+      "id": "x-tphuang",
+      "name": "tphuang",
+      "handle": "@tphuang",
+      "avatar": "assets/media/x/avatars/d16451c2bc623b65.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1941247081915559936/HzZR1oFr_200x200.jpg",
+      "profile_url": "https://x.com/tphuang",
+      "verified": true,
+      "avatar_local": "assets/media/x/avatars/d16451c2bc623b65.jpg"
+    },
+    "created_at": "2026-12-30T15:35:07.000Z",
+    "source": "",
+    "location": "",
+    "title": "",
+    "text": "国轩高科已与零跑汽车签署合同，未来3年将向其供应100 GWh汽车电池。过去6年，国轩高科已向零跑交付了超过50 GWh的电池。\n\n这是国轩高科与一家正在崛起的汽车制造商达成的一笔大订单",
+    "tags": [],
+    "media": [
+      {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HayfJf2XMAAFeiH?format=jpg&name=large",
+        "alt": "",
+        "local": "assets/media/x/images/285c8321becdcff1.jpg"
+      }
+    ],
+    "url": "https://x.com/tphuang/status/2138297840363278658",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "bookmarks": 0
+    },
+    "text_zh": "比亚迪在挪威12月前28天的交付量已达1944辆，目前在当地市场的份额升至6.2%。它刚刚在当地推出了搭载115千瓦时刀片电池的Atto 8/唐L。比亚迪计划到2027年在北欧建成700座闪充站（其中挪威100座），以推动其量产应用。",
+    "source_lang": "en"
   }
 ]
