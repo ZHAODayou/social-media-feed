@@ -247,14 +247,14 @@
             .slice(0, 9)
             .map((it, i) => {
               const src = escapeHtml(getMediaSrc(it));
-              return `<img src="${src}" alt="${escapeHtml(it.alt || "")}" loading="lazy" data-lightbox="${src}" data-idx="${i}" />`;
+              return `<img src="${imgs.length > 1 && it.preview_local ? escapeHtml(it.preview_local) : src}" alt="${escapeHtml(it.alt || "")}" loading="lazy" data-lightbox="${src}" data-idx="${i}" />`;
             })
             .join("")}
         </div>`
       : "";
 
     const quoteHtml =
-      post.quoted && post.quoted.text
+      post.quoted && (post.quoted.text || post.quoted.images?.length)
         ? (() => {
             const q = post.quoted;
             const qAuthor = q.author_name
@@ -273,7 +273,7 @@
                     .slice(0, 9)
                     .map((it, i) => {
                       const src = escapeHtml(getMediaSrc(it));
-                      return `<img src="${src}" alt="" loading="lazy" data-lightbox="${src}" data-idx="${i}" />`;
+                      return `<img src="${qImgs.length > 1 && it.preview_local ? escapeHtml(it.preview_local) : src}" alt="" loading="lazy" data-lightbox="${src}" data-idx="${i}" />`;
                     })
                     .join("")}
                 </div>`

@@ -81,7 +81,7 @@ def build_rss_html(post: dict[str, Any], base_url: str) -> str:
             )
 
     quoted = post.get("quoted")
-    if isinstance(quoted, dict) and (quoted.get("text") or quoted.get("text_zh")):
+    if isinstance(quoted, dict) and (quoted.get("text") or quoted.get("text_zh") or quoted.get("images")):
         q_name = html.escape(quoted.get("author_name") or "")
         q_handle = html.escape(quoted.get("author_handle") or "")
         q_zh = (quoted.get("text_zh") or "").strip()
@@ -230,16 +230,11 @@ def prune_old_posts_and_media(
             val = a.get(key) or ""
             if val.startswith("assets/media/"):
                 referenced.add((SITE_DIR / val).resolve())
-        for item in p.get("media") or []:
+        quoted = p.get("quoted") or {}
+        for item in (p.get("media") or []) + (quoted.get("images") or []):
             if isinstance(item, dict):
-                val = item.get("local") or ""
-                if val.startswith("assets/media/"):
-                    referenced.add((SITE_DIR / val).resolve())
-        quoted = p.get("quoted")
-        if isinstance(quoted, dict):
-            for item in quoted.get("images") or []:
-                if isinstance(item, dict):
-                    val = item.get("local") or ""
+                for key in ("local", "preview_local"):
+                    val = item.get(key) or ""
                     if val.startswith("assets/media/"):
                         referenced.add((SITE_DIR / val).resolve())
 

@@ -238,20 +238,57 @@ def enrich_x_posts(posts: list[dict[str, Any]]) -> int:
     return enriched
 
 
+def jpeg_size(path: Path) -> tuple[int, int]:
+    """Read the JPEG frame header without decoding the image."""
+    with path.open("rb") as stream:
+        if stream.read(2) != b"\xff\xd8":
+            return 0, 0
+        while stream.read(1) == b"\xff":
+            marker = stream.read(1)
+            while marker == b"\xff":
+                marker = stream.read(1)
+            size = int.from_bytes(stream.read(2), "big")
+            if size < 2 or marker in (b"\xda", b"\xd9"):
+                break
+            if marker in (b"\xc0", b"\xc1", b"\xc2"):
+                frame = stream.read(5)
+                if len(frame) == 5:
+                    return int.from_bytes(frame[3:5], "big"), int.from_bytes(frame[1:3], "big")
+                break
+            stream.seek(size - 2, 1)
+    return 0, 0
+
+
 def upgrade_weibo_image(item: dict[str, Any]) -> bool:
-    """Use the higher-resolution feed image, falling back to the source on failure."""
+    """Keep a small grid preview and prefer a larger landscape JPEG when available."""
     url = item.get("url") or ""
-    preferred = re.sub(
-        r"^(https?://wx\d+\.sinaimg\.cn/)(?:orj360|orj480|thumb150|bmiddle)/",
-        r"\g<1>mw690/", url, flags=re.I,
-    )
-    if preferred == url:
+    if not re.match(r"^https?://wx\d+\.sinaimg\.cn/", url, re.I):
         return False
-    local = download_image(preferred, "weibo", "images")
-    if not local:
+    preferred = re.sub(r"/(?:orj360|orj480|thumb150|bmiddle)/", "/mw690/", url, count=1)
+    if "/mw690/" not in preferred:
         return False
-    item.update(url=preferred, local=local)
-    return True
+    site = ROOT / "site"
+    local = item.get("local")
+    downloaded = False
+    if preferred != url or not local or not (site / local).is_file():
+        local = download_image(preferred, "weibo", "images")
+        if not local:
+            return False
+        item.update(url=preferred, local=local)
+        downloaded = True
+
+    width, height = jpeg_size(site / local)
+    # A smaller source already fits in mw690 without downscaling.
+    if width < 690 or not width > height > 0:
+        return downloaded
+    high_url = preferred.replace("/mw690/", "/mw2000/", 1)
+    high = download_image(high_url, "weibo", "images")
+    if high:
+        w, h = jpeg_size(site / high)
+        if w > width and h >= height and abs(w * height - h * width) <= w * height * 0.02:
+            item.update(url=high_url, local=high, preview_local=local)
+            return True
+    return downloaded
 
 
 def mirror_posts() -> None:
