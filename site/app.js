@@ -165,13 +165,15 @@
     return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())} ${pad(d.getHours())}:${pad(d.getMinutes())}`;
   };
 
+  const regionName = (value) => (value || "").trim().replace(/^(?:(?:发布于|IP\s*属地)\s*[:：]?\s*)+/i, "");
+
   const xhsMeta = (post) => {
     const time = post.created_at ? new Date(post.created_at) : null;
     const stamp = post.time_unverified ? "发布时间未核实" : time && !Number.isNaN(time.getTime())
       ? time.toLocaleString("sv-SE", { timeZone: "Asia/Shanghai", year: "numeric", month: "2-digit",
           day: "2-digit", hour: "2-digit", minute: "2-digit" })
       : "";
-    return [stamp, post.location && `IP 属地：${post.location}`].filter(Boolean).map(escapeHtml).join(" · ");
+    return [stamp, regionName(post.location)].filter(Boolean).map(escapeHtml).join(" · ");
   };
 
   const getMediaSrc = (item) => {
@@ -295,7 +297,7 @@
                 <a class="author-link" href="${escapeHtml(a.profile_url || post.url || "#")}" target="_blank" rel="noopener noreferrer">${escapeHtml(a.name || "微博用户")}</a>
                 ${a.verified ? '<span class="weibo-v" title="认证">V</span>' : ""}
               </div>
-              <div class="weibo-meta">${[formatTime(post.created_at), post.location && `发布于${post.location}`, post.source && `来自 ${post.source}`].filter(Boolean).map(escapeHtml).join(" · ")}</div>
+              <div class="weibo-meta">${[formatTime(post.created_at), regionName(post.location), post.source && `来自 ${post.source}`].filter(Boolean).map(escapeHtml).join(" · ")}</div>
             </div>
           </div>
           <div style="display:flex;align-items:center;gap:6px;">
