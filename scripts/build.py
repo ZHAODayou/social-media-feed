@@ -102,6 +102,13 @@ def build_rss_html(post: dict[str, Any], base_url: str) -> str:
             f"<strong>{q_name}</strong> {q_handle}<br>{q_body}{''.join(q_imgs_html)}</blockquote>"
         )
 
+    card = post.get("link_card") or {}
+    if post.get("platform") == "x" and card:
+        href = card.get("url") or post.get("url") or ""
+        if href.startswith(("https://", "http://")):
+            parts.append(f'<p><a href="{html.escape(href)}">{html.escape(card.get("title") or href)}</a></p>')
+        if card.get("summary"):
+            parts.append(f'<p>{html.escape(card["summary"])}</p>')
     origin = post.get("url") or ""
     if origin:
         platform = PLATFORM_LABELS.get(post.get("platform", ""), post.get("platform", ""))
@@ -145,6 +152,8 @@ def generate_rss(site_cfg: dict[str, Any], posts: list[dict[str, Any]]) -> str:
         platform = PLATFORM_LABELS.get(post.get("platform", ""), post.get("platform", ""))
         author_name = (post.get("author") or {}).get("name") or "未知博主"
         raw_title = (post.get("title") or "").strip()
+        if post.get("platform") == "x" and not post.get("text"):
+            raw_title = raw_title or (post.get("link_card") or {}).get("title", "")
         if not raw_title:
             first_line = ((post.get("text") or "").strip().splitlines() or ["新帖子"])[0]
             raw_title = first_line[:60] + ("…" if len(first_line) > 60 else "")
@@ -213,6 +222,9 @@ def prune_old_posts_and_media(
             if val.startswith("assets/media/"):
                 referenced.add((SITE_DIR / val).resolve())
     for p in kept:
+        thumb = (p.get("link_card") or {}).get("thumbnail_local") or ""
+        if thumb.startswith("assets/media/"):
+            referenced.add((SITE_DIR / thumb).resolve())
         a = p.get("author") or {}
         for key in ("avatar", "avatar_local"):
             val = a.get(key) or ""

@@ -191,30 +191,16 @@
     return `<span class="avatar avatar-${escapeHtml(platformClass)}">${escapeHtml(name.slice(0, 1).toUpperCase())}</span>`;
   };
 
-  const renderWeiboCard = (post) => {
-    const a = post.author || {};
-    const imgs = (post.media || []).filter((x) => (x.type || "image") === "image");
-    const gridHtml = imgs.length
-      ? `<div class="weibo-grid count-${Math.min(imgs.length, 9)}" data-gallery="outer">
-          ${imgs
-            .slice(0, 9)
-            .map((it, i) => {
-              const src = escapeHtml(getMediaSrc(it));
-              return `<img src="${src}" alt="${escapeHtml(it.alt || "")}" loading="lazy" data-lightbox="${src}" data-idx="${i}" />`;
-            })
-            .join("")}
-        </div>`
-      : "";
-
+  const renderLinkCards = (post) => {
     const linkCards = Array.isArray(post.link_cards)
       ? post.link_cards
       : post.link_card
         ? [post.link_card]
         : [];
-    const linkCardsHtml = linkCards
+    return linkCards
       .filter((lc) => lc && (lc.url || lc.title))
       .map((lc) => {
-        const href = escapeHtml(lc.url || post.url || "#");
+        const href = escapeHtml(/^https?:\/\//i.test(lc.url || "") ? lc.url : post.url || "#");
         const title = escapeHtml(lc.title || lc.domain || lc.url || "查看链接");
         const summary = lc.summary ? `<div class="weibo-link-summary">${escapeHtml(lc.summary)}</div>` : "";
         let domain = lc.domain || "";
@@ -239,6 +225,22 @@
         </a>`;
       })
       .join("");
+  };
+
+  const renderWeiboCard = (post) => {
+    const a = post.author || {};
+    const imgs = (post.media || []).filter((x) => (x.type || "image") === "image");
+    const gridHtml = imgs.length
+      ? `<div class="weibo-grid count-${Math.min(imgs.length, 9)}" data-gallery="outer">
+          ${imgs
+            .slice(0, 9)
+            .map((it, i) => {
+              const src = escapeHtml(getMediaSrc(it));
+              return `<img src="${src}" alt="${escapeHtml(it.alt || "")}" loading="lazy" data-lightbox="${src}" data-idx="${i}" />`;
+            })
+            .join("")}
+        </div>`
+      : "";
 
     const quoteHtml =
       post.quoted && post.quoted.text
@@ -294,7 +296,7 @@
         </div>
         <div class="weibo-body">${formatRichText(post.text || "")}</div>
         ${quoteHtml}
-        ${linkCardsHtml}
+        ${renderLinkCards(post)}
         ${gridHtml}
       </article>
     `;
@@ -463,6 +465,7 @@
               </div>
             </div>
             ${renderXTextBlock(post.text || "", post.text_zh || "", post.source_lang || "")}
+            ${renderLinkCards(post)}
             ${quoteHtml}
             ${gridHtml}
           </div>

@@ -681,6 +681,26 @@ def extract_x_source_lang(btn_locator: Any, text_el: Any) -> str:
     return ""
 
 
+def extract_x_card(tw: Any) -> dict[str, str] | None:
+    card = tw.locator('[data-testid="card.wrapper"]').first
+    if not card.count():
+        return None
+    info = card.evaluate("""el => ({
+        text: el.innerText,
+        url: el.querySelector('a[href]')?.href || '',
+        thumbnail: el.querySelector('img[src*="pbs.twimg.com/card_img/"]')?.src || ''
+    })""")
+    lines = [line.strip() for line in info["text"].splitlines() if line.strip()]
+    domain = lines.pop(0) if lines and re.fullmatch(r"[\w.-]+\.\w+", lines[0]) else ""
+    return {
+        "title": lines[0] if lines else domain or "查看原帖中的链接",
+        "summary": " ".join(lines[1:]),
+        "domain": domain,
+        "url": info["url"] if info["url"].startswith(("https://", "http://")) else "",
+        "thumbnail": info["thumbnail"],
+    }
+
+
 def scrape_x_creator(page: Page, blogger: dict[str, Any], known: set[str]) -> tuple[list[dict[str, Any]], str | None]:
     profile_url = blogger["profile_url"]
     page.goto(profile_url, wait_until="domcontentloaded", timeout=30000)
@@ -796,6 +816,9 @@ def scrape_x_creator(page: Page, blogger: dict[str, Any], known: set[str]) -> tu
                 "text": text,
                 "image_urls": image_urls,
             }
+            card = extract_x_card(tw)
+            if card:
+                post_obj["link_card"] = card
             if text_zh:
                 post_obj["text_zh"] = align_x_zh_url_newlines(text, text_zh)
             if source_lang:

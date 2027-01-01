@@ -1118,6 +1118,24 @@ a {
   font-weight: 500;
 }
 
+.card-x .weibo-link-card {
+  margin: 8px 0 0;
+  align-items: center;
+  overflow-wrap: anywhere;
+}
+
+.card-x .weibo-link-title {
+  -webkit-line-clamp: 3;
+}
+
+.card-x .weibo-link-domain {
+  color: var(--x-blue);
+}
+
+.card-x .weibo-link-card:hover {
+  border-color: var(--x-blue);
+}
+
 .x-quote-media {
   margin-top: 8px;
 }

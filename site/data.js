@@ -988,6 +988,14 @@ window.__FEED_DATA__ = {
         "comments": 0,
         "reposts": 0,
         "bookmarks": 0
+      },
+      "link_card": {
+        "title": "591.【財經時事放大鏡】回顧 2026＆2027 年展望",
+        "summary": "▍回顧 2026 年 01:41 回顧 2026 年成功捕捉到的題材：Agentic AI。 14:43 機器人＆物理 AI。 ...",
+        "domain": "youtube.com",
+        "url": "https://www.youtube.com/watch?v=lelpnxE2Glc",
+        "thumbnail": "https://pbs.twimg.com/card_img/2138933800323387392/7fL8mYvd?format=jpg&name=240x240",
+        "thumbnail_local": "assets/media/x/images/c499a20e1c53dec7.jpg"
       }
     },
     {

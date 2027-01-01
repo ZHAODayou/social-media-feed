@@ -116,7 +116,8 @@ def enrich_x_posts(posts: list[dict[str, Any]]) -> int:
             or not post["quoted"].get("text_zh")
             or bool(post["quoted"].get("source_lang"))
         )
-        if has_media and has_time and has_quoted and has_lang:
+        card = post.get("link_card") or {}
+        if has_media and has_time and has_quoted and has_lang and not (card and not card.get("url")):
             continue
 
         # Only query recent posts (<= 3 days) or posts missing created_at
@@ -147,6 +148,15 @@ def enrich_x_posts(posts: list[dict[str, Any]]) -> int:
             continue
 
         changed = False
+        body = (tweet.get("text") or "").strip()
+        if card and not card.get("url"):
+            urls = re.findall(r"https?://[^\s]+", body)
+            if len(urls) == 1:
+                card["url"] = urls[0]
+                changed = True
+        if body and not (post.get("text") or card or has_media or has_quoted):
+            post["text"] = body
+            changed = True
         if not has_time and tweet.get("created_timestamp"):
             post["created_at"] = datetime.fromtimestamp(
                 int(tweet["created_timestamp"]), tz=CST
@@ -276,6 +286,13 @@ def mirror_posts() -> None:
                     downloaded += 1
                 else:
                     failed += 1
+
+        card = post.get("link_card") or {}
+        thumb = card.get("thumbnail") or ""
+        if platform == "x" and thumb.startswith("https://pbs.twimg.com/card_img/") and not card.get("thumbnail_local"):
+            local = download_image(thumb, platform, "images")
+            if local:
+                card["thumbnail_local"] = local
 
         # Mirror post media
         media_list = post.get("media") or []
