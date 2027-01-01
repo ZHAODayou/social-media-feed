@@ -11,6 +11,7 @@ import argparse
 import json
 import re
 import sys
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 from urllib.parse import parse_qs, unquote, urlparse
@@ -51,6 +52,28 @@ def is_login_or_captcha(url: str, title: str = "", body_hint: str = "") -> bool:
     if any(k in t for k in ("captcha", "verify", "安全验证", "人机验证")):
         return True
     return False
+
+
+def xhs_metadata(note: dict[str, Any], date_label: str) -> tuple[str, str]:
+    # The visible date can be an edit time. Prefer the original publication timestamp.
+    location = (note.get("ipLocation") or "").strip()
+    label = date_label.strip()
+    match = re.fullmatch(
+        r"((?:编辑于\s*|发布于\s*)?(?:刚刚|\d+\s*(?:秒|分钟|小时|天)前|"
+        r"(?:今天|昨天|前天|(?:\d{4}-)?\d{1,2}-\d{1,2})(?:\s+\d{1,2}:\d{2})?))"
+        r"\s+([^\s\d:]+)", label
+    )
+    if match:
+        label, region = match.groups()
+        if not location and region != "已编辑":
+            location = region
+    stamp = note.get("time")
+    if str(stamp).isdigit() and len(str(stamp)) in (10, 13):
+        seconds = int(stamp) // (1000 if len(str(stamp)) == 13 else 1)
+        label = datetime.fromtimestamp(seconds, timezone(timedelta(hours=8))).isoformat()
+    elif label.startswith("编辑于"):
+        label = ""
+    return label, location
 
 
 def scrape_weibo_creator(page: Page, blogger: dict[str, Any], known: set[str]) -> tuple[list[dict[str, Any]], str | None]:
@@ -144,6 +167,10 @@ def scrape_weibo_creator(page: Page, blogger: dict[str, Any], known: set[str]) -
         time_el = page.locator("a[class*='head-info_time'], a[href*='/" + pid.replace("weibo-", "") + "']").first
         if time_el.count() > 0:
             created_at = (time_el.get_attribute("title") or time_el.text_content() or "").strip()
+
+        # Capture the outer post's region before following any repost links.
+        region = page.locator('[title^="发布于"][class*="_ip_"]').first
+        location = (region.get_attribute("title") or "").removeprefix("发布于").strip() if region.count() else ""
 
         # Main text (strictly scoped to text element, never the outer container with video player)
         text = ""
@@ -275,6 +302,7 @@ def scrape_weibo_creator(page: Page, blogger: dict[str, Any], known: set[str]) -
             "id": pid,
             "url": post_url,
             "created_at": created_at,
+            "location": location,
             "text": text,
             "image_urls": image_urls,
         }
@@ -347,20 +375,21 @@ def scrape_xhs_creator(page: Page, blogger: dict[str, Any], known: set[str]) -> 
         desc = ""
         note_id = pid.replace("xhs-", "", 1)
         try:
-            state_desc = page.evaluate(
+            note = page.evaluate(
                 """(nid) => {
                     const st = window.__INITIAL_STATE__;
                     const map = st?.note?.noteDetailMap;
-                    if (!map) return '';
+                    if (!map) return {};
                     const entry = map[nid] || Object.values(map).find(v => v?.note?.noteId === nid);
-                    return entry?.note?.desc || '';
+                    const n = entry?.note;
+                    if (!n || n.noteId !== nid) return {};
+                    return {desc: n.desc, time: n.time, ipLocation: n.ipLocation};
                 }""",
                 note_id,
             )
-            if state_desc:
-                desc = state_desc.strip()
+            desc = (note.get("desc") or "").strip()
         except Exception:
-            pass
+            note = {}
         if not desc and page.locator("#detail-desc").count() > 0:
             desc = (page.locator("#detail-desc").first.inner_text() or "").strip()
 
@@ -368,6 +397,7 @@ def scrape_xhs_creator(page: Page, blogger: dict[str, Any], known: set[str]) -> 
         date_el = page.locator(".bottom-container .date, .date").first
         if date_el.count() > 0:
             created_at = (date_el.text_content() or "").strip()
+        created_at, location = xhs_metadata(note, created_at)
 
         image_urls: list[str] = []
         note_id = pid.replace("xhs-", "", 1)
@@ -424,6 +454,7 @@ def scrape_xhs_creator(page: Page, blogger: dict[str, Any], known: set[str]) -> 
             "id": pid,
             "url": detail_url,
             "created_at": created_at,
+            "location": location,
             "title": title,
             "text": desc,
             "image_urls": image_urls,

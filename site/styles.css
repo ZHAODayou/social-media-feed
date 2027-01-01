@@ -546,8 +546,9 @@ a {
 
 /* ==================== WEIBO ==================== */
 .card-weibo {
-  padding: 16px 18px 10px;
+  padding: 16px 18px 18px;
   border-top: 3px solid var(--weibo);
+  overflow-wrap: anywhere;
 }
 
 .weibo-header {
@@ -561,6 +562,15 @@ a {
   display: flex;
   align-items: center;
   gap: 10px;
+  min-width: 0;
+}
+
+.weibo-author > div {
+  min-width: 0;
+}
+
+.weibo-header > :last-child {
+  flex-shrink: 0;
 }
 
 .weibo-name {
@@ -832,9 +842,17 @@ a {
 
 .xhs-bottom {
   display: flex;
+  flex-wrap: wrap;
+  gap: 5px 10px;
   align-items: center;
   justify-content: space-between;
   font-size: 12px;
+  color: var(--text-muted);
+}
+
+.xhs-meta {
+  font-size: 12px;
+  line-height: 1.5;
   color: var(--text-muted);
 }
 
@@ -967,7 +985,15 @@ a {
 
 /* ==================== X (TWITTER) ==================== */
 .card-x {
-  padding: 14px 16px 12px;
+  padding: 14px 16px 16px;
+}
+
+/* The card padding alone sets the gap beneath its final block. */
+.card-weibo > :last-child,
+.card-x .x-content > :last-child,
+.card-x .x-trans-wrap > :last-child,
+.card-x .x-quote > :last-child {
+  margin-bottom: 0;
 }
 
 .x-layout {
@@ -1051,6 +1077,7 @@ a {
        (min-width: 901px) and (max-width: 1080px) {
   .feed-masonry .card-x {
     padding-inline: 10px;
+    padding-bottom: 10px;
   }
   .feed-masonry .x-meta {
     font-size: 12px;

@@ -165,6 +165,15 @@
     return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())} ${pad(d.getHours())}:${pad(d.getMinutes())}`;
   };
 
+  const xhsMeta = (post) => {
+    const time = post.created_at ? new Date(post.created_at) : null;
+    const stamp = post.time_unverified ? "发布时间未核实" : time && !Number.isNaN(time.getTime())
+      ? time.toLocaleString("sv-SE", { timeZone: "Asia/Shanghai", year: "numeric", month: "2-digit",
+          day: "2-digit", hour: "2-digit", minute: "2-digit" })
+      : "";
+    return [stamp, post.location && `IP 属地：${post.location}`].filter(Boolean).map(escapeHtml).join(" · ");
+  };
+
   const getMediaSrc = (item) => {
     if (!item) return "";
     if (typeof item === "string") return item;
@@ -286,7 +295,7 @@
                 <a class="author-link" href="${escapeHtml(a.profile_url || post.url || "#")}" target="_blank" rel="noopener noreferrer">${escapeHtml(a.name || "微博用户")}</a>
                 ${a.verified ? '<span class="weibo-v" title="认证">V</span>' : ""}
               </div>
-              <div class="weibo-meta">${[formatTime(post.created_at), post.source ? `来自 ${post.source}` : ""].filter(Boolean).map(escapeHtml).join(" · ")}</div>
+              <div class="weibo-meta">${[formatTime(post.created_at), post.location && `发布于${post.location}`, post.source && `来自 ${post.source}`].filter(Boolean).map(escapeHtml).join(" · ")}</div>
             </div>
           </div>
           <div style="display:flex;align-items:center;gap:6px;">
@@ -332,6 +341,7 @@
               ${renderAvatar(a, "xhs")}
               <a class="author-link" href="${escapeHtml(a.profile_url || post.url || "#")}" target="_blank" rel="noopener noreferrer" data-author-link="1">${escapeHtml(a.name || "小红书用户")}</a>
             </span>
+            <span class="xhs-meta">${xhsMeta(post)}</span>
           </div>
         </div>
       </article>
@@ -702,7 +712,7 @@
             ${renderAvatar(a, "xhs")}
             <div>
               <a class="author-link" style="font-weight:700;font-size:14px;" href="${escapeHtml(a.profile_url || post.url || "#")}" target="_blank" rel="noopener noreferrer">${escapeHtml(a.name || "")}</a>
-              <div style="font-size:12px;color:var(--text-muted);">${escapeHtml(formatTime(post.created_at))}${post.location ? ` · ${escapeHtml(post.location)}` : ""}</div>
+              <div class="xhs-meta">${xhsMeta(post)}</div>
             </div>
           </div>
           <a class="platform-badge badge-xhs" href="${escapeHtml(normalizePostUrl(post))}" target="_blank" rel="noopener noreferrer">原帖 ↗</a>

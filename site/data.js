@@ -726,7 +726,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2027-01-01T19:56:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 江苏",
       "title": "",
       "text": "说倒闭就倒闭了？群众还没交的房子怎么处理了呢？没什么东西是永恒的，销售宣传的话术，这么大个单位，XX不会让他倒的，根本不存在啊。",
       "tags": [],
@@ -768,7 +768,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2027-01-01T19:53:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 江苏",
       "title": "",
       "text": "今天一大早起来游泳，然后就开始忙着给员工算年终奖了，其实都是大模型干，为了公平，分配给3个不同的大模型，2个模型独立干，1个模型做质疑和verify。现在什么都要verify。最后battle到一个最终结果，折腾1天弄完了。还是有很多遗憾，盘子还在，但是人少了。想起了教员的诗《忆秦娥·娄山关》。。那年，红军刚经历了湘江战役等一系列惨重损失，相比出发时的八万多人减员了一大半。虽拿下了娄山关、打了长征以来的第一个大胜仗，但抬头看前面，依然是重重包围和险峻群山。剩下的路还要走下去，继续长征，同志们。",
       "tags": [],
@@ -796,7 +796,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2027-01-01T19:30:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "少年从未离场 致小白哥乌拉诺斯\n隔壁平台生成的2026年终总结\n写的挺好\n\n少年从未离场\nTo：小白哥乌拉诺斯\n这一年，你把世界杯看成了地图。\n休斯顿球场，国旗拉开那一刻，纽约山顶座位，满耳是主队欢呼。\n芝加哥联合中心，终于站在乔丹雕像前。\n秋天又落在伯纳鸟，\n黑龙球衣在场上，逆转来得刚好。\n罗马的店里，印上托蒂十号。\n少年追的光，如今能亲手摸到。\n有些热爱，从小就是童年的形状。\n上海的模玩展，你一站站拍过去；\n圣斗土四十岁那天，你还记得。\n街霸十七人，三年半终于收全。\n在秋叶原挑了二十盒，只为一个完美的盒子。\n你把老海报、老动画一张张修好，让好多人的童年，重新亮了一次。\n谢谢你，替很多人守住了小时候。\n走得再远，也有些小事要操心。\n马德里的公交卡怎么充，停车、洗澡、修锅炉，都被你一样一样理顺。\n巴黎郊外的奥维尔，阿尔勒的麦田，圣维克多山，塞尚画了又画。\n远方和琐碎，你都没有辜负。\n你是把童年认真收藏大人。\n这一年，你写下了近两百篇分享，从一张卡、一盒玩具，到一座球场，你较真，也慷慨，\n热爱不是退路，是你一直在路上。\n愿新的一年，拆开的都是惊喜，伯纳乌的歌声，总为你响起。\n愿你永远少年，永远热血未凉。",
       "tags": [],
@@ -831,7 +831,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2027-01-01T18:45:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "在家喝茶 看会儿《戏说慈禧》哈哈哈 文白相间 镜头留白 外加好的配乐… ​​​",
       "tags": [],
@@ -878,7 +878,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2027-01-01T18:26:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 北京",
       "title": "",
       "text": "看了一下国金证券的统计，今年亏损股民占比77.26%，十年亏损股民占比66.04%，胜率很低的游戏啊 ​​​",
       "tags": [],
@@ -1013,7 +1013,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2027-01-01T17:39:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 北京",
       "title": "",
       "text": "英超超话阿森纳超话切尔西超话利物浦超话 他有可能成为今年英超冬窗的“标王”，伯恩茅斯估价8000万镑-9000万镑。阿森纳方面据说也有兴趣，宁可转让斯凯利？切尔西最需要的是顶级中卫啊，但似乎他们热情最高；利物浦千万别再引进高价球员了，塞内加尔后腰拉明-卡马拉性价比更高.............",
       "tags": [],
@@ -1119,7 +1119,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2027-01-01T17:20:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "假期期间, SH IMAX 沙丘3, 200多块一张票, 简直抢钱. ​​​",
       "tags": [],
@@ -1905,7 +1905,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2027-01-01T15:21:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 北京",
       "title": "",
       "text": "不婚不育保平安的原因，正是一个离异单身的女性也会被荡妇羞辱，也会被翻出来未婚先孕进行攻击，同时电视台还在播16岁被卖给傻子成亲的好生活。",
       "tags": [],
@@ -2033,7 +2033,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2027-01-01T14:36:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 北京",
       "title": "",
       "text": "家里最近新添了一台体重秤。\n原来的体重秤说我胖，这台体重秤说我标准运动型身材，体脂率正合适，很让我开心。\n今天让饭搭子也试了一下。\n老秤说他身体年龄只有34岁，体脂率合格；但新秤说他偏胖，营养过剩，体脂率超标，身体年龄55岁……\n笑死，这秤是真知道跟谁说好话！\n新秤建议饭搭子把体重降到72kg，饭搭子非常不满意，问儿子体重多少？\n儿子11月底是71kg，最近自称增肌成功了重了不少，还给我发了张自拍。\n新秤真严格啊！按20岁小伙标准要求半百大爷",
       "tags": [],
@@ -2090,6 +2090,88 @@ window.__FEED_DATA__ = {
       }
     },
     {
+      "id": "weibo-RyDsqo5Rb",
+      "platform": "weibo",
+      "author": {
+        "id": "weibo-2041266127",
+        "name": "松松發文物君",
+        "handle": "@松松發文物君",
+        "avatar": "assets/media/weibo/avatars/378e78da72580047.jpg",
+        "avatar_url": "https://tvax3.sinaimg.cn/crop.0.0.786.786.180/79ab3fcfly8gbkhle3x6fj20lu0lugo3.jpg?KID=imgbed,tva&Expires=1798621541&ssig=SKm8t2so9y",
+        "profile_url": "https://weibo.com/u/2041266127",
+        "verified": false,
+        "avatar_local": "assets/media/weibo/avatars/378e78da72580047.jpg"
+      },
+      "created_at": "2027-01-01T13:56:00+08:00",
+      "source": "",
+      "location": "发布于 北京",
+      "title": "",
+      "text": "国内两枚纹饰、尺寸一致的找到了，严重怀疑日本专家也是问 AI 的。实际上国内例子更多 查看图片",
+      "tags": [],
+      "media": [],
+      "url": "https://weibo.com/2041266127/RyDsqo5Rb",
+      "metrics": {
+        "likes": 0,
+        "comments": 0,
+        "reposts": 0,
+        "bookmarks": 0
+      },
+      "quoted": {
+        "author_name": "松松發文物君",
+        "author_url": "https://weibo.com/u/2041266127",
+        "url": "https://weibo.com/2041266127/RyeyLCKat",
+        "created_at": "2026-12-29T22:33:00+08:00",
+        "text": "【日本奈良出土唐代云龙纹八花镜】\n\n日本奈良县明日香村教育委员会于 2026 年 12 月 22 日公布，在当地甘樫丘遗迹群一座平安时代前期（9 世纪后半—10 世纪前半）的墓葬中，出土了一面推测为中国唐代铸造的铜镜，属日本国内此前未见类例的首次发现。\n\n这面铜镜定名为「云龙纹八花镜」，直径 19.2 厘米，镜缘呈八瓣花形，中央饰盘龙纹，四周环绕流云。镜体为铜锡合金，由材质与形制判断约铸于 8 世纪中叶唐代。它出土于以木炭包裹的高规格埋葬设施「木炭椁木棺墓」（长 1.5 米、宽 0.7 米）中；专家评价其为堪比正仓院宝物的一级品，推测在奈良时代传入日本，约百年后传至平安贵族手中并随葬。\n\n此类纹饰铜镜目前在中国仅知 2 例，日本国内此前未见记载，纹饰与铸造工艺均颇为精良。铜镜下方还发现了漆膜残迹，推测当年曾装入黑漆镜盒内随葬。\n\n甘樫丘一带相传在飞鸟时代曾是豪族苏我虾夷、苏我入鹿父子的邸宅所在。同墓还出土了一件长 14.6 厘米的纯银发簪，墓主推测为与飞鸟渊源深厚的高阶贵族，为认识平安时代墓葬制度提供了珍贵资料。\n\n熟悉古代铜镜的奈良国立博物馆广报室长中川绫（历史考古学）评价称：“这面铜镜的品质之精，即便放在正仓院里也毫不逊色，应当是作为家传宝物，在传统贵族家族中世代承袭下来的。”该铜镜将在完成保存处理后向公众展出，详细发掘成果将于 2027 年 2 月 27 日下午 1 时在明日香村中央公民馆举办的发掘调查报告会上公开说明。",
+        "images": [
+          {
+            "type": "image",
+            "url": "https://wx3.sinaimg.cn/mw690/79ab3fcfly1iki4bp5asqj24mo334qv8.jpg",
+            "local": "assets/media/weibo/images/7d54f2b01828cc3e.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://wx3.sinaimg.cn/mw690/79ab3fcfly1iki4b639baj20nq0dcgpk.jpg",
+            "local": "assets/media/weibo/images/81bdb74061c9b7b1.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://wx2.sinaimg.cn/mw690/79ab3fcfly1iki4b5ieu9j20nq0dc0v1.jpg",
+            "local": "assets/media/weibo/images/d29c781668b23e6b.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://wx2.sinaimg.cn/mw690/79ab3fcfly1iki4b5sxbxj20nq0dcn0i.jpg",
+            "local": "assets/media/weibo/images/ffb5d816de4067d2.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://wx2.sinaimg.cn/mw690/79ab3fcfly1iki4b5kdr3j20nq0dcacn.jpg",
+            "local": "assets/media/weibo/images/9d8968a06037bf4b.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://wx4.sinaimg.cn/mw690/79ab3fcfly1iki4b5rz2sj20nq0dcgnf.jpg",
+            "local": "assets/media/weibo/images/c53c29e50a274edd.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://wx2.sinaimg.cn/mw690/79ab3fcfly1iki4b5vf2ij20nq0dcadp.jpg",
+            "local": "assets/media/weibo/images/d6e5253eb6bf0eb0.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://wx3.sinaimg.cn/mw690/79ab3fcfly1iki4b62lhnj20nq0dc41x.jpg",
+            "local": "assets/media/weibo/images/f60596cda0d2d8cf.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://wx1.sinaimg.cn/mw690/79ab3fcfly1iki4bhpanyj21hc0u01kx.jpg",
+            "local": "assets/media/weibo/images/49236573db21fb6c.jpg"
+          }
+        ]
+      }
+    },
+    {
       "id": "xhs-6b373f7e00000000140191cb",
       "platform": "xiaohongshu",
       "author": {
@@ -2102,9 +2184,9 @@ window.__FEED_DATA__ = {
         "verified": false,
         "avatar_local": "assets/media/xiaohongshu/avatars/4826f044aa38372a.webp"
       },
-      "created_at": "2027-01-01T14:18:39+08:00",
+      "created_at": "2027-01-01T13:54:06+08:00",
       "source": "",
-      "location": "",
+      "location": "北京",
       "title": "2026国际十大考古新闻，一次看完",
       "text": "印尼岩壁上的手印，怎么知道至少有6.78万年？南非洞穴里，猫头鹰吐出的兽骨，为什么能用来研究人类用火？\n\t\n12月29日，中央广播电视总台发布2026年度国际十大考古新闻，按原顺序整理了十张图，看看答案藏在哪里。\n\t\n#考古[话题]# #国际考古[话题]# #2026十大考古新闻[话题]# #岩画[话题]# #古DNA[话题]# #玛雅文明[话题]# #古埃及[话题]#",
       "tags": [],
@@ -2185,88 +2267,6 @@ window.__FEED_DATA__ = {
       }
     },
     {
-      "id": "weibo-RyDsqo5Rb",
-      "platform": "weibo",
-      "author": {
-        "id": "weibo-2041266127",
-        "name": "松松發文物君",
-        "handle": "@松松發文物君",
-        "avatar": "assets/media/weibo/avatars/378e78da72580047.jpg",
-        "avatar_url": "https://tvax3.sinaimg.cn/crop.0.0.786.786.180/79ab3fcfly8gbkhle3x6fj20lu0lugo3.jpg?KID=imgbed,tva&Expires=1798621541&ssig=SKm8t2so9y",
-        "profile_url": "https://weibo.com/u/2041266127",
-        "verified": false,
-        "avatar_local": "assets/media/weibo/avatars/378e78da72580047.jpg"
-      },
-      "created_at": "2027-01-01T13:56:00+08:00",
-      "source": "",
-      "location": "",
-      "title": "",
-      "text": "国内两枚纹饰、尺寸一致的找到了，严重怀疑日本专家也是问 AI 的。实际上国内例子更多 查看图片",
-      "tags": [],
-      "media": [],
-      "url": "https://weibo.com/2041266127/RyDsqo5Rb",
-      "metrics": {
-        "likes": 0,
-        "comments": 0,
-        "reposts": 0,
-        "bookmarks": 0
-      },
-      "quoted": {
-        "author_name": "松松發文物君",
-        "author_url": "https://weibo.com/u/2041266127",
-        "url": "https://weibo.com/2041266127/RyeyLCKat",
-        "created_at": "2026-12-29T22:33:00+08:00",
-        "text": "【日本奈良出土唐代云龙纹八花镜】\n\n日本奈良县明日香村教育委员会于 2026 年 12 月 22 日公布，在当地甘樫丘遗迹群一座平安时代前期（9 世纪后半—10 世纪前半）的墓葬中，出土了一面推测为中国唐代铸造的铜镜，属日本国内此前未见类例的首次发现。\n\n这面铜镜定名为「云龙纹八花镜」，直径 19.2 厘米，镜缘呈八瓣花形，中央饰盘龙纹，四周环绕流云。镜体为铜锡合金，由材质与形制判断约铸于 8 世纪中叶唐代。它出土于以木炭包裹的高规格埋葬设施「木炭椁木棺墓」（长 1.5 米、宽 0.7 米）中；专家评价其为堪比正仓院宝物的一级品，推测在奈良时代传入日本，约百年后传至平安贵族手中并随葬。\n\n此类纹饰铜镜目前在中国仅知 2 例，日本国内此前未见记载，纹饰与铸造工艺均颇为精良。铜镜下方还发现了漆膜残迹，推测当年曾装入黑漆镜盒内随葬。\n\n甘樫丘一带相传在飞鸟时代曾是豪族苏我虾夷、苏我入鹿父子的邸宅所在。同墓还出土了一件长 14.6 厘米的纯银发簪，墓主推测为与飞鸟渊源深厚的高阶贵族，为认识平安时代墓葬制度提供了珍贵资料。\n\n熟悉古代铜镜的奈良国立博物馆广报室长中川绫（历史考古学）评价称：“这面铜镜的品质之精，即便放在正仓院里也毫不逊色，应当是作为家传宝物，在传统贵族家族中世代承袭下来的。”该铜镜将在完成保存处理后向公众展出，详细发掘成果将于 2027 年 2 月 27 日下午 1 时在明日香村中央公民馆举办的发掘调查报告会上公开说明。",
-        "images": [
-          {
-            "type": "image",
-            "url": "https://wx3.sinaimg.cn/mw690/79ab3fcfly1iki4bp5asqj24mo334qv8.jpg",
-            "local": "assets/media/weibo/images/7d54f2b01828cc3e.jpg"
-          },
-          {
-            "type": "image",
-            "url": "https://wx3.sinaimg.cn/mw690/79ab3fcfly1iki4b639baj20nq0dcgpk.jpg",
-            "local": "assets/media/weibo/images/81bdb74061c9b7b1.jpg"
-          },
-          {
-            "type": "image",
-            "url": "https://wx2.sinaimg.cn/mw690/79ab3fcfly1iki4b5ieu9j20nq0dc0v1.jpg",
-            "local": "assets/media/weibo/images/d29c781668b23e6b.jpg"
-          },
-          {
-            "type": "image",
-            "url": "https://wx2.sinaimg.cn/mw690/79ab3fcfly1iki4b5sxbxj20nq0dcn0i.jpg",
-            "local": "assets/media/weibo/images/ffb5d816de4067d2.jpg"
-          },
-          {
-            "type": "image",
-            "url": "https://wx2.sinaimg.cn/mw690/79ab3fcfly1iki4b5kdr3j20nq0dcacn.jpg",
-            "local": "assets/media/weibo/images/9d8968a06037bf4b.jpg"
-          },
-          {
-            "type": "image",
-            "url": "https://wx4.sinaimg.cn/mw690/79ab3fcfly1iki4b5rz2sj20nq0dcgnf.jpg",
-            "local": "assets/media/weibo/images/c53c29e50a274edd.jpg"
-          },
-          {
-            "type": "image",
-            "url": "https://wx2.sinaimg.cn/mw690/79ab3fcfly1iki4b5vf2ij20nq0dcadp.jpg",
-            "local": "assets/media/weibo/images/d6e5253eb6bf0eb0.jpg"
-          },
-          {
-            "type": "image",
-            "url": "https://wx3.sinaimg.cn/mw690/79ab3fcfly1iki4b62lhnj20nq0dc41x.jpg",
-            "local": "assets/media/weibo/images/f60596cda0d2d8cf.jpg"
-          },
-          {
-            "type": "image",
-            "url": "https://wx1.sinaimg.cn/mw690/79ab3fcfly1iki4bhpanyj21hc0u01kx.jpg",
-            "local": "assets/media/weibo/images/49236573db21fb6c.jpg"
-          }
-        ]
-      }
-    },
-    {
       "id": "weibo-RyCpF5uzN",
       "platform": "weibo",
       "author": {
@@ -2281,7 +2281,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2027-01-01T11:16:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 北京",
       "title": "",
       "text": "一伸手合上了，心都凉了！再仔细一看是拇指和食指，那合不上，没问题//@JuliaD婷:我还以为谁都合不上呢……我差得老远老远了……梨型身材毫无畏惧//@乡下宁宁:我合上还多很多呢，肯定是因为手太大。//@纳指给我1000万:完了，测小腿的那个，我能合上//@乡下宁宁:转发微博",
       "tags": [],
@@ -2364,7 +2364,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2027-01-01T10:43:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 江苏",
       "title": "",
       "text": "我还真有点为你担心，今天看到有院士都人间消失了几十年。 人有时候不知道怎么回事就得罪人了",
       "tags": [],
@@ -2406,7 +2406,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2027-01-01T10:34:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 江苏",
       "title": "",
       "text": "A厂其实停止造刀，开始造盾是对的。保持平衡，模型太牛逼，最终失控了，对社会造成巨大破坏，再想办法就太迟了。而且美国几个大模型可能商量好，基本桌面下模型都干到第7代，第8代了。大家都停手，抓紧搞安全。\n\n今天银行，保险这些可能被黑客盯上的都要小心，我理解个股都存在重大不确定性，已经失去投资价值了。。连谷歌这一样的技术名厂模型都能被惦记，而且被偷走。试问哪家单位能拍胸脯保证自己没事？\n\n结合最近某ERP公司那个什么东西被劫持了，事情还在发酵，股价一点还没变，后面诉讼估计不会少，惨啊。",
       "tags": [],
@@ -2503,7 +2503,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2027-01-01T09:48:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 江苏",
       "title": "",
       "text": "手机方向也不大行，群众换新机热情下降了",
       "tags": [],
@@ -2545,7 +2545,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2027-01-01T09:47:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 江苏",
       "title": "",
       "text": "A厂都停止大模型的继续研究，发力安全了//@MebiuW:长江加油！",
       "tags": [],
@@ -2581,7 +2581,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2027-01-01T09:46:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 江苏",
       "title": "",
       "text": "我预测今年保险公司可能会巨亏，保险股千万不能碰。//@神棍敌人杰:怎么给我推去年的帖子了~~~",
       "tags": [],
@@ -2617,7 +2617,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2027-01-01T09:41:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "首先预祝大家在2027年心中有火种，干事有力量～\n2026年我最喜欢的十款孩之宝/TakaraTOMY#变形金刚#玩具 \n10、A版 天火擎天柱\n9、MissingLink 失落节点 通天晓\n8、MPG-20 Style Gen 热破\n7、MPMN-01 电影横炮\n6、MissingLink 失落节点 铁皮\n5、Adamas Machina AMT-02 冲云霄\n4、Evangelion Prime Unit 1 EVA-擎天柱\n3、MissingLink 失落节点 钢锁\n2、Haslab 众筹 煞星\n1、AOTP 天尊世代 混天豹",
       "tags": [],
@@ -2706,7 +2706,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2027-01-01T09:21:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 美国",
       "title": "",
       "text": "建议定期检查一下自己的\n ~/.agents/skills\n ~/.claude/skills\n~/.codex/skills\n\n一不小心，里面会有好多没必要的 skills，该删的删，不然浪费你的上下文空间 ​​​",
       "tags": [],
@@ -2734,7 +2734,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2027-01-01T09:20:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 美国",
       "title": "",
       "text": "回复@不懂球不踢球的雪舟:这可是未来的世界冠军，输了不丢人😄//@不懂球不踢球的雪舟:国足FIFA排名又下降一位",
       "tags": [],
@@ -2928,7 +2928,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2027-01-01T09:11:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "祝大家新年快乐 万事顺心如意 平安幸福 ! ! ​​​",
       "tags": [],
@@ -2998,7 +2998,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2027-01-01T09:01:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 北京",
       "title": "",
       "text": "到底是不能说东北？还是不能说天高xx远？还是不能提央地博弈？@来去之间 ​​​",
       "tags": [],
@@ -3406,7 +3406,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2027-01-01T07:37:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 美国",
       "title": "",
       "text": "开发 App 的太多，下载的变少（很多人都自己开发了，或者用 AI 搞定了） ​​​",
       "tags": [],
@@ -3492,7 +3492,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2027-01-01T07:11:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 美国",
       "title": "",
       "text": "SpaceXSI 发布了 Grok 5 Beta，主打写代码、工程和办公。在第三方机构 Artificial Analysis 的综合智能指数上，它从上一代 Grok 4.7 的 34 分涨到 60 分，回到第一梯队。\n\n前面还有 Claude Opus 5.6（65 分）、Claude Fable 5.2（62 分）和 GPT-6.3 Astra（61 分），Gemini 4 Neon 以 59 分紧跟在 Grok 5 之后。\n\n每月 200 美元的 Ultra 用户现在就能用。其他人可以用 Grok 账号在 grok.com 申请，等邮件邀请。拿到资格后，也能在编程工具 Grok Build（以前的 Cursor）里试。\n\nAPI 目前只给部分企业团队，每百万 Token 输入 2 美元、输出 6 美元，测试期再打五折。对比一下，Opus 5.6 是 4/20 美元，GPT-6.3 Astra 是 8/40 美元，Neon 是 3/15 美元。\n\n提示词达到 25.6 万 Token，整个请求按两倍计价。100 万 Token 的长上下文要等测试期结束后开放，按标价的三倍收费。\n\n官方公告：网页链接",
       "tags": [],
@@ -3539,7 +3539,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2027-01-01T07:10:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 中国香港",
       "title": "",
       "text": "在刚结束的2026年里，尽管美股下半年表现较弱，但标普500指数全年仍上涨了6.1%，纳斯达克指数上涨5.4%，道琼斯指数上涨3%。\n\n最后，祝大家新年投资顺利！ ​​​",
       "tags": [],
@@ -3944,7 +3944,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2027-01-01T04:47:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 美国",
       "title": "",
       "text": "特斯拉 12 月 31 日放出 Optimus Gen 3 的首段视频，两分半钟，主角是两台在草地上一对一踢足球的机器人。它们会跑动、带球、防守，还会穿裆过人。\n\n特斯拉强调，画面里全是机器人自主完成，没有人遥控，只靠机身上的摄像头和自带的 AI 芯片运行。\n\n除了踢球，两台机器人还合力抬起一张三人沙发，放下，绕过去互换位置，再抬起来。\n\n另一段里，工程师把一个红色小球放到地上。机器人弯腰没抓住，挪了挪脚，第二次才捡起来。特斯拉把这次失手留在了片子里，工程师说，他们想要的就是“能从各种失败里恢复过来”。\n\n离实际工作近一些的是理货：从货架上拿水果、果汁盒，放进蓝色筐里。工程师说很多企业都有这种活，但也承认“还有提升空间”。",
       "tags": [],
@@ -3985,7 +3985,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2027-01-01T03:26:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "2027年上海迪士尼新年烟花！祝大家2027年新年快乐！ 小白哥乌拉诺斯的微博视频 ​​​",
       "tags": [],
@@ -4020,7 +4020,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2027-01-01T03:18:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "孩之宝变形金刚 2027年新系列 Megatron Rising line 威震天的崛起#变形金刚# ​​​",
       "tags": [],
@@ -4067,7 +4067,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2027-01-01T03:15:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "大河原邦男 十二生肖机甲 羊牛机甲公布 ​​​",
       "tags": [],
@@ -4114,7 +4114,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2027-01-01T03:13:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "话说52TOYS这两个街霸小东西还是有点意思的，桑吉尔夫的手机架和古烈的键盘刷 ​​​",
       "tags": [],
@@ -4929,7 +4929,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-31T21:50:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 北京",
       "title": "",
       "text": "西班牙队能拿这届世界杯，并不依赖个别球星的发挥，他们的夺冠是自身足球体系的胜利，展示的是团队的力量。#詹俊回顾西班牙世界杯夺冠历程# #詹俊说西班牙夺冠是团队的胜利# #绿茵狂想#",
       "tags": [],
@@ -5339,7 +5339,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-31T20:05:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 江苏",
       "title": "",
       "text": "有点意思//@明涛AI_ECON:2026年最后一天，让我在实验室里看哭了//@Ettu_Brute:故事讲得真好//@杭之冯玥感谢您关注此人:好好过，没有过不去的坎。//@围脖侠:“无论真人还是ai，影视作品打动人心才是最重要的。”//@金山:唉//@震长://@无心简影:感觉可以改编成舞台小品//@好仁王老湿:看哭了，无论真人还是ai，影视作品打动人心才是最重要的。//@李建秋的世界:环形叙事",
       "tags": [],
@@ -5381,7 +5381,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-31T20:04:00+08:00",
       "source": "",
-      "location": "",
+      "location": "卢森堡",
       "title": "成本翻倍多，这高分值不值？",
       "text": "GPT-6.2 Cyber 在 GDPx Cybersecurity 上得分 64.8%，是我们测试过的所有模型中最高的，此前纪录是 GPT-6 Cyber 的 57.4%。\n\t\n感谢 @arithmeticlabs1 提供这些网络安全任务。\n\t\n从整体排名来看，OpenAI 的三款网络安全模型包揽了前三名，而其余模型中表现最好的 Muse Wonder Full 得分 35.2%。\n\t\n成本方面，GPT-6.2 Cyber 每项任务需 45.80 美元，是 GPT-6 Cyber（21.11 美元）的两倍多；token 价格同样翻倍，每百万 token 输入 40 美元、输出 200 美元。\n\t\n#OpenAI[话题]#  #网络安全[话题]#  #大模型评测[话题]#",
       "tags": [],
@@ -5508,7 +5508,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-31T18:13:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "“赵春旭，我给你烙饼吃。”",
       "tags": [],
@@ -5623,7 +5623,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-31T18:07:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 浙江",
       "title": "",
       "text": "回复@朱砂的新小窝:微博正文 宝石，材质不明。这次展览写蓝水晶，不一定是//@朱砂的新小窝:第二个蓝得好好看啊，是宝石还是玻璃呢",
       "tags": [],
@@ -5745,7 +5745,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-31T18:03:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 北京",
       "title": "",
       "text": "2026年的最后一天当然还是要忙工作。张指赠送的山东生蚝很鲜美，蒸了吃补充一下能量，就是撬开来有点麻烦。寒风凛冽赶赴演播室，待会上@咪咕视频 七点的“绿茵狂想”。 ​​​",
       "tags": [],
@@ -5937,7 +5937,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-31T17:55:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 江苏",
       "title": "",
       "text": "袁哥是越来越阔绰了，赞啊",
       "tags": [],
@@ -6004,7 +6004,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-31T17:53:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 浙江",
       "title": "",
       "text": "嘉斯宝之兼美，料众珍而靡对。\n\n2026年的最后一天，来@良渚博物院 看了《斯宝兼美——三国至隋唐宝玉石器》特展。三国至隋唐是中外物质文化交流日益频繁的时代，传统玉器与域外珍宝交相辉映。展览汇集了国内26家文博单位的142件（组）文物，其中不乏平日难得一见的考古出土珍品，除了玉器，还有玛瑙、水晶、琥珀、玻璃，甚至是来自遥远海洋的鹦鹉螺。\n\n📍良渚博物院·临展厅  \n《斯宝兼美——三国至隋唐宝玉石器》  \n展期：2026年12月29日—2027年3月31日\n\n#我的2026博物馆之旅#",
       "tags": [],
@@ -6172,7 +6172,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-31T17:47:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 美国",
       "title": "",
       "text": "发布了头条文章：《Remy Gaskell 对谈实录：搭建个人 AI 操作系统完整实战课》 \n\n曾经营广告代理公司、如今在服装电商 Comfrt 带领 AI 智能体团队的创业者 Remy Gaskell，做客 Mark Mastrandrea 主持的 Open Residency 播客，花两个多小时打开自家电脑，从零拆解非技术背景创业者如何走出聊天框、搭建一套能全天运转的个人 AI 操作系统。\n\n整场对话贯穿一条清晰主线：普通人不需要自己造智能体，也不必追逐单一最强模型，拉开 5 到 10 倍日常效率差距的，是像给新员工办入职培训一样配齐上下文、工具和技能。他演示了如何用本地 Markdown 文件（CLAUDE.md、context/ 和 @memory.md）拿回被平台锁在黑箱里的业务记忆，避免长对话导致的上下文衰减，并以“控股公司加子公司”的两层目录在单一 OS 根目录里调度全盘。\n\n在工具与流程上，他拆解了 MCP 通用翻译官协议和起步必装的六大工具栈（尤其推崇用 Composio 跨平台托管全部连接器），并现场演示了如何以“过程先行”的方式把竞品广告分析、beehiiv 邮件标题和家具棚拍等流程封存为按需加载的技能资产。对话后半程还算了包月 300 美元套餐背后约 6000 美元真实算力补贴的行业账本，讨论了企业级双层架构、混合转型路径以及用五视角盲审打破 AI 迎合偏差的 Claude Council 技能。\n\n Remy Gaskell 对谈实录：搭建个人 AI 操作系统完整实战课",
       "tags": [],
@@ -6207,7 +6207,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-31T17:38:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 江苏",
       "title": "",
       "text": "腾讯的那个全体员工信我看了，4点。\n1）腾讯原来是一个解决人和人连接的公司。现在人和人连接的红利见顶了，新的使命是：从连接的普惠走向智能的普惠。我理解是对的。让群众强大起来。\n\n2）晒出成绩单，XX模型进入第一梯队，XX成为办公第一，C端生态也有亮点。\n\n3）战略方向，不仅仅是AI改造现有业务，而是重新想象业务，开辟新市场。联合作战，发挥整体优势（这点很像谷歌）。\n\n4）动刀方向，减少层级和流程。\n\n腾讯感觉是全力开动了，成效有显著。。今年应该同志们发奖金不会少，这个其实可能是大家最关心的，但信里没提。",
       "tags": [],
@@ -6280,7 +6280,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-31T17:20:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "用过无数英语教材，新概念就是最简明、最生动、最好听、最有效的。建议录音循环，反复跟读，到琅琅上口，入脑入心，自然脱胎换骨，突飞猛进。曰：熟读牛康三百篇，不会英语也会吟。",
       "tags": [],
@@ -6533,7 +6533,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-31T16:36:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 北京",
       "title": "",
       "text": "英超超话曼联接下来要面临“魔鬼赛程”，能够收获两连胜+零封很关键，从垫底到四分远离降级区，波切蒂诺迈出了坚实的第一步。利物浦的客场大逆转有一定的偶然性，赛前考虑到这个客场的风险，出发去直播之前，俺悄悄换了一条红领带…… 评述员詹俊的微博视频 ​​​",
       "tags": [],
@@ -6865,7 +6865,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-31T13:45:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "我又蹭一顿 查看图片",
       "tags": [],
@@ -6932,7 +6932,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-31T13:32:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "良渚博物院边上的一面面馆不错。  ​​​",
       "tags": [],
@@ -7026,7 +7026,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-31T13:08:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 北京",
       "title": "",
       "text": "故事讲得真好//@杭之冯玥感谢您关注此人:好好过，没有过不去的坎。//@围脖侠:“无论真人还是ai，影视作品打动人心才是最重要的。”//@金山:唉//@震长://@无心简影:感觉可以改编成舞台小品//@好仁王老湿:看哭了，无论真人还是ai，影视作品打动人心才是最重要的。//@李建秋的世界:环形叙事",
       "tags": [],
@@ -7068,7 +7068,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-31T12:56:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 美国",
       "title": "",
       "text": "推荐阅读，徐宥 (eric xu)写的这篇针对用 Coding Agent 写出几百字节的启发式代码做了很好的总结，这类案例是一种“归纳偏置”，也就是事先对问题结构做出的假设，并不代表写代码的路线就战胜了神经网络。\n\n神经网络和代码只是装载假设的两种容器：前者假设宽泛、靠海量数据去训练，后者把假设定得又窄又准，比如说直接假定转笔是固定手势循环、笔两头对称，虽然能把几万个参数压缩到几百字节，但环境一旦超出假设就会失效。\n\n过去提炼这种精准假设要靠人类专家花上好几年，如今 Coding Agent 几小时就能跑通多轮试错，真正变便宜的是因为 AI 可以代替人类专家去不停的“寻找并写下假设”。\n\n图二的双层结构画的很清楚，真正承担通用智能的是“外层”的 Coding Agent，它靠预训练吸收的人类知识去判断任意新问题的结构，再根据运行结果不断筛掉错误假设、修改代码。\n\n而下围棋、转笔、认图片等“内层”程序，只是外层理解问题后固化下来的单任务假设容器，哪怕攒够一千个精巧的内层短程序，也无法告诉机器面对第一千零一个陌生问题时该做什么假设。\n\n也就是说代码在某个小的领域打败神经网络并不算范式变了，能不用神经网络、纯靠代码写出能为未知问题寻找归纳偏置的“外层”，才算真正赢了神经网络。\n\n原文地址：网页链接",
       "tags": [],
@@ -7101,40 +7101,6 @@ window.__FEED_DATA__ = {
       }
     },
     {
-      "id": "xhs-6b35d59c000000000901df22",
-      "platform": "xiaohongshu",
-      "author": {
-        "id": "xhs-613195b800000000020270f0",
-        "name": "洪灝",
-        "handle": "613195b800000000020270f0",
-        "avatar": "",
-        "avatar_url": "",
-        "profile_url": "https://www.xiaohongshu.com/user/profile/613195b800000000020270f0",
-        "verified": false
-      },
-      "created_at": "2026-12-31T12:55:37+08:00",
-      "source": "",
-      "location": "",
-      "title": "把我的2026年rap出来给你听",
-      "text": "#年度诗篇[话题]# #小红书年度诗篇[话题]# #点点写给我的2026片尾曲[话题]# #小红书点点年度诗篇[话题]#",
-      "tags": [],
-      "media": [
-        {
-          "type": "image",
-          "url": "https://sns-webpic-qc.xhscdn.com/202612311951/4dc6999d74423aaadef1959a7cb03265/notes_pre_post/1040g3k0329e8hgrrki005o9hims0ks7gubsl6r0!nd_dft_wlteh_webp_3",
-          "alt": "把我的2026年rap出来给你听",
-          "local": "assets/media/xiaohongshu/images/107470e1ef375d1a.webp"
-        }
-      ],
-      "url": "https://www.xiaohongshu.com/explore/6b35d59c000000000901df22?xsec_token=AB8lEfDXlt77xbo32BBMTS0TOXBIde3rX57--zKoxZJEE=&xsec_source=app_share",
-      "metrics": {
-        "likes": 0,
-        "comments": 0,
-        "reposts": 0,
-        "bookmarks": 0
-      }
-    },
-    {
       "id": "weibo-RytxdFEVX",
       "platform": "weibo",
       "author": {
@@ -7149,7 +7115,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-31T12:40:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "Repost",
       "tags": [],
@@ -7334,7 +7300,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-31T12:24:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 美国",
       "title": "",
       "text": "明天 Codex 有一次额度重置 ​​​",
       "tags": [],
@@ -7375,7 +7341,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-31T12:16:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 美国",
       "title": "",
       "text": "回复@黄埔涌一登:我觉得最大的差别是以前人写代码，现在是成千上万个Agent一起反复迭代优化代码，效果越来越好//@黄埔涌一登:这个不是什么新鲜事吧，做硬件嵌入式的不都这么干吗",
       "tags": [],
@@ -7409,6 +7375,40 @@ window.__FEED_DATA__ = {
       }
     },
     {
+      "id": "xhs-6b35d59c000000000901df22",
+      "platform": "xiaohongshu",
+      "author": {
+        "id": "xhs-613195b800000000020270f0",
+        "name": "洪灝",
+        "handle": "613195b800000000020270f0",
+        "avatar": "",
+        "avatar_url": "",
+        "profile_url": "https://www.xiaohongshu.com/user/profile/613195b800000000020270f0",
+        "verified": false
+      },
+      "created_at": "2026-12-31T12:10:04+08:00",
+      "source": "",
+      "location": "中国香港",
+      "title": "把我的2026年rap出来给你听",
+      "text": "#年度诗篇[话题]# #小红书年度诗篇[话题]# #点点写给我的2026片尾曲[话题]# #小红书点点年度诗篇[话题]#",
+      "tags": [],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://sns-webpic-qc.xhscdn.com/202612311951/4dc6999d74423aaadef1959a7cb03265/notes_pre_post/1040g3k0329e8hgrrki005o9hims0ks7gubsl6r0!nd_dft_wlteh_webp_3",
+          "alt": "把我的2026年rap出来给你听",
+          "local": "assets/media/xiaohongshu/images/107470e1ef375d1a.webp"
+        }
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6b35d59c000000000901df22?xsec_token=AB8lEfDXlt77xbo32BBMTS0TOXBIde3rX57--zKoxZJEE=&xsec_source=app_share",
+      "metrics": {
+        "likes": 0,
+        "comments": 0,
+        "reposts": 0,
+        "bookmarks": 0
+      }
+    },
+    {
       "id": "weibo-RytekdbE4",
       "platform": "weibo",
       "author": {
@@ -7423,7 +7423,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-31T11:54:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 江苏",
       "title": "",
       "text": "不是说，活以后都是AI干，群众都是能过上好日子了，奴役AI员工就可以了？",
       "tags": [],
@@ -7471,7 +7471,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-31T11:51:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 江苏",
       "title": "",
       "text": "我也注意到了，为了拿到奖励，不折手段",
       "tags": [],
@@ -7564,7 +7564,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-31T11:37:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "Repost",
       "tags": [],
@@ -7968,59 +7968,6 @@ window.__FEED_DATA__ = {
       "source_lang": "en"
     },
     {
-      "id": "xhs-6b350264000000000a038400",
-      "platform": "xiaohongshu",
-      "author": {
-        "id": "xhs-68772d7a000000000e02a3db",
-        "name": "SemiAnalysis",
-        "handle": "68772d7a000000000e02a3db",
-        "avatar": "assets/media/xiaohongshu/avatars/528b948c4f533ab7.webp",
-        "avatar_url": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31k02k28j34005q3n5lt3l8urgkppngg?imageView2/2/w/540/format/webp|imageMogr2/strip2",
-        "profile_url": "https://www.xiaohongshu.com/user/profile/68772d7a000000000e02a3db",
-        "verified": false,
-        "avatar_local": "assets/media/xiaohongshu/avatars/528b948c4f533ab7.webp"
-      },
-      "created_at": "2026-12-31T10:42:20+08:00",
-      "source": "",
-      "location": "",
-      "title": "中国9美元的钇在欧洲卖多少钱？",
-      "text": "最近很多人都在讨论中美之间针锋相对的贸易战，其中关键矿产是中国最有力的筹码之一。美国内政部列出了 60 种关键矿产，我们为每一种都补上了中国在开采和加工环节的占比。\n\t\n在这 60 种矿产中，有 36 种的全球供应至少有一半在中国加工，有 18 种至少 50% 在中国开采。\n\t\n我们从中挑出了对芯片和数据中心最关键的 19 种，其中 15 种的供应至少有一半在中国加工，包括 99% 的镓和 94% 的锗。\n\t\n钇用于芯片刻蚀机的内部涂层，几乎全部由中国加工。从 2025 年 4 月起，出口钇就需要中国发放许可证，许可证将在明年 1 月迎来续期。中国对钇掌控得有多死，从巨大的价差就一目了然：欧洲每公斤 1,150 美元，中国则是 9 美元。\n\t\n如果美国对华贸易战升温，这些关键矿产就是中国可以动用的筹码，分量很重却被低估，足以让很大一部分半导体供应链陷入停摆。\n\t\n#关键矿产[话题]#  #半导体[话题]#  #数据中心[话题]#  #中美贸易战[话题]#",
-      "tags": [],
-      "media": [
-        {
-          "type": "image",
-          "url": "https://sns-webpic-qc.xhscdn.com/202612311139/f5712c74a00d37109322c0cbe04410c9/oss-ae/spectrum/1040g440329del7hq28005q3n5lt3l8ur74597p0!nd_dft_wlteh_webp_3",
-          "alt": "中国9美元的钇在欧洲卖多少钱？",
-          "local": "assets/media/xiaohongshu/images/fc287dd0984023a1.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://sns-webpic-qc.xhscdn.com/202612311139/f1593072fe22230c45c444497f3a840a/oss-ae/spectrum/1040g440329del7hq280g5q3n5lt3l8ur9ajqcig!nd_dft_wgth_webp_3",
-          "alt": "中国9美元的钇在欧洲卖多少钱？",
-          "local": "assets/media/xiaohongshu/images/0fb68c6519db7359.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://sns-webpic-qc.xhscdn.com/202612311139/428d80236d3cd60c924102f19269d9a0/oss-ae/spectrum/1040g440329del7hq28105q3n5lt3l8urmlqo59o!nd_dft_wlteh_webp_3",
-          "alt": "中国9美元的钇在欧洲卖多少钱？",
-          "local": "assets/media/xiaohongshu/images/25754927cbed2c7e.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://sns-webpic-qc.xhscdn.com/202612311139/88f5fcfbe5a274ac72797913e936362f/oss-ae/spectrum/1040g440329del7hq281g5q3n5lt3l8urf51fj08!nd_dft_wgth_webp_3",
-          "alt": "中国9美元的钇在欧洲卖多少钱？",
-          "local": "assets/media/xiaohongshu/images/325ced92a8230e9c.webp"
-        }
-      ],
-      "url": "https://www.xiaohongshu.com/explore/6b350264000000000a038400?xsec_token=AB8lEfDXlt77xbo32BBMTS0ZZ2DAFsiR6bqRFJuqHG3sI=&xsec_source=app_share",
-      "metrics": {
-        "likes": 0,
-        "comments": 0,
-        "reposts": 0,
-        "bookmarks": 0
-      }
-    },
-    {
       "id": "x-2138463697068581038",
       "platform": "x",
       "author": {
@@ -8167,6 +8114,59 @@ window.__FEED_DATA__ = {
       "source_lang": "en"
     },
     {
+      "id": "xhs-6b350264000000000a038400",
+      "platform": "xiaohongshu",
+      "author": {
+        "id": "xhs-68772d7a000000000e02a3db",
+        "name": "SemiAnalysis",
+        "handle": "68772d7a000000000e02a3db",
+        "avatar": "assets/media/xiaohongshu/avatars/528b948c4f533ab7.webp",
+        "avatar_url": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31k02k28j34005q3n5lt3l8urgkppngg?imageView2/2/w/540/format/webp|imageMogr2/strip2",
+        "profile_url": "https://www.xiaohongshu.com/user/profile/68772d7a000000000e02a3db",
+        "verified": false,
+        "avatar_local": "assets/media/xiaohongshu/avatars/528b948c4f533ab7.webp"
+      },
+      "created_at": "2026-12-31T10:08:00+08:00",
+      "source": "",
+      "location": "卢森堡",
+      "title": "中国9美元的钇在欧洲卖多少钱？",
+      "text": "最近很多人都在讨论中美之间针锋相对的贸易战，其中关键矿产是中国最有力的筹码之一。美国内政部列出了 60 种关键矿产，我们为每一种都补上了中国在开采和加工环节的占比。\n\t\n在这 60 种矿产中，有 36 种的全球供应至少有一半在中国加工，有 18 种至少 50% 在中国开采。\n\t\n我们从中挑出了对芯片和数据中心最关键的 19 种，其中 15 种的供应至少有一半在中国加工，包括 99% 的镓和 94% 的锗。\n\t\n钇用于芯片刻蚀机的内部涂层，几乎全部由中国加工。从 2025 年 4 月起，出口钇就需要中国发放许可证，许可证将在明年 1 月迎来续期。中国对钇掌控得有多死，从巨大的价差就一目了然：欧洲每公斤 1,150 美元，中国则是 9 美元。\n\t\n如果美国对华贸易战升温，这些关键矿产就是中国可以动用的筹码，分量很重却被低估，足以让很大一部分半导体供应链陷入停摆。\n\t\n#关键矿产[话题]#  #半导体[话题]#  #数据中心[话题]#  #中美贸易战[话题]#",
+      "tags": [],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://sns-webpic-qc.xhscdn.com/202612311139/f5712c74a00d37109322c0cbe04410c9/oss-ae/spectrum/1040g440329del7hq28005q3n5lt3l8ur74597p0!nd_dft_wlteh_webp_3",
+          "alt": "中国9美元的钇在欧洲卖多少钱？",
+          "local": "assets/media/xiaohongshu/images/fc287dd0984023a1.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://sns-webpic-qc.xhscdn.com/202612311139/f1593072fe22230c45c444497f3a840a/oss-ae/spectrum/1040g440329del7hq280g5q3n5lt3l8ur9ajqcig!nd_dft_wgth_webp_3",
+          "alt": "中国9美元的钇在欧洲卖多少钱？",
+          "local": "assets/media/xiaohongshu/images/0fb68c6519db7359.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://sns-webpic-qc.xhscdn.com/202612311139/428d80236d3cd60c924102f19269d9a0/oss-ae/spectrum/1040g440329del7hq28105q3n5lt3l8urmlqo59o!nd_dft_wlteh_webp_3",
+          "alt": "中国9美元的钇在欧洲卖多少钱？",
+          "local": "assets/media/xiaohongshu/images/25754927cbed2c7e.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://sns-webpic-qc.xhscdn.com/202612311139/88f5fcfbe5a274ac72797913e936362f/oss-ae/spectrum/1040g440329del7hq281g5q3n5lt3l8urf51fj08!nd_dft_wgth_webp_3",
+          "alt": "中国9美元的钇在欧洲卖多少钱？",
+          "local": "assets/media/xiaohongshu/images/325ced92a8230e9c.webp"
+        }
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6b350264000000000a038400?xsec_token=AB8lEfDXlt77xbo32BBMTS0ZZ2DAFsiR6bqRFJuqHG3sI=&xsec_source=app_share",
+      "metrics": {
+        "likes": 0,
+        "comments": 0,
+        "reposts": 0,
+        "bookmarks": 0
+      }
+    },
+    {
       "id": "x-2138449588701061323",
       "platform": "x",
       "author": {
@@ -8275,7 +8275,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-31T09:32:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 江苏",
       "title": "",
       "text": "今天硅谷一个大新闻，综合路透社和投行（摩根大通/瑞银）的最新估计。谷歌明年的芯片产能（注意是数量）和英伟达持平了，都是900万颗，单颗芯片纸面差距依旧较大。。。谷歌走的是低功耗，低成本，长跑消耗性打法。英伟达是高举高打，领跑型打法。 谷歌这种坚持力还是可怕的。\n\n而且2026年4月开放外部企业部署，把数据控制权和物理隔离权交给了企业，这种私有部署的价值，也是走在了行业前列。也正是为什么 Meta、OpenAI 这些巨头愿意采购 TPU：它们有自己的顶级闭源模型，缺的是高性价比、不受制于英伟达单一供应商的算力底座",
       "tags": [],
@@ -8316,7 +8316,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-31T09:31:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 北京",
       "title": "",
       "text": "为啥想到要鸡娃就是压KPI给你呢？要不你俩公平点，你负责鸡进藤校，他负责鸡进奥运会。不知道男的为啥自己帮孩子拍个目标，就觉得别人有义务按他规划的实现？",
       "tags": [],
@@ -8395,7 +8395,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-31T09:20:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 北京",
       "title": "",
       "text": "养老问题当然也可以通过不养老来解决，老有所养比买名牌包奢侈多了。",
       "tags": [],
@@ -8431,7 +8431,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-31T09:19:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 江苏",
       "title": "",
       "text": "昨天把A厂code的KYC通过后，今天的硅谷新闻简报正常发出了，而且把之前几次因为block导致没处理的，也做了补报，这个AI实在是太全面了，太懂用户内心了。。。 ​​​",
       "tags": [],
@@ -8639,7 +8639,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-31T08:02:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 美国",
       "title": "",
       "text": "是的，借鉴思路最重要//@业务员小韩:我刚用这个思路解决了几个问题。果然他山之石 可以攻玉。",
       "tags": [],
@@ -8687,7 +8687,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-31T07:48:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 中国香港",
       "title": "",
       "text": "只转。 ​​​",
       "tags": [],
@@ -8792,7 +8792,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-31T07:17:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 中国香港",
       "title": "",
       "text": "转。 ​​​",
       "tags": [],
@@ -8891,7 +8891,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-31T06:42:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 北京",
       "title": "",
       "text": "英超超话曼联超话阿森纳超话切尔西超话利物浦超话 2026年的最后一个比赛日，传统豪门枪炮轰鸣。曼联收获不丢球的两连胜，积分榜上冲到第15位，成功反弹的关键是拉什福德与B费的优异表现：近三轮拉什福德两球两助攻B费三球一助攻；切尔西也连赢两支升班马，慢慢逼近争四集团；利物浦破纪录了，成为英超历史上首支两球落后最后三球优势大胜的客场球队，上半场40分钟维拉队的明斯被罚下与阿利松的多次精彩扑救是转折点；阿森纳踢得并不理想，但伦敦德比战仍然完成逆转，布莱顿与曼城失分的情况下，阿尔特塔感觉又稳了！",
       "tags": [],
@@ -9104,7 +9104,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-31T03:33:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 北京",
       "title": "",
       "text": "英超超话利物浦超话你们今晚同时看几场？2026年的最后一个比赛日，我和张指在@咪咕视频 等候各位。维拉VS利物浦，一个生龙活虎猛将如云，一个伤兵满营客场挣扎。难啊！红军必须有超水准表现才有机会拿分。 ​​​",
       "tags": [],
@@ -9441,7 +9441,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-30T23:54:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "JADATOYS 官方发布了一段 少年街霸 隆 的可动展示视频 小白哥乌拉诺斯的微博视频 ​​​",
       "tags": [],
@@ -9476,7 +9476,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-30T23:48:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "集美殿堂 发布 1/6 圣斗士星矢 天马座星矢雕像#圣斗士星矢# 小白哥乌拉诺斯的微博视频 ​​​",
       "tags": [],
@@ -9511,7 +9511,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-30T23:38:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "Flame Toys 公布 Furai Model 风雷模型 DJD 黑狗队 Tarn 塔恩#变形金刚# ​​​",
       "tags": [],
@@ -9643,7 +9643,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-30T23:35:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "blitzway CARBOTIX 系列再次推出 VOLTRON 百兽王，高18cm 标准7寸 复古兼具美型的宇宙保护神 2027年第一季度发售，定价22万韩币，折合人民币1170元 ​​​",
       "tags": [],
@@ -10308,77 +10308,8 @@ window.__FEED_DATA__ = {
         "comments": 0,
         "reposts": 0,
         "bookmarks": 0
-      }
-    },
-    {
-      "id": "xhs-6b350690000000000a039c00",
-      "platform": "xiaohongshu",
-      "author": {
-        "id": "xhs-68772d7a000000000e02a3db",
-        "name": "SemiAnalysis",
-        "handle": "68772d7a000000000e02a3db",
-        "avatar": "assets/media/xiaohongshu/avatars/528b948c4f533ab7.webp",
-        "avatar_url": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31k02k28j34005q3n5lt3l8urgkppngg?imageView2/2/w/540/format/webp|imageMogr2/strip2",
-        "profile_url": "https://www.xiaohongshu.com/user/profile/68772d7a000000000e02a3db",
-        "verified": false,
-        "avatar_local": "assets/media/xiaohongshu/avatars/528b948c4f533ab7.webp"
       },
-      "created_at": "2026-12-30T21:50:51+08:00",
-      "source": "",
-      "location": "",
-      "title": "2026年起国产设备靠什么继续抢份额？",
-      "text": "刻蚀和沉积是中国最大的两个 WFE 市场，合计占 2025 年设备支出的 43%。中国设备商正在扩大份额，我们预计它们 2027 年的销售额将首次超过应用材料、泛林集团和东京电子三家之和。\n\t\n2022—2025 年，出口管制是市场份额变动的关键诱因，对泛林集团的存储器介质刻蚀和应用材料的金属沉积业务冲击最大，也加速了中国晶圆厂的国产化进程。同期，ASM International 的 ALD 与外延设备、Kokusai 的批式 ALD 炉管虽然扩大了份额，但我们认为，这一份额增长已在 2025 年见顶。\n\t\n而从 2026 年起，晶圆厂路线图和中国设备商的新设备正成为推动份额变动的主要动力，因为新建晶圆厂定下了超过 50% 的国产化目标，并与中国厂商联合开发设备。\n\t\n在这轮份额变动中，我们认为中微公司、北方华创和拓荆科技是最大受益者：中微公司在高深宽比介质刻蚀和低温刻蚀上取得进展；北方华创是平台型厂商，强项在导体刻蚀和 PVD；拓荆科技则在 PECVD 上有优势，并计划新增 PVD 设备。\n\t\n如果想进一步了解这些厂商的份额增长情况，以及哪些国际老牌厂商在中国市场面临最大的竞争威胁，欢迎订阅我们的 WFE 模型！\n\t\n#半导体设备[话题]#  #WFE[话题]#  #中微公司[话题]#  #北方华创[话题]#  #拓荆科技[话题]#",
-      "tags": [],
-      "media": [
-        {
-          "type": "image",
-          "url": "https://sns-webpic-qc.xhscdn.com/202612302247/0bda8a4ccd8acc01b7b95402c3a919a5/oss-ae/spectrum/1040g440329df1gc82e005q3n5lt3l8urmf4b5m8!nd_dft_wgth_webp_3",
-          "alt": "2026年起国产设备靠什么继续抢份额？",
-          "local": "assets/media/xiaohongshu/images/a897337c8682be31.webp"
-        }
-      ],
-      "url": "https://www.xiaohongshu.com/explore/6b350690000000000a039c00?xsec_token=AB8lEfDXlt77xbo32BBMTS0ejNHA8EYV1AiVuKt7DFVQE=&xsec_source=app_share",
-      "metrics": {
-        "likes": 0,
-        "comments": 0,
-        "reposts": 0,
-        "bookmarks": 0
-      }
-    },
-    {
-      "id": "xhs-6b3503e4000000000a038800",
-      "platform": "xiaohongshu",
-      "author": {
-        "id": "xhs-68772d7a000000000e02a3db",
-        "name": "SemiAnalysis",
-        "handle": "68772d7a000000000e02a3db",
-        "avatar": "assets/media/xiaohongshu/avatars/528b948c4f533ab7.webp",
-        "avatar_url": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31k02k28j34005q3n5lt3l8urgkppngg?imageView2/2/w/540/format/webp|imageMogr2/strip2",
-        "profile_url": "https://www.xiaohongshu.com/user/profile/68772d7a000000000e02a3db",
-        "verified": false,
-        "avatar_local": "assets/media/xiaohongshu/avatars/528b948c4f533ab7.webp"
-      },
-      "created_at": "2026-12-30T21:50:51+08:00",
-      "source": "",
-      "location": "",
-      "title": "美光为何改了ID2晶圆厂的投产表述？",
-      "text": "美光调整了对爱达荷州第二座晶圆厂 ID2 的表述：10 月 9 日的 10-K 年报写的是“2028 自然年年底前产出首批晶圆”，而 12 月 18 日的 10-Q 季报改成了“2028 自然年年底洁净室准备就绪”。\n\t\n即便洁净室就绪，后续也还得完成设备搬入、安装和验证，才能产出第一片晶圆。以 ID1 为例，美光在截至 12 月 3 日的季度搬入了首台设备，预计 2027 年年中产出首批晶圆，中间间隔两到三个季度。如果按类似进度推算，ID2 的首批晶圆产出实际上会推迟到 2029 年年中。\n\t\n此外，12 月 17 日的财报电话会上，美光谈到 ID1 和纽约州首座晶圆厂时仍保留了“按计划推进”的说法，提到 ID2 时却没再这么说。我们认为，这说明美光在设备投资上保持灵活，并根据需求控制新增产能的节奏——三星、SK 海力士和美光这三大内存厂商此前也反复表态会这么做。\n\t\n#美光[话题]#  #内存[话题]#  #晶圆厂[话题]#",
-      "tags": [],
-      "media": [
-        {
-          "type": "image",
-          "url": "https://sns-webpic-qc.xhscdn.com/202612302247/39ff4b499e39f0a65787f0ad54c6ba5e/oss-ae/spectrum/1040g440329der1liia005q3n5lt3l8urh817he0!nd_dft_wgth_webp_3",
-          "alt": "美光为何改了ID2晶圆厂的投产表述？",
-          "local": "assets/media/xiaohongshu/images/25a0667f4dcc7474.webp"
-        }
-      ],
-      "url": "https://www.xiaohongshu.com/explore/6b3503e4000000000a038800?xsec_token=AB8lEfDXlt77xbo32BBMTS0cBIPJOFY2UTarqAoFPwawo=&xsec_source=app_share",
-      "metrics": {
-        "likes": 0,
-        "comments": 0,
-        "reposts": 0,
-        "bookmarks": 0
-      }
+      "time_unverified": true
     },
     {
       "id": "x-2138266028564222096",
@@ -10418,6 +10349,76 @@ window.__FEED_DATA__ = {
       "source_lang": "en"
     },
     {
+      "id": "xhs-6b350690000000000a039c00",
+      "platform": "xiaohongshu",
+      "author": {
+        "id": "xhs-68772d7a000000000e02a3db",
+        "name": "SemiAnalysis",
+        "handle": "68772d7a000000000e02a3db",
+        "avatar": "assets/media/xiaohongshu/avatars/528b948c4f533ab7.webp",
+        "avatar_url": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31k02k28j34005q3n5lt3l8urgkppngg?imageView2/2/w/540/format/webp|imageMogr2/strip2",
+        "profile_url": "https://www.xiaohongshu.com/user/profile/68772d7a000000000e02a3db",
+        "verified": false,
+        "avatar_local": "assets/media/xiaohongshu/avatars/528b948c4f533ab7.webp"
+      },
+      "created_at": "2026-12-30T21:26:40+08:00",
+      "source": "",
+      "location": "卢森堡",
+      "title": "2026年起国产设备靠什么继续抢份额？",
+      "text": "刻蚀和沉积是中国最大的两个 WFE 市场，合计占 2025 年设备支出的 43%。中国设备商正在扩大份额，我们预计它们 2027 年的销售额将首次超过应用材料、泛林集团和东京电子三家之和。\n\t\n2022—2025 年，出口管制是市场份额变动的关键诱因，对泛林集团的存储器介质刻蚀和应用材料的金属沉积业务冲击最大，也加速了中国晶圆厂的国产化进程。同期，ASM International 的 ALD 与外延设备、Kokusai 的批式 ALD 炉管虽然扩大了份额，但我们认为，这一份额增长已在 2025 年见顶。\n\t\n而从 2026 年起，晶圆厂路线图和中国设备商的新设备正成为推动份额变动的主要动力，因为新建晶圆厂定下了超过 50% 的国产化目标，并与中国厂商联合开发设备。\n\t\n在这轮份额变动中，我们认为中微公司、北方华创和拓荆科技是最大受益者：中微公司在高深宽比介质刻蚀和低温刻蚀上取得进展；北方华创是平台型厂商，强项在导体刻蚀和 PVD；拓荆科技则在 PECVD 上有优势，并计划新增 PVD 设备。\n\t\n如果想进一步了解这些厂商的份额增长情况，以及哪些国际老牌厂商在中国市场面临最大的竞争威胁，欢迎订阅我们的 WFE 模型！\n\t\n#半导体设备[话题]#  #WFE[话题]#  #中微公司[话题]#  #北方华创[话题]#  #拓荆科技[话题]#",
+      "tags": [],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://sns-webpic-qc.xhscdn.com/202612302247/0bda8a4ccd8acc01b7b95402c3a919a5/oss-ae/spectrum/1040g440329df1gc82e005q3n5lt3l8urmf4b5m8!nd_dft_wgth_webp_3",
+          "alt": "2026年起国产设备靠什么继续抢份额？",
+          "local": "assets/media/xiaohongshu/images/a897337c8682be31.webp"
+        }
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6b350690000000000a039c00?xsec_token=AB8lEfDXlt77xbo32BBMTS0ejNHA8EYV1AiVuKt7DFVQE=&xsec_source=app_share",
+      "metrics": {
+        "likes": 0,
+        "comments": 0,
+        "reposts": 0,
+        "bookmarks": 0
+      }
+    },
+    {
+      "id": "xhs-6b3503e4000000000a038800",
+      "platform": "xiaohongshu",
+      "author": {
+        "id": "xhs-68772d7a000000000e02a3db",
+        "name": "SemiAnalysis",
+        "handle": "68772d7a000000000e02a3db",
+        "avatar": "assets/media/xiaohongshu/avatars/528b948c4f533ab7.webp",
+        "avatar_url": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31k02k28j34005q3n5lt3l8urgkppngg?imageView2/2/w/540/format/webp|imageMogr2/strip2",
+        "profile_url": "https://www.xiaohongshu.com/user/profile/68772d7a000000000e02a3db",
+        "verified": false,
+        "avatar_local": "assets/media/xiaohongshu/avatars/528b948c4f533ab7.webp"
+      },
+      "created_at": "2026-12-30T21:15:16+08:00",
+      "source": "",
+      "location": "卢森堡",
+      "title": "美光为何改了ID2晶圆厂的投产表述？",
+      "text": "美光调整了对爱达荷州第二座晶圆厂 ID2 的表述：10 月 9 日的 10-K 年报写的是“2028 自然年年底前产出首批晶圆”，而 12 月 18 日的 10-Q 季报改成了“2028 自然年年底洁净室准备就绪”。\n\t\n即便洁净室就绪，后续也还得完成设备搬入、安装和验证，才能产出第一片晶圆。以 ID1 为例，美光在截至 12 月 3 日的季度搬入了首台设备，预计 2027 年年中产出首批晶圆，中间间隔两到三个季度。如果按类似进度推算，ID2 的首批晶圆产出实际上会推迟到 2029 年年中。\n\t\n此外，12 月 17 日的财报电话会上，美光谈到 ID1 和纽约州首座晶圆厂时仍保留了“按计划推进”的说法，提到 ID2 时却没再这么说。我们认为，这说明美光在设备投资上保持灵活，并根据需求控制新增产能的节奏——三星、SK 海力士和美光这三大内存厂商此前也反复表态会这么做。\n\t\n#美光[话题]#  #内存[话题]#  #晶圆厂[话题]#",
+      "tags": [],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://sns-webpic-qc.xhscdn.com/202612302247/39ff4b499e39f0a65787f0ad54c6ba5e/oss-ae/spectrum/1040g440329der1liia005q3n5lt3l8urh817he0!nd_dft_wgth_webp_3",
+          "alt": "美光为何改了ID2晶圆厂的投产表述？",
+          "local": "assets/media/xiaohongshu/images/25a0667f4dcc7474.webp"
+        }
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6b3503e4000000000a038800?xsec_token=AB8lEfDXlt77xbo32BBMTS0cBIPJOFY2UTarqAoFPwawo=&xsec_source=app_share",
+      "metrics": {
+        "likes": 0,
+        "comments": 0,
+        "reposts": 0,
+        "bookmarks": 0
+      }
+    },
+    {
       "id": "weibo-Ryns9Euzs",
       "platform": "weibo",
       "author": {
@@ -10432,7 +10433,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-30T21:11:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 江苏",
       "title": "",
       "text": "美国动手前明显没通知英法。。。太狂妄了。今天划个90公里安全区，明天可能就900公里了。",
       "tags": [],
@@ -10509,7 +10510,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-30T20:23:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "活着的畅安先生？意思是我知道的瓜太多了。等着吧，三十五年后我也写自选集回忆录",
       "tags": [],
@@ -10586,7 +10587,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-30T20:18:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "说难听点儿, 对于半导体产业, 不少人讲的逻辑其实就是龟兔赛跑而已.  高盛拆解未来五年芯片产业: 摩尔定律逼近极限, 台积电的护城河反而更深了 网页链接 ​​​",
       "tags": [],
@@ -10719,7 +10720,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-30T18:11:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 北京",
       "title": "",
       "text": "diss秦皇汉武唐宗宋祖和成吉思汗这位，是真有diss的本钱//@李鲆:老辛只能想象“金戈铁马，气吞万里如虎”，写“百万雄狮过大江”那位是真有百万军队//@当时的月亮_777:辛弃疾如果有了原子弹，也会这么豪放//@happy-and-luckyer:你有原子弹，我也原子弹，大家协议好，互相不投弹",
       "tags": [],
@@ -10755,7 +10756,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-30T17:52:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 北京",
       "title": "",
       "text": "非常困难！我不吃早饭，11点喝杯咖啡吃点零食，中午一份白人饭配一杯酸奶，晚8点之后如果吃完晚饭就刷牙不再吃东西了，晚饭尽量78分饱，白天11点到晚饭前补一点坚果肉干巧克力之类的小零食，一周4-6练，近期每天复胖二两。再复胖一阵子，只能考虑零食也戒了。 查看图片",
       "tags": [],
@@ -10797,7 +10798,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-30T17:03:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "一千五百年前，她们为什么牵着手？\n\n这是洛阳杨机墓出土的北朝牵手女俑。每次看到她们，我都会觉得很温暖。\n\n在央视财经《AI创造力之夜》上，豆包向白岩松提了一个关于二十年后AI的问题。白岩松听后感慨，好的提问比回答其实更难。\n\n于是我也想试试，把这张照片发给豆包，让它来问我。\n\n聊着聊着，豆包反问我，如果没有“闺蜜”这个现代词，我们还能从这双相牵的手里读出什么？\n\n我们会不会习惯于用今天的情感去理解古人？可如果过于强调古今的差异，又会不会忽略了人类情感的共通性？\n\n豆包有句话，我挺喜欢：\n\n“我们不能替古人确定他们的感情，但可以尊重他们可能拥有的、与我们相似的柔软。”\n\n最后，我问豆包，假如能穿越一千五百年，见到当年制作这件陶俑的工匠，只能问他一个问题，你会问什么？\n\n它说：\n\n“您把她们的手塑在一起时，心里想的是哪一种相伴？”\n\n这个问题，我也很想知道答案。\n\n#白岩松被豆包的提问能力惊讶到了#",
       "tags": [],
@@ -10862,7 +10863,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-30T16:40:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 美国",
       "title": "",
       "text": "开源项目推荐：书籍翻译 Skill，支持 EPUB、MOBI、PDF、DOCX 或 Markdown 格式，能让 AI 并行翻完整本，输出支持逐段对照的双语离线网页，还能直接打包成电子书、Word 文档或 PDF。作者 Rainman\n\n翻译时，会先把全书拆成几十上百个小文本块，抽样整理出一份全书共享的术语表并统计词频，再分批派出多个 AI 分身并行翻译。每个分身只领自己那一小块、用到的词条和前后衔接的邻近段落，翻完单独存档，合并打包前还有脚本逐块核对原稿和译稿是否一一对应。\n\n另外它的漫画翻译做的挺有意思，不是走的图片翻译，虽然我觉得那样效果更好，不过成本会高一些，它走的是图片文字识别与原地覆盖，把气泡位置的文字和坐标用Python 的 Pillow 库识别出来，翻译走的是多模态，会比较准确，翻译后的文字用 HTML+CSS 覆盖在上面。\n\n运行前本机需要装好 Python 3.9 以上版本、Pandoc 和 Calibre（Windows 需通过 Linux 子系统 WSL 运行）。\n\n遇到扫描版或公式表格密集的复杂 PDF，建议先做文字识别或用 MinerU、Marker 这类版面解析工具转成 Markdown 再翻。\n\n项目地址：网页链接",
       "tags": [],
@@ -10903,7 +10904,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-30T16:13:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 美国",
       "title": "",
       "text": "一个 GPT 6.3 Astra 和 Opus 5.6 做的小游戏，你扮演监狱囚犯，要努力别让肥皂掉了，不然就要被捡肥皂了。\n\n在线试玩：\n网页链接 宝玉xp的微博视频 ​​​",
       "tags": [],
@@ -10944,7 +10945,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-30T15:44:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 美国",
       "title": "",
       "text": "翁家翌最近提出了一个观点，就是启发式学习（Heuristic Learning，简称 HL），简单来说就是让代码不停的进化，从而能解决很多之前神经网络才能解决的问题。\n\n比如说让程序玩一个打砖块的游戏，一开始算法可能很简陋，只能追着小球跑，然后在玩的过程中，发现可以预判落点，再通过反复玩修复一些 edge cases，最终这段程序就能在打砖块上取得很不错的成绩。\n\n关键是这样的程序一旦训练成功，相比神经网络成本要低很多很多，只需要消耗 CPU 而不是 GPU。\n\n包括经典的依靠神经网络解决的下围棋、识别图片，都可以用这种不断优化程序的方式取得不错的成绩。\n\n还有引用机器手转笔，翁家翌给出的用 GPT 6.3 Astra 在仿真环境反复是动作、看轨迹、自己设计打分标准，最后训练出来的只有 365 字节的 Python 代码，效果已经相当惊人了。\n\n用代码比起神经网络还有一个很大的优势，就是反馈周期短，有没有效果马上就知道，已经调好的模块也不会改坏，相对于神经网络的黑盒子，代码更加透明和安全。\n\n但这种方式也有一些局限：\n1. 必须依赖大模型，人是不可能靠这种方式来反复训练提升代码的，但是大模型可以不知疲倦还可以成千上万个 Agent 一起搞\n2. 需要有一个可以量化的标准，这一点其实和现在强化学习很像，数学、编程这样有标准答案的就可以提升很快，但是没有统一标准的，比如写作风格之类，就很难\n3. 视觉任务还比较难，纯代码目前还比不上专门的视觉神经网络\n\n不过这个观点启发还是挺大的，我们日常用 Agent，很多任务，没必要每次都用模型跑一遍，固定成代码来跑又快又便宜。\n\n比如说很多人喜欢用 computer use 来做 e2e 测试，速度慢成本高，大部分场景换成 playwright 这种写 e2e 代码，要快捷稳定多了。\n\n更多细节整理在了：网页链接 宝玉xp的微博视频",
       "tags": [],
@@ -10985,7 +10986,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-30T15:00:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 中国香港",
       "title": "",
       "text": "《路透社》报道，委内瑞拉的三个孩子的母亲埃尼亚·富恩马约尔说，在马杜罗倒台时，她曾喜极而泣。然而，如今她说，自己的日常生活并未得到改善。\n却眼看着委国权贵阶层暴富，而我们却毫无机会，这令人痛心。见图1。 ​​​",
       "tags": [],
@@ -11074,7 +11075,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-30T14:41:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 北京",
       "title": "",
       "text": "今年夏威夷果特别便宜，十几块钱一斤，我觉得比开心果好吃😋//@冷漠老太桃乐丝:sad……早知道当时多给我爹买几包……",
       "tags": [],
@@ -11169,7 +11170,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-30T14:09:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 广东",
       "title": "",
       "text": "冬日暖阳，重温《彭德怀自述》。 他坦然记下自己在西北战场的两次指挥错误，这两次错误，都出现在连续取胜之后，是胜利催生的急躁与主观判断脱离实际带来的教训。\n\n第一次是一九四七年十月下旬发起的第二次榆林战役。在此之前，西北野战军刚刚打下清涧，活捉廖昂，士气高涨。部队已经连续半年多艰苦转战，陕北寒冬将至，本应在清涧、延长一线停下来，抓紧时间开展新式整军，消化俘虏、休养部队。彭德怀当时一心想着中央机关在米脂、绥德一带的安全，认为拿下榆林就能消除北线威胁，同时取得补给，于是决定北上围攻榆林。\n\n这里要区分，在此之前的第一次榆林战役，是一九四七年八月，初衷是围点打援，调动胡宗南主力北上，配合陈赓、谢富治兵团南渡黄河，属于战略调动。那次外围作战顺利，扫清镇北台、红石峡等据点，两次攻城未能破城，又发现钟松的整编三十六师已经绕路快速逼近，西野主动撤围，歼敌五千余人，自身伤亡一千八百多人，整体战略目标达成，并不属于他自认的错误。钟松出沙漠，则成为国军吹嘘的成功案例。钟松36师后在沙家店被歼灭，本人逃脱，去台湾后依旧胡宗南副职，享年95岁。\n\n第二次攻打榆林，从十月底打到十一月中旬，将近一个月，外围虽然顺利扫清，但是榆林城防经过加固，守军依托城墙、工事顽强抵抗，加上国民党空军持续空投支援，坑道爆破多次都没能达成破城效果。马鸿逵的宁夏援军、邓宝珊的绥远援兵又陆续赶来，西野在元大滩重创宁马援军，却无法阻挡援兵向榆林靠拢。此战一共歼敌六千八百余人，西野伤亡四千三百多人，还有不少冻伤、非战斗减员，最终只能撤围。更大的损失，是白白消耗了宝贵的休整窗口，新式整军被迫推迟一个半月。\n\n第二次他自己承认的错误，是西府陇东战役，发生在瓦子街大捷之后。瓦子街一战全歼刘戡兵团，西北战局大为改观，西野顺势进入陇东，截断西兰公路。按道理，此时应当收拢部队休整，消化瓦子街俘虏，巩固战果。但彭德怀生出乘胜扩大战果的想法，计划远程奔袭宝鸡，捣毁胡宗南最重要的后勤物资仓库，以此快速缩短西北战事。他当时判断胡、马之间矛盾很深，青马不会积极协同胡宗南，胡宗南集结重兵的速度也有限，这个预判严重低估了敌人在共同目标下协同的紧迫性。一九四八年四月十六日战役打响，部队分三路向西推进，接连拿下旬邑、彬县、凤翔、岐山，四月二十六日，一纵、二纵合力攻克宝鸡，歼灭守敌整编七十六师，师长徐保重伤被俘后身亡，缴获堆积如山的弹药粮草。连带的重大收获是，延安、洛川的国民党守军害怕后路被切断，主动弃城撤退，延安得以收复。可形势很快反转，胡宗南迅速调集裴昌会十一个旅西援，蒋介石同时下令马步芳出兵，马继援的整编八十二师快速南下夹击。阻击防线出现漏洞，四纵一部后撤，六纵教导旅在长武抵挡不住青马攻势，西野主力瞬间陷入背敌两面夹击的险境，来不及转运宝鸡缴获的物资，只能紧急撤出宝鸡，向北转入陇东，打算先摆脱胡宗南，再寻机歼灭马继援。转移途中险象环生，五月五日六纵教导旅在屯子镇遭到青马包围，缺水缺粮，苦战突围，损失惨重。之后一路向东回撤，胡宗南大军在后紧追，马家骑兵不断侧翼袭扰，在肖金镇、荔镇一带，全军再度面临被合围的风险，依靠二纵顽强守住荔镇通道，主力才得以脱身。直到五月十二日，部队回到马栏老解放区，才算脱离险境。整场战役歼敌两万一千九百多人，解放十余座县城，战略成果突出，但是代价巨大，西野总减员近一万五千人，其中伤亡六千五百余人，还有大量人员失散、被俘、逃亡，后续虽有部分人员归队，六纵教导旅元气大伤，原定建立麟游山区根据地、收复陇东的目标落空。部队长期极度疲劳，不少原本可以抓住的歼敌机会，都无力实施。后来在土基会议上，彭德怀主动承担主要责任，写入自述时总结，这是大胜之后的急躁病、轻敌思想，是主观主义，带有冒险主义色彩，最容易发生在接连取得胜利的时候。\n\n两次教训放在一起看，有相通之处。指挥员在胜利之后，容易放大自己的主观愿望，忽视客观条件的边界，低估对手的韧性与机动能力。\n\n#彭德怀自述##西北战场两次失误#",
       "tags": [],
@@ -11216,7 +11217,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-30T13:47:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 广东",
       "title": "",
       "text": "对坏人而言，害人是一种乐趣，即便自己没有任何收益。//@tombkeeper:举报谭秦东的是他在湘雅医学院的石家庄籍女校友。刚才看到严老师问：“举报者以后还能心安理得地过日子吗？”以我对人类的了解，能。",
       "tags": [],
@@ -11252,7 +11253,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-30T13:31:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 北京",
       "title": "",
       "text": "活活不干，吃嘛嘛香//@柠檬树下大刘鸭:饭饭不吃，被被不叠……",
       "tags": [],
@@ -11277,40 +11278,6 @@ window.__FEED_DATA__ = {
             "local": "assets/media/weibo/images/95dd6d80bb13b7b9.jpg"
           }
         ]
-      }
-    },
-    {
-      "id": "xhs-6b348d5f000000000f03341f",
-      "platform": "xiaohongshu",
-      "author": {
-        "id": "xhs-613195b800000000020270f0",
-        "name": "洪灝",
-        "handle": "613195b800000000020270f0",
-        "avatar": "",
-        "avatar_url": "",
-        "profile_url": "https://www.xiaohongshu.com/user/profile/613195b800000000020270f0",
-        "verified": false
-      },
-      "created_at": "2026-12-30T13:17:18+08:00",
-      "source": "",
-      "location": "",
-      "title": "洪灝获评“2026 年度最具影响力经济学家”",
-      "text": "承蒙大家的厚爱，我非常荣幸获评“2026年度最具影响力经济学家”，深觉受之有愧。市场周期如潮起潮落，虽然我有幸预测到了今年六月半导体泡沫的崩裂，但也只是偶尔得幸窥见潮汐的纹路。过去一年若有只言片语尚能经得起检验，多半是周期宽厚，容我侥幸言中；也感谢读者一路宽容，让我在喧嚣中仍能謇謇谔谔，不避批鳞之讥。\n\t\n经济学不是占卜，影响力更非桂冠。我将继续以执经问难之心，敬畏周期的规律，努力做到知行合一，在众声喧哗里守住审慎和清醒。\n\t\n谢谢大家一路以来的支持和鼓励。顺祝您新年快乐！\n\t\n洪灝\n2026.12.30",
-      "tags": [],
-      "media": [
-        {
-          "type": "image",
-          "url": "https://sns-webpic-qc.xhscdn.com/202612301408/8f05be3220cd5531f13ab03dc43507ec/1040g008329d0ebtl5c005o9hims0ks7gdbjb2ro!nd_dft_wlteh_webp_3",
-          "alt": "洪灝获评“2026 年度最具影响力经济学家”",
-          "local": "assets/media/xiaohongshu/images/e84deb75d50fe39d.webp"
-        }
-      ],
-      "url": "https://www.xiaohongshu.com/explore/6b348d5f000000000f03341f?xsec_token=ABRADZXVb6YDOJnWTqSxruJ_SWQIH6I2Ya21kNoEWovgQ=&xsec_source=app_share",
-      "metrics": {
-        "likes": 0,
-        "comments": 0,
-        "reposts": 0,
-        "bookmarks": 0
       }
     },
     {
@@ -11349,6 +11316,40 @@ window.__FEED_DATA__ = {
       }
     },
     {
+      "id": "xhs-6b348d5f000000000f03341f",
+      "platform": "xiaohongshu",
+      "author": {
+        "id": "xhs-613195b800000000020270f0",
+        "name": "洪灝",
+        "handle": "613195b800000000020270f0",
+        "avatar": "",
+        "avatar_url": "",
+        "profile_url": "https://www.xiaohongshu.com/user/profile/613195b800000000020270f0",
+        "verified": false
+      },
+      "created_at": "2026-12-30T12:49:35+08:00",
+      "source": "",
+      "location": "中国香港",
+      "title": "洪灝获评“2026 年度最具影响力经济学家”",
+      "text": "承蒙大家的厚爱，我非常荣幸获评“2026年度最具影响力经济学家”，深觉受之有愧。市场周期如潮起潮落，虽然我有幸预测到了今年六月半导体泡沫的崩裂，但也只是偶尔得幸窥见潮汐的纹路。过去一年若有只言片语尚能经得起检验，多半是周期宽厚，容我侥幸言中；也感谢读者一路宽容，让我在喧嚣中仍能謇謇谔谔，不避批鳞之讥。\n\t\n经济学不是占卜，影响力更非桂冠。我将继续以执经问难之心，敬畏周期的规律，努力做到知行合一，在众声喧哗里守住审慎和清醒。\n\t\n谢谢大家一路以来的支持和鼓励。顺祝您新年快乐！\n\t\n洪灝\n2026.12.30",
+      "tags": [],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://sns-webpic-qc.xhscdn.com/202612301408/8f05be3220cd5531f13ab03dc43507ec/1040g008329d0ebtl5c005o9hims0ks7gdbjb2ro!nd_dft_wlteh_webp_3",
+          "alt": "洪灝获评“2026 年度最具影响力经济学家”",
+          "local": "assets/media/xiaohongshu/images/e84deb75d50fe39d.webp"
+        }
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6b348d5f000000000f03341f?xsec_token=ABRADZXVb6YDOJnWTqSxruJ_SWQIH6I2Ya21kNoEWovgQ=&xsec_source=app_share",
+      "metrics": {
+        "likes": 0,
+        "comments": 0,
+        "reposts": 0,
+        "bookmarks": 0
+      }
+    },
+    {
       "id": "weibo-Ryk9JoNuY",
       "platform": "weibo",
       "author": {
@@ -11363,7 +11364,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-30T12:48:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 北京",
       "title": "",
       "text": "英超超话利物浦超话2026年最后一场英超直播，今晚27:45在@咪咕视频 搭档张指解说维拉VS利物浦。竞猜送外套，评论中最快猜对这场比赛比分+首位进球球员的朋友将可以得到这件红军的中式排扣外套。请注明球队与比分、球员，例如:维拉1:1利物浦（杰克逊）。 ​​​",
       "tags": [],
@@ -11410,7 +11411,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-30T12:41:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "是的，谭医生曾透露，他将那篇质疑文章转发到了自己的朋友圈，一位校友看到后，向鸿茅进行了举报，引发了后续的报案。事发后，该校友退出了所有校友群。——这位举报者以后还能心安理得地过日子吗？真是害人害己。//@笃悠悠的吾:被同学举报也是一个原因",
       "tags": [],
@@ -11521,7 +11522,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-30T11:51:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "@动脉影  我以为你开新展了",
       "tags": [],
@@ -11626,7 +11627,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-30T11:42:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "？是的，就是你想的那样。（国宝五世纪新罗长颈堆塑罐 ​​​",
       "tags": [],
@@ -11679,7 +11680,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-30T11:35:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "谭秦东医生不幸去世，痛心惋惜。他人微言轻，写鸿茅的那篇文章发在美篇上，只有两千多阅读量。鸿茅却大动干戈，痛下狠手，千里抓捕，给谭医生和他的家庭造成惨痛悲剧。鸿茅自己得到了什么？那也是不用说了，看看他们这几天火速下架购买链接就知道。无论是从道义良心还是企业形象和商业利益的角度，他们会后悔吗？假如时光可以倒流，他们当初没有看到那篇文章，或者看到后置之不理，那谭医生逃过一劫，鸿茅也安安稳稳地做他们的生意，岂不两便。\n\n我前几天发过一条关于史翠珊效应的微博，讲摄影师肯尼思·阿德尔曼拍12000张加州海岸线航拍照片，其中一张无意中拍到了史翠珊位于马里布的豪宅。史翠珊随即提起诉讼，索赔5000万美元，要求移除这张照片。其实这张照片仅被下载过6次。诉讼的消息传开后，一个月内阿德尔曼的网站涌入了超过420000名访客，照片也被各大媒体广泛转载。官司最终被驳回，史翠珊还被判承担对方约17.7万美元的律师费。科技博客Techdirt的创始人迈克·马斯尼克据此提出史翠珊效应，概括这种越压制、越传播的悖论。\n\n其实背后的道理很简单，很平常，也很古老。就是人也好，公司也好，要有基本的人性和常识，不能倚强凌弱，欺人太甚，否则容易事与愿违，搬起石头砸自己的脚。",
       "tags": [],
@@ -11707,7 +11708,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-30T11:32:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "到场了，这几幅作品排队两小时以上  ​​​",
       "tags": [],
@@ -11770,7 +11771,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-30T11:12:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 北京",
       "title": "",
       "text": "贫困天才是大学的风投，只会是点缀性的罢了，类似保险资金投资中pe的占比//@明涛AI_ECON:是的，不过还有补充机制：用企业和校友捐赠来补足特别优秀的贫困生，这样贫困生得到了校友网络的支持可以实现个人抱负，校友网络得到了高水平新鲜血液加入，这是一个正反馈机制。如果财政压力持续加大，给大学的投入减少，中国也不得不走向这一步的。//@Ettu_Brute:那么大学会非常积极地招收家境富裕、",
       "tags": [],
@@ -11806,7 +11807,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-30T11:01:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 北京",
       "title": "",
       "text": "那么大学会非常积极地招收家境富裕、有各种业界渠道的学生，学生个人最好比较能特腾，已经通过各种活动展现过leadership……就跟美国大学现在的录取标准一样！",
       "tags": [],
@@ -11842,7 +11843,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-30T10:24:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 江苏",
       "title": "",
       "text": "安全可能是大模型下一个进入的最肥领域",
       "tags": [],
@@ -11884,7 +11885,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-30T10:17:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 江苏",
       "title": "",
       "text": "值得思考//@金山:模型吞噬一切之个人电脑篇",
       "tags": [],
@@ -11969,7 +11970,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-30T10:02:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 广东",
       "title": "",
       "text": "研究研究",
       "tags": [],
@@ -12011,7 +12012,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-30T09:58:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "TakaraTOMY 变形金刚 MPG-28 Style Gen. Megatron 坦克威震天 变形视频来了，来自 Takahashi Laboratory 的 YouTube #变形金刚# 小白哥乌拉诺斯的微博视频 ​​​",
       "tags": [],
@@ -12046,7 +12047,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-30T09:53:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "E-Hobby 限定 变形金刚人物卡 Wave 18 公布了，这弹超帅！\nGod Fire Convoy & Devil Gigatron (RID Omega Prime & Galvatron)\nOmega Supreem & Turbomaster (Action Master Elite)\nSky Lynx & Predaking\nMetro Titan & Dai Atlas\n火马，冲云霄，顶天者都很帅！#变形金刚# ​​​",
       "tags": [],
@@ -12158,7 +12159,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-30T09:13:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 广东",
       "title": "",
       "text": "早被窝里真好甩掉被窝起来更好美好的生活start ​​​",
       "tags": [],
@@ -12286,7 +12287,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-30T08:26:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "转发微博",
       "tags": [],
@@ -12322,7 +12323,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-30T08:24:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "6年以后还是这句话",
       "tags": [],
@@ -12440,7 +12441,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-30T07:58:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "自由民主為何失去人心 下载链接: 网页链接 访问密码: 1007",
       "tags": [],
@@ -12488,7 +12489,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-30T07:46:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 中国香港",
       "title": "",
       "text": "只转。 ​​​",
       "tags": [],
@@ -12541,7 +12542,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-30T07:36:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 中国香港",
       "title": "",
       "text": "委内瑞拉金字塔底层人空欢喜一场。见图1。这个世界是属于精英们的……。 ​​​",
       "tags": [],
@@ -12594,7 +12595,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-30T07:15:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 中国香港",
       "title": "",
       "text": "富翁为“未日”作准备是因为他知道了普通人不知道的什么？ ​​​",
       "tags": [],
@@ -12647,7 +12648,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-30T07:00:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 中国香港",
       "title": "",
       "text": "灯塔主流财经媒体说，美股连续阴跌是因为长债收益率上升。其实，前期美股大涨时，美长债收益率也上升过。所以说，美股近期阴跌到底是什么原因？别太认真！\n\n到底攻打击古巴是为了转移舆论导向，还是为了古巴的稀有矿产品？CNN议论的是“跟着钱”来找方向。\n或者说，由钱或利益来指明意图。见图3。 ​​​",
       "tags": [],
@@ -12712,7 +12713,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-30T06:31:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 北京",
       "title": "",
       "text": "英超超话曼城超话 中游集团继续成为“争四黑马”，利兹联大破赫尔城的主场不败之身，即时积分榜跳升到第四。曼城错失了缩短与阿森纳积分差距的机会，自上赛季开始他们就踢了两场0：0，分别是今年的第一场和最后一场。马雷斯卡没有让哈兰德轮换休息，战术布置上却没给他提供更多支援。两个边路打不开，谢尔基辜负了期待，缺少创造力。唯一可以安慰球迷的是迎来英超首秀的阿根廷门将鲁利，状态在线能力也得到认可，帮助球队拿到近18场比赛的第二场零封。多纳鲁马可以继续歇歇了................夸赞一下埃弗顿的表现，莫耶斯中场盯人布防成功，上半场门前机会更多，尽管8轮不胜，但让埃弗顿球迷重新建立信心。",
       "tags": [],
@@ -12829,7 +12830,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-30T05:37:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 江苏",
       "title": "",
       "text": "total size 5t 那必然含权重了",
       "tags": [],
@@ -12871,7 +12872,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-30T05:35:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 江苏",
       "title": "",
       "text": "怎么能这么坑消费者呢//@开水族馆的生物男:泡了也没用，跟真的野生大黄鱼体型颜色完全不对，其实市场上一眼就能看出来啊",
       "tags": [],
@@ -12913,7 +12914,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-30T05:31:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 江苏",
       "title": "",
       "text": "这条轨迹太值钱了",
       "tags": [],
@@ -12955,7 +12956,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-30T05:22:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 江苏",
       "title": "",
       "text": "这下严重了，不说就是拷贝走了权重",
       "tags": [],
@@ -12997,7 +12998,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-30T05:16:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 江苏",
       "title": "",
       "text": "许愿",
       "tags": [],
@@ -13061,7 +13062,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-30T03:25:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 美国",
       "title": "",
       "text": "谷歌 12 月 29 日披露，有人在 12 月 24 日和 25 日利用员工凭证漏洞，闯进它的云端测试环境，拷走了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 的代码副本。\n\n吃瓜群众最关心的是模型权重有没有泄露。谷歌博客和母公司 Alphabet 交给美国证监会的 8-K 文件，通篇只写“代码副本”，没提“权重”两个字，既没说丢了，也没说没丢。\n\n至于怎么丢的，谷歌只说：攻击者利用了一个“涉及员工凭证的漏洞”，进入一个独立的云端测试环境，把代码拷了出去。\n\n谷歌公告：网页链接 \n8-K：网页链接",
       "tags": [],
@@ -13239,7 +13240,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-30T01:23:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 美国",
       "title": "",
       "text": "回复@我是张大宁-:是这个道理//@我是张大宁-:回复@我的传球很像托蒂:哈哈，懂了。其实你最需要的就是对前沿模型的盲目相信：就告诉它这是什么什么什么，你可以参考什么什么，然后给我一个什么什么，再根据它的反馈或者产出提要求就好了。 不要担心它能不能读那么大，那么多的文件之类的，这不是你该操心的事情。",
       "tags": [],
@@ -13350,7 +13351,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-29T23:24:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 北京",
       "title": "",
       "text": "以前读“至今思项羽不肯过江东”，只当李清照是女豪杰，后来才知道是被赵明诚弃城逃跑气得。//@颜千叶:前有谢道韫王凝之，后有李清照赵明诚，怎的这些绝世才女的丈夫都是软骨头。",
       "tags": [],
@@ -13386,7 +13387,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-29T22:59:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 浙江",
       "title": "",
       "text": "会不会有点特种兵了？我再纠结一下，要是人多我就不看了 ​​​",
       "tags": [],
@@ -13425,9 +13426,9 @@ window.__FEED_DATA__ = {
         "verified": false,
         "avatar_local": "assets/media/xiaohongshu/avatars/4826f044aa38372a.webp"
       },
-      "created_at": "2026-12-29T22:49:00+08:00",
+      "created_at": "2026-12-29T22:49:38+08:00",
       "source": "",
-      "location": "",
+      "location": "美国",
       "title": "堪比正仓院！奈良出土唐代云龙纹八花镜",
       "text": "奈良明日香村甘樫丘遗迹群新发现一座平安前期木炭椁木棺墓，出土一面直径 19.2 厘米的唐代「云龙纹八花镜」，同出还有纯银发簪与黑漆镜盒残迹。\n\t\n这类纹饰的唐镜目前在日本是首次出土，奈良国立博物馆专家评价其品质堪比正仓院宝物，推测在奈良时代传入日本并传世约百年。\n\t\n铜镜待保存处理后将公开展出，2027 年 2 月 27 日明日香村也会举行发掘报告会。\n\t\n#考古新发现 #文物 #银锭 #青铜器 #奈良",
       "tags": [],
@@ -13500,41 +13501,6 @@ window.__FEED_DATA__ = {
       }
     },
     {
-      "id": "xhs-6b33b8e3000000000c02c800",
-      "platform": "xiaohongshu",
-      "author": {
-        "id": "xhs-68772d7a000000000e02a3db",
-        "name": "SemiAnalysis",
-        "handle": "68772d7a000000000e02a3db",
-        "avatar": "assets/media/xiaohongshu/avatars/528b948c4f533ab7.webp",
-        "avatar_url": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31k02k28j34005q3n5lt3l8urgkppngg?imageView2/2/w/540/format/webp|imageMogr2/strip2",
-        "profile_url": "https://www.xiaohongshu.com/user/profile/68772d7a000000000e02a3db",
-        "verified": false,
-        "avatar_local": "assets/media/xiaohongshu/avatars/528b948c4f533ab7.webp"
-      },
-      "created_at": "2026-12-29T22:37:00+08:00",
-      "source": "",
-      "location": "",
-      "title": "M4 为何能用 SSD 扩展显存？",
-      "text": "MiniMax M4 现已上线 InferenceX。在 M4 开放权重发布前，给大家送上一份圣诞节后的小礼物。\n\t\nM4 是一款 2.74 万亿参数的 MoE 模型，每 token 激活 660 亿参数。相比 M3，MSA2 让每层每 token 的 KV 缓存占用降到了原来的四分之一。借助 MFlashKV，MiniMax 更进一步，在长上下文推理中用 SSD 扩展 GPU 显存。\n\t\n在 GB300 NVL72 上，M4 单会话达到约 900 token/秒/用户；960 并发会话下，两个引擎均达到 130+ token/秒/用户。两项数据均基于 AgentX 的智能体编程工作负载，按 P90 交互性指标测得。\n\t\n特别感谢 @MiniMax__AI、@Inferact 和 @RadixArk 团队，多亏他们，才有了这些早期基准测试！！\n\t\n#MiniMax  #InferenceX  #AI推理  #GB300",
-      "tags": [],
-      "media": [
-        {
-          "type": "image",
-          "url": "https://sns-webpic-qc.xhscdn.com/202612301239/55b997ce66746eb5c9f6dd68ccb83f5e/oss-ae/spectrum/1040g440329c6gnegic005q3n5lt3l8urhhvis08!nd_dft_wgth_webp_3",
-          "alt": "M4 为何能用 SSD 扩展显存？",
-          "local": "assets/media/xiaohongshu/images/4e15d7f7192265fb.webp"
-        }
-      ],
-      "url": "https://www.xiaohongshu.com/explore/6b33b8e3000000000c02c800?xsec_token=ABT_coq2RBiYcdwg2FawB09NjTmMnuqbAyuX8CtDIKhR8=&xsec_source=app_share",
-      "metrics": {
-        "likes": 0,
-        "comments": 0,
-        "reposts": 0,
-        "bookmarks": 0
-      }
-    },
-    {
       "id": "x-2137920656813723665",
       "platform": "x",
       "author": {
@@ -13584,7 +13550,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-29T22:33:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 浙江",
       "title": "",
       "text": "【日本奈良出土唐代云龙纹八花镜】\n\n日本奈良县明日香村教育委员会于 2026 年 12 月 22 日公布，在当地甘樫丘遗迹群一座平安时代前期（9 世纪后半—10 世纪前半）的墓葬中，出土了一面推测为中国唐代铸造的铜镜，属日本国内此前未见类例的首次发现。\n\n这面铜镜定名为「云龙纹八花镜」，直径 19.2 厘米，镜缘呈八瓣花形，中央饰盘龙纹，四周环绕流云。镜体为铜锡合金，由材质与形制判断约铸于 8 世纪中叶唐代。它出土于以木炭包裹的高规格埋葬设施「木炭椁木棺墓」（长 1.5 米、宽 0.7 米）中；专家评价其为堪比正仓院宝物的一级品，推测在奈良时代传入日本，约百年后传至平安贵族手中并随葬。\n\n此类纹饰铜镜目前在中国仅知 2 例，日本国内此前未见记载，纹饰与铸造工艺均颇为精良。铜镜下方还发现了漆膜残迹，推测当年曾装入黑漆镜盒内随葬。\n\n甘樫丘一带相传在飞鸟时代曾是豪族苏我虾夷、苏我入鹿父子的邸宅所在。同墓还出土了一件长 14.6 厘米的纯银发簪，墓主推测为与飞鸟渊源深厚的高阶贵族，为认识平安时代墓葬制度提供了珍贵资料。\n\n熟悉古代铜镜的奈良国立博物馆广报室长中川绫（历史考古学）评价称：“这面铜镜的品质之精，即便放在正仓院里也毫不逊色，应当是作为家传宝物，在传统贵族家族中世代承袭下来的。”该铜镜将在完成保存处理后向公众展出，详细发掘成果将于 2027 年 2 月 27 日下午 1 时在明日香村中央公民馆举办的发掘调查报告会上公开说明。",
       "tags": [],
@@ -13665,9 +13631,9 @@ window.__FEED_DATA__ = {
         "verified": false,
         "avatar_local": "assets/media/xiaohongshu/avatars/528b948c4f533ab7.webp"
       },
-      "created_at": "2026-12-29T22:26:00+08:00",
+      "created_at": "2026-12-29T22:26:24+08:00",
       "source": "",
-      "location": "",
+      "location": "卢森堡",
       "title": "美国电网的困局：折中为何行不通？",
       "text": "给数据中心接电，为什么自由市场和垄断模式都能办得快，折中方案却常常卡住？视频用“马蹄铁理论”对比美国三种电网运营模式，从德克萨斯州的快速接电到 PJM 的容量拍卖，看看谁能拍板、谁能否决，又会怎样影响电价和供电。\n\t\n#美国电网  #马蹄铁理论  #AI数据中心  #电力市场  #能源危机  #电力供需",
       "tags": [],
@@ -13702,7 +13668,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-29T21:54:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 江苏",
       "title": "",
       "text": "糖水",
       "tags": [],
@@ -13744,7 +13710,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-29T21:46:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 浙江",
       "title": "",
       "text": "【13世纪高丽青瓷注子与温碗一套】\n\n高丽青瓷注子与温碗一套。注子作葫芦形，上小下大，两腹间以短颈相连。下腹一侧出弯流，对侧置绞藤形柄。盖呈半球形，盖顶与柄上各置一小环，或供系绳相连。温碗深腹，厚唇微外撇，下承外撇高圈足。通体施灰青釉。盖面黑白条纹相间，上腹绘垂蔓，颈饰横弦纹。下腹白地圆形开光内绘黑色折枝花，花瓣与枝叶边缘细线刻划，外围白带内刻卷草纹。温碗外壁四面亦饰白地黑花。\n\n注子用以盛酒、水等，置于温碗中，碗兼有承托和保温之用，亦称托碗。传世高丽青瓷注子中，盖、注子与温碗成套保存者较少。注子及温碗足底均有刮釉后用耐火土垫烧的痕迹。这套器物的黑白花纹由笔绘成。工匠以含氧化铁的泥料绘黑花，以白泥绘白地，再施釉烧成。高丽青瓷常以铁画、堆花勾线、点斑，衬托刻花、浮雕或镶嵌纹饰，本套器物则以两种泥料绘成整组主纹。\n\n通高29.7厘米，高25厘米，盖径5.1厘米，最大径18.3厘米。传出土于开城附近。2017年指定为韩国宝物。韩国国立中央博物馆藏，藏品号덕수6236（duk 6236）。\n\n#我的2026博物馆之旅#",
       "tags": [],
@@ -13801,6 +13767,41 @@ window.__FEED_DATA__ = {
       }
     },
     {
+      "id": "xhs-6b33b8e3000000000c02c800",
+      "platform": "xiaohongshu",
+      "author": {
+        "id": "xhs-68772d7a000000000e02a3db",
+        "name": "SemiAnalysis",
+        "handle": "68772d7a000000000e02a3db",
+        "avatar": "assets/media/xiaohongshu/avatars/528b948c4f533ab7.webp",
+        "avatar_url": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31k02k28j34005q3n5lt3l8urgkppngg?imageView2/2/w/540/format/webp|imageMogr2/strip2",
+        "profile_url": "https://www.xiaohongshu.com/user/profile/68772d7a000000000e02a3db",
+        "verified": false,
+        "avatar_local": "assets/media/xiaohongshu/avatars/528b948c4f533ab7.webp"
+      },
+      "created_at": "2026-12-29T21:42:59+08:00",
+      "source": "",
+      "location": "卢森堡",
+      "title": "M4 为何能用 SSD 扩展显存？",
+      "text": "MiniMax M4 现已上线 InferenceX。在 M4 开放权重发布前，给大家送上一份圣诞节后的小礼物。\n\t\nM4 是一款 2.74 万亿参数的 MoE 模型，每 token 激活 660 亿参数。相比 M3，MSA2 让每层每 token 的 KV 缓存占用降到了原来的四分之一。借助 MFlashKV，MiniMax 更进一步，在长上下文推理中用 SSD 扩展 GPU 显存。\n\t\n在 GB300 NVL72 上，M4 单会话达到约 900 token/秒/用户；960 并发会话下，两个引擎均达到 130+ token/秒/用户。两项数据均基于 AgentX 的智能体编程工作负载，按 P90 交互性指标测得。\n\t\n特别感谢 @MiniMax__AI、@Inferact 和 @RadixArk 团队，多亏他们，才有了这些早期基准测试！！\n\t\n#MiniMax  #InferenceX  #AI推理  #GB300",
+      "tags": [],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://sns-webpic-qc.xhscdn.com/202612301239/55b997ce66746eb5c9f6dd68ccb83f5e/oss-ae/spectrum/1040g440329c6gnegic005q3n5lt3l8urhhvis08!nd_dft_wgth_webp_3",
+          "alt": "M4 为何能用 SSD 扩展显存？",
+          "local": "assets/media/xiaohongshu/images/4e15d7f7192265fb.webp"
+        }
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6b33b8e3000000000c02c800?xsec_token=ABT_coq2RBiYcdwg2FawB09NjTmMnuqbAyuX8CtDIKhR8=&xsec_source=app_share",
+      "metrics": {
+        "likes": 0,
+        "comments": 0,
+        "reposts": 0,
+        "bookmarks": 0
+      }
+    },
+    {
       "id": "weibo-Rye9HjmKg",
       "platform": "weibo",
       "author": {
@@ -13815,7 +13816,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-29T21:31:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 浙江",
       "title": "",
       "text": "撞色组合的云纹真好看",
       "tags": [],
@@ -13917,7 +13918,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-29T21:21:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 广东",
       "title": "",
       "text": "回复@潜水员2021:当年白虎山案，警方一直认为犯罪分子是退伍军人或民兵，因为枪法太好了。其实罪犯就是无师自通打得好。这个思维定式容易误导办案。//@潜水员2021:回复@好日仔还在后:还有木工，当年的木工刀工也是厉害的//@sniper-china:我瞎猜，情杀，畸形师生恋概率偏大。//@好日仔还在后:中国刑侦史上第一悬案，每年都会传言破案了，这次真的不一样？",
       "tags": [],
@@ -13959,7 +13960,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-29T21:18:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 广东",
       "title": "",
       "text": "我很早就发现，我从广东带回去的腊肠腊肉，各种食品，先慈都是放着，从来不吃，直到坏掉才哎呀，扔掉！\n\n但我还得带啊，空手回家算啥呢\n\n就这么个道理。 ​​​",
       "tags": [],
@@ -14022,7 +14023,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-29T21:15:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 北京",
       "title": "",
       "text": "这几年超短腰的上衣很流行，里面穿个紧身，能强调突出腰线。不过羽绒服做这个造型……应该很快会打二折甩的。",
       "tags": [],
@@ -14064,7 +14065,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-29T21:15:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 广东",
       "title": "",
       "text": "这是一种技巧，到一个地方买一堆地方特产食品，回来送给家人。花钱不多，效果很好！吃不吃无所谓，情绪价值拉满！我是因为负责家里吃的，很少下得了手买吃的！知道自己和家人不会吃！",
       "tags": [],
@@ -14100,7 +14101,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-29T20:37:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 广东",
       "title": "",
       "text": "你摊上事儿了！\n\n谈个人如何反脆弱\n\n听闻谭秦东医生离世，心里十分沉重。当年他只是在平台上写下科普质疑鸿茅药酒的文章，随后遭遇跨省抓捕，被羁押三个多月。案件最终没有提起公诉，但风波已经彻底改写了他的人生，职业道路受阻，身心长期受创，后来只能直播带货谋生，直到最后被病痛拖垮。还有陕西那位教师，卷入和学生、家长的纠纷，以悲剧收场。其中细节我并不了解，不便评判是非，但这类事情很多，学校医院是重灾区，因为打交道人太多，碰到不讲道理的人，你是没有办法的，小孩子们幼稚的以为打12345可以解决，当然真碰上事儿，小朋友跳楼的更多，\n\n但一桩桩类似的事，总会让人反复思考同一个问题：在今天的环境里，个体的抗风险能力为什么如此单薄。\n\n我们身处一个原子化的时代，这既是我们社会正在经历的现实，也是世界性的趋势。我们的社会整体稳定，治安良好，基层治理能力也在持续变强。可宏大秩序之下，单个的人是孤立的。往前数十年，很多人依托厂矿、国企、单位生活，单位不止是发薪水的地方，也是一个共同体，邻里、同事、组织之间可以调解矛盾、主持公道，人遇到难处，还有地方托一把。这套托底的共同体慢慢消散之后，个体被抛入市场化、分散化的生存模式里。\n\n亲人、挚友当然还在，是最珍贵的依靠。可一旦遇上复杂的纠纷、突如其来的风波，普通人常常会陷入孤立无援的处境。寄希望于司法渠道，也未必事事都能得到自己期待的结果。巨大的无力感随之而来，梦想被击碎，情绪沉入低谷，严重时走向绝望。很多人心里，都埋藏着这样一层隐忧：世事无常，万一哪天摊上一件大事，谁能帮我？\n\n我也没有万能的答案。所谓反脆弱，不是保证自己永远不会遭遇伤害，而是在冲击到来的时候，不至于一次性垮掉。\n\n只能是修炼自己内心的韧性，练就一颗“大心脏”。世事难料，风险随时可能落在普通人身上。我们要认清人生本就充满不确定性，做好“熬”的准备。很多难关，没有捷径，就是稳住心神，扛住压力，耐心等时间推移、事态缓和，撑过最黑暗的阶段。但“硬熬”不等于麻木隐忍，守住底线，懂得自保，是前提。发言、行事保有审慎，不做无保护的冒险，是成年人最基础的自我防护。\n\n此外，是重建连接，依靠小圈子、自发的互助网络。原子化最大的伤害，就是切断人和人的联结，让人独自承担全部压力。我们不需要宏大的组织，但是要有彼此信任、可以互相托底的小共同体：三观相近、靠谱可信的朋友、同行、熟人。遇到事情的时候，可以互通信息、帮忙出主意、介绍靠谱的专业人士，在精神上互相支撑。民间自发的互助，是宏大制度之外很重要的缓冲。\n\n当然，个体的反脆弱，终究有它的边界。个人的内心修炼、朋友互助，都有上限。真正的安全感，最终依然有赖于更加公正透明的执法、完善的救济渠道，让普通人遇到争议时，有稳定、可信、低成本的途径去维护自身合法权益，减少那种叫天天不应的孤立感。\n\n于我们普通人而言，能做的，一边守住内心的定力，学会扛事；一边珍惜身边真诚的关系，互相扶持。在不确定的世间，慢慢搭建属于自己的、脆弱但牢靠的防护。\n\n求人不如求己，靠政府不如靠自己小圈子。大白话！",
       "tags": [],
@@ -14128,7 +14129,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-29T19:44:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 广东",
       "title": "",
       "text": "有教养需要很长时间。//@牛叔:勿以善小而不为，勿以恶小而为之。//@股道热肠也:金钱是外部记分牌！//@日斗投资-李函章:说得很好啊，金钱不是衡量人价值的唯一维度，站在历史的长河与宇宙之大的星空下，我们每个人不过是时代的产物，菩提世界的一粒沙而已，周期下行大家都很难，人性的温暖此时此刻更显得难能可贵，相信总一天风雨会过去，否极泰来就在路上",
       "tags": [],
@@ -14164,7 +14165,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-29T19:41:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 广东",
       "title": "",
       "text": "我瞎猜，情杀，畸形师生恋概率偏大。//@好日仔还在后:中国刑侦史上第一悬案，每年都会传言破案了，这次真的不一样？",
       "tags": [],
@@ -14206,7 +14207,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-29T19:24:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "收藏了小店，买了点吃的，谭医生一路走好",
       "tags": [],
@@ -14416,7 +14417,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-29T18:22:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 江苏",
       "title": "",
       "text": "有网友问，怎么能让AI员工跑一夜？不是一般提示词最多10分钟就跑完了嘛？\n\n答：确实大部分都是10分钟跑完，但这种是回答一个具体问题，不是做一个任务。做一个任务就会遇到几点\n1）决策\n     走到某一步，要么AI停下来等人决策，要么自己决策，这个决策需要AI参与，如果任务中决策的部分越多，如果全让AI干，那么决策就很多，自然就会一直干下去，不是10分钟能解决的。\n\n2）验证\n     验证这一步非常非常关键，这个是牛普的分界线，普人拿到一个答案（一个结果）乐呵呵就走了，牛人拿到一个结果要质疑，要尽可能验证，那么这个验证过程如果要AI参与，那么AI就不可能10分钟搞定，如果一个任务有多个点需要验证，那就复杂了。\n\n3）迭代和积累\n    比如一个任务跑之前，人会给一些know how，大模型自己也有一部分know how，但是跑着跑着会有新的know how出来，模型也要认知迭代，迭代过程有时候需要和人讨论，确认，每天都要和AI员工沟通交流，任务越跑越牛逼，解决问题的弹性也越来越大。慢慢他掌握的know how丰富起来，成了专家，思考链路也越深，越像个真正的专家，越不会草草交卷。\n\n当然最后一点，跑这种任务需要有钱，下面我会讲怎么省钱的办法。。现在我对同志们的要求都是效果不变的情况下，想省钱方案。",
       "tags": [],
@@ -14441,9 +14442,9 @@ window.__FEED_DATA__ = {
         "profile_url": "https://www.xiaohongshu.com/user/profile/613195b800000000020270f0",
         "verified": false
       },
-      "created_at": "2026-12-29T18:10:00+08:00",
+      "created_at": "2026-12-29T18:09:00+08:00",
       "source": "",
-      "location": "",
+      "location": "中国香港",
       "title": "“崇德瀹智”的“瀹” 怎么念？",
       "text": "执信中学杰出校友回来 check in了。",
       "tags": [],
@@ -14502,7 +14503,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-29T18:08:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 江苏",
       "title": "",
       "text": "怎么能持续低于1元呢？随便公司回购一些股票不就上去了嘛？也就百把万，拍个牛来就可以了吧。//@牛叔:喏，人家退了就消停了。一笔勾销。。。",
       "tags": [],
@@ -14544,7 +14545,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-29T17:58:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 广东",
       "title": "",
       "text": "宁夏红酒已经是中国崛起的象征，这款酒我喝了几次，相当的好，性价比合适。微博正文西鸽酒庄玉鸽单一园蛇龙珠干红葡萄酒整箱750ml*6 贺兰山东麓高端宁夏红酒\n西鸽酒庄玉鸽单一园蛇龙珠干红葡萄酒整箱750ml*6 贺兰山东麓高端宁夏红酒 ​​​",
       "tags": [],
@@ -14591,7 +14592,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-29T17:54:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 广东",
       "title": "",
       "text": "记住，勃艮第的酒就没差的，品位和格调都在那儿呢。菲特瓦法国勃艮第原瓶进口AOC红酒干红葡萄酒年货礼盒送礼 【单一长相思】圣布里·双支\n菲特瓦法国勃艮第原瓶进口AOC红酒干红葡萄酒年货礼盒送礼 【单一长相思】圣布里·双支 ​​​",
       "tags": [],
@@ -14854,7 +14855,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-29T16:46:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 江苏",
       "title": "",
       "text": "悲剧，终身不碰XX药酒。。//@子柳:为众人抱薪者，冻毙于霜雪",
       "tags": [],
@@ -15100,7 +15101,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-29T16:20:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 北京",
       "title": "",
       "text": "卖学位的确是个好生意。",
       "tags": [],
@@ -15164,7 +15165,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-29T15:39:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 江苏",
       "title": "",
       "text": "最近在研究美国数据大厂的后训练数据，有一个体会，很多人以为是因为网上代码和数学题多，其实更底层的原因是：谁能低成本拿到“客观验证闭环”，大模型就在哪个领域率先起飞。编程和数学方向是最先突破的，其实不难理解。。\n\n编程：天然自带完美的“仿真环境”，  计算机本身就是人类造出来的确定性机器。编译器、单元测试、Docker 容器，相当于一个零成本、毫秒级响应、完全保真的实验室。代码写对写错、哪里报错，机器直接给反馈，模型可以无限试错迭代。\n\n数学：看似不用仿真，实则自带“绝对裁判”，纯数学不需要物理实验室，但同样不需要物理实验的哲学、社会学却没率先突破，区别就在可验证性：竞赛数学有唯一确定的答案；更硬核的纯数学证明还有 Lean 这类形式化验证器——本质上，Lean  就是纯数学的“编译器”，逻辑严丝合缝就通过，不需要人类专家主观打分。\n\n  反观其他学科，决定了大模型能力演进的先后顺序：\n- 最先突破：编程、数学（零物理成本 + 100% 确定性裁判）\n- 正在突破：芯片 EDA、PCB 电路、工业仿真（必须靠重工程把仿真器封进容器，写出复杂的自动判分脚本，强行造出闭环）\n- 最难突破：生物、医药、材料等湿实验学科（最终验证必须回到又贵又慢的真实物理世界，目前只能靠切分历史实验数据来近似）\n\n所以，后训练时代的竞争，本质上不是“谁有更多文本或论文”，而是谁能把一个学科的真实实验环境、仿真工具和客观裁判，变成大模型可以反复试错的闭环。",
       "tags": [],
@@ -15192,7 +15193,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-29T15:29:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 美国",
       "title": "",
       "text": "号称 GPT-6.3 Astra 找到 MH370 应该只是模拟了下，并不是真找到了，希望真的能通过 AI 找到吧🙏 ​​​",
       "tags": [],
@@ -15225,9 +15226,9 @@ window.__FEED_DATA__ = {
         "verified": false,
         "avatar_local": "assets/media/xiaohongshu/avatars/e37b125ab12ce07b.webp"
       },
-      "created_at": "2026-12-29T15:24:00+08:00",
+      "created_at": "2026-12-29T15:24:43+08:00",
       "source": "",
-      "location": "",
+      "location": "山东",
       "title": "考研失败后你还会继续吗",
       "text": "如果生活费有着落，你还想回学校吗？\n\t\n#考研 #上岸 #炒股 #计算机 #科研",
       "tags": [],
@@ -15262,7 +15263,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-29T15:24:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 江苏",
       "title": "",
       "text": "最近集中研究了下美国顶尖同行的一些数据样例，越看越发人思考，更加坚定了我带领群众掌握AI基础设施的决心，同时退休种地的决心。美国不仅AI太强大了，数据处理能力也依然强大，我们一条数据卖不到1厘人民币，人家一条数据近万美元。。当然了最终这些近万美元的数据，随着AI的进步，也会慢慢不值钱，最终都一样。\n\n全人类应该坐下来，团结起来，商量好怎么好好的利用AI，最后商量的这个办法是大家都有大房子住，都有美好的生活，永远不打仗，这才是最完美的结局。",
       "tags": [],
@@ -15426,7 +15427,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-29T11:24:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 北京",
       "title": "",
       "text": "英超超话曼城超话利物浦超话 英超“年底快车”来袭，今明两晚准备熬大夜了，两场直播都是凌晨四点十五分开球。按习惯怕自己、球迷以为是第二天的比赛，预告时间还是周二周三的27：45在@咪咕视频 搭档张指解说英超第18轮的埃弗顿vs曼城与维拉vs利物浦。多纳鲁马再三挑战超巨失误底线，马雷斯卡会在这个客场让他和哈兰德一起轮换休息么？维拉已经连续13轮不败，利物浦进攻端效率低客场告急！",
       "tags": [],
@@ -15514,7 +15515,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-29T10:18:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 江苏",
       "title": "",
       "text": "仅飞入3分钟，那也是对他人的粗暴干涉啊，太粗暴了，强烈反对。",
       "tags": [],
@@ -15556,7 +15557,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-29T09:57:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 江苏",
       "title": "",
       "text": "同志们好！通过大模型筛选，我们从500多份报名表中提取了371份有效报名，并选出第一批100人分为4个组。今天安排组队，陆续下发资料。集中回答几个高频问题：\n\n1）没选上第一期还有机会吗？\n有。我们的目标是每年AI脱盲10万人。只要填表认真、态度端正，都有机会，只是先后问题。填写不全、理由敷衍（如不足3字）或摆架子说“来指导工作”的，直接淘汰。\n\n2）除了脱盲班还有其他课吗？\n有。我们按“群众AI大学”的思路打造，后续有高端课程。这类课需要算力支持：若拉到大厂支援就继续免费；用我们的算力会适当收费（肯定比云大厂便宜）；自备算力的学员，所有课程永久免费。\n\n3）讲理论还是动手？要准备什么？\n纯动手实干，几乎没理论。硬性条件是备好台式机或笔记本电脑；软性条件是相信自己能学会AI基础设施。\n\n4）谁来讲？怎么推进？\n1月4日开课，每晚（含周末）我和公司2名同志（含1位威斯康星大学麦迪逊分校海归）轮流在腾讯会议答疑，微信群内也有学员互助。核心内容是学Linux基础命令，并通过Vibe Coding完成3个小项目，逐个打分。核心价值就两点：答疑、打分。",
       "tags": [],
@@ -15591,7 +15592,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-29T09:53:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "因为怕被害死，结果饿死了。",
       "tags": [],
@@ -15632,7 +15633,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-29T09:11:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "转发微博",
       "tags": [],
@@ -15675,7 +15676,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-29T08:48:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 美国",
       "title": "",
       "text": "这 Codex 重置也不预告一下，那明天还重置吗？ ​​​",
       "tags": [],
@@ -15745,7 +15746,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-29T08:34:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "//@骑桶人:深度阅读还有写作都是很奢侈的能力，需要长期训练才能掌握。我们这个时代可能只是人类历史的特例。//@不认识查字典:转发微博",
       "tags": [],
@@ -15815,7 +15816,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-29T07:16:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 中国香港",
       "title": "",
       "text": "图1是《扭死报》的报道。更详细内容不转发了。简单来说，宣传的打击借口为假，真实目的是为了石油。 ​​​",
       "tags": [],
@@ -15880,7 +15881,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-29T07:02:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 中国香港",
       "title": "",
       "text": "11月份美国商品贸易逆差达到1627亿美元，创下有记录以来最大的单月商品逆差。数据超过了2025年3月的1587亿美元。\n也就是说，使用关税武器无法解决灯塔的贸易逆差。 ​​​",
       "tags": [],
@@ -16004,7 +16005,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-29T06:56:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 美国",
       "title": "",
       "text": "如果你更喜欢看文字版的播客视频摘要，可以试试用 Open Artifacts 的播客精华摘要模板，安装 Open Artifacts 插件后，输入下面的提示词，把占位符的内容替换为 YouTube URL 就可以，配合 Antigravity + Gemini Neon 效果最佳。\n\n默认会生成一份精华摘要和一份精华文稿，前者是总结，后者是完整全文。\n\n会自动对视频内容截图放在正文中，尤其是 Slides，基本都会抓下来，还可以配合着画一些信息图。\n\n参考提示词：\n/open-artifacts podcast-digest@open-artifacts 【Video URL, subtitle or transcript】 Output language: Simplified Chinese\n\nOpen Artifacts 插件：网页链接\n示例文档：网页链接",
       "tags": [],
@@ -16063,7 +16064,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-29T05:34:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 美国",
       "title": "",
       "text": "Antigravity 重置了，这次没用完有点亏😄 ​​​",
       "tags": [],
@@ -16201,7 +16202,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-29T00:29:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 浙江",
       "title": "",
       "text": "美国曼哈顿地区检察官办公室12月21日宣布，向埃及、希腊、危地马拉、印度、意大利和土耳其六国返还24件被盗文物，合计估值逾850万美元，其中多件今年自大都会艺术博物馆扣押、返还印度的4件（约值710万美元）出自卡普尔走私案调查，亦系首次向危地马拉返还。土耳其文化部长12月23日另宣布，经与该办公室协作，美方将返还7件此前现身纽约拍场的16世纪布尔萨产伊兹尼克彩陶砖。",
       "tags": [],
@@ -16300,7 +16301,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-28T23:11:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "转发微博",
       "tags": [],
@@ -16375,7 +16376,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-28T22:50:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "问了chatgpt几个问题：美国对古巴进行军事打击，从道义上来看，这是否是一种违反国际法、侵犯他国主权的侵略行为？从结果上来看，是否起到的效果微乎其微？从美国的利益来看，是否进一步破坏美国在国际上的形象，有损美国的利益？对每一个问题它都做出了肯定的回答。所以美国的头头儿们在决策的时候是不用AI的吧。",
       "tags": [],
@@ -16716,7 +16717,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-28T18:43:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 北京",
       "title": "",
       "text": "发现儿子是直男，而且找到了女朋友，那就应该挺开心的了//@凤翅金盔泛妖光:这是该父母选的事么？//@西门大妈:都是异性就满意吧！还要啥自行车～对吧@曹子建同学2000 //@黄斌:看到选项1，自作多情感觉陶兄又在 Cue 我这个莫桑比克老农  。那我就先来抢答吧：不分儿子还是女儿，孩子喜欢哪个就找哪个，父母看好不看好根本不重要，毕竟哪怕是自己看好的莫名其妙不知道为了什么原因也会离。万般都是命，半点不由人。自己的事都得认，孩子的事就更得认命了。",
       "tags": [],
@@ -16752,7 +16753,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-28T18:34:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 北京",
       "title": "",
       "text": "今天开车撞飞一片人的那个？//@八大山债人:喝酒就可以不击b么？。。。//@午后狂睡:“排除酒驾嫌疑”。——可以毙了",
       "tags": [],
@@ -16794,7 +16795,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-28T18:33:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 北京",
       "title": "",
       "text": "北京中考满分引体向上要13个。丢分的话，中考升学可是一分一操场。大学生比初中生还少3个，感觉还行吧。",
       "tags": [],
@@ -16922,7 +16923,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-28T16:05:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 美国",
       "title": "",
       "text": "《对话 Sierra CEO Bret Taylor：AI 时代的竞争与取胜之道》 \n\n这是播客主理人 David Senra 与 Sierra 联合创始人兼 CEO、OpenAI 董事会主席 Bret Taylor 的一次深度对谈。Bret 曾联合创办 FriendFeed 和 Quip，也担任过 Facebook CTO 与 Salesforce 联席 CEO。整场 69 分钟的对话围绕一个核心问题展开：当代码和软件功能不再稀缺，企业和创业者凭什么在 AI 时代竞争并赢下来。\n\n在商业布局上，Bret 认为 AI 智能体正在取代官网成为企业的“数字前门”。面对 Dot、Muse、Instinct 等个人助手的兴起，企业若只靠聚合平台触达用户，利润会被中间层压薄，只有像达美航空、美联航或耐克那样凭体验保住直连关系，才能守住高利润客户。Sierra 的做法是效仿亚马逊从卖书起步，先用语音 AI 数字化百年电话网、切入客服，再一路扩展到订阅挽留、销售初筛和数十亿美元的房贷发放，甚至出现了医院与险企两个 AI 在电话里用英语谈理赔的案例。\n\n在组织与个人成长上，Bret 结合 29 岁出任 Facebook CTO 碰壁后收到桑德伯格坦率批评的亲身经历，提出技术人必须放下旧身份才能跨过瓶颈。当公司做大，内部体积的膨胀速度远超客户接触面（联合创始人 Clay Bavor 的“球体隐喻”），高管必须通过高频直面客户和制度化容忍异议来刺穿内部回音室。同时，他引用经济学家泰勒·考恩的花店案例与 Databricks CEO Ali Ghodsi 的晚宴反驳，强调社会扩散受限于现实流程与组织惯性，不会一夜剧变。\n\n谈到创业底色，Bret 反感硅谷迷信“增长黑客”和为了唱反调而唱反调的风气。软件功能堆积的旧壁垒已经失效，竞争最终回到品牌与信任的长期复利。他把“竞争强度”明确写进 Sierra 五大价值观，希望这第三次创业能成为自己最后一家、也是活得比创始人更久的公司。 对话 Sierra CEO Bret Taylor：AI 时代的竞争与取胜之道（精编文稿）",
       "tags": [],
@@ -16985,7 +16986,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-28T14:41:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 美国",
       "title": "",
       "text": "查看Markdown解析\nThariq 分享了一条提示词，说是最近喜欢用它来避免 slop。翻译过来是：\n> 做的过程中，把那些我没有在提示词里写明、需要你来决定的审美和设计取舍，随时记成一份清单。做完以后列给我，每一条都附上你考虑过的其他做法。\n\n这段提示词什么意思呢？\n\n我们平时写给 AI 的提示词，不可能面面俱到，通常就是一条简短的指令，比如“更好看一点”、“性能优化 100 倍”等等。\n\n当 AI 在执行这些指令的时候，它实际上要替你做很多决策，而且很多决策也不会跟你一个个确认（那样太烦人了），它会用自己觉得好的决策往下推进。\n\n但问题在于，如果所有决定都是 AI 做的，那么很可能就会导致 AI Slop，就是每一个决定都中规中矩，最终做出来的结果都差不多，比如有一阵网页都流行紫色的配色，或者写作文总爱写“不是……而是……”。\n\nThariq 的这段提示词，就是让 AI 在执行任务的时候，不要再悄悄做决定，要把做过的决定记下来，并且把考虑过的其他选项也列出来（图 3）。这样你看到哪个决定不合适，就可以挑一个别的选项让它改。\n\n他贴了一个例子(图 2），分三列：做了什么决定、考虑过哪些其他做法、为什么这么定。连光标用不闪烁的橙色，都单独列了一条。\n\n从原理上说，这段提示词的思路很像 CoT（思维链，Chain of Thought）。CoT 是让模型先把推理步骤写出来，再给答案，这段提示词是让 Agent 一边做一边把取舍记下来。\n\n因为要记，它做决策的时候就得多思考几种方案，而不是拍脑袋做决定。要是你不提，它很可能选了就选了，既不多想，也不会告诉你。至于它是不是真的这么做了，后面看测试结果。\n\n也有点类似于你让下面的员工干活的时候，要求他们记下来当初都是怎么决策的，每个决策的依据，以及当时还考虑过哪些其他的选项。\n\n---\n\n我用 Opus 5.6 测试了一下，先说结论：变好的是 AI 最后给你的报告，做出来的东西本身没有明显变好。\n\n那还值得用吗？还是有一点价值。列出来 AI 做的决策以后，你才知道有哪些地方可以改。\n\n比如我之前让 Agent 修一个文件列表，修完发现文件夹的图标太小，又让它从 22px 改成了 36px。这次我把代码退回去，用当时的原话重跑：\n\n没加提示词：4 次里有 3 次放大到了 28px，但没有一次说还可以选别的大小。\n\n加了提示词：4 次都放大到了 28px，其中 3 次在备选项里列出了 36px。\n\n也就是说，如果当时就有这份清单，我直接回一句“改成 36px”就可以了。\n\n它也不只是换了个写报告的格式。同一个任务，加了以后，思考用的 Token 平均多了 70%，动手前确实会多想一些。\n\n但有意思的是，提示词要求边做边记，我却没看到它中途记过，清单都是最后一次写出来的，所以列出来的备选项也不一定都考虑过。加了提示词的 8 次，一共列了 133 个备选项，去翻动手前的思考摘要，能找到的只有两成。\n\n有一次它列了“放大到 36px：比旁边的图标重”，可思考里只比较过 22px 和 28px，像极了当年大学上实验课时照着结论编实验数据。\n\n所以可以当成菜单来挑选，但不要当成它真的都比较过。\n\n另外成本也要高一些，4 个任务加和不加各跑了 8 次，平均费用 +36% / 耗时 +14% / 报告长度 +60%，次数不多，看个大概就好。\n\n 那这个提示词适合什么时候用么？\n\n1. 改 bug、发版这类对不对很容易判断的，不需要加。\n\n2. 界面、配图、新功能这类有很多种做法，你又在意最后选哪一种的，值得加上试试。\n\n当然清单列出来，你得去看看、去对比试试，不然就跟没加一样。",
       "tags": [],
@@ -17142,41 +17143,6 @@ window.__FEED_DATA__ = {
       "text_zh": "在福井的高中拍摄的写真集预定于2月19日发售🙈"
     },
     {
-      "id": "xhs-6b30b84e000000001b028a54",
-      "platform": "xiaohongshu",
-      "author": {
-        "id": "xhs-6133269c0000000002022011",
-        "name": "兴奋过头111",
-        "handle": "6133269c0000000002022011",
-        "avatar": "assets/media/xiaohongshu/avatars/e37b125ab12ce07b.webp",
-        "avatar_url": "https://sns-avatar-qc.xhscdn.com/avatar/62d3e750268b756e1518739b.jpg?imageView2/2/w/540/format/webp|imageMogr2/strip2",
-        "profile_url": "https://www.xiaohongshu.com/user/profile/6133269c0000000002022011",
-        "verified": false,
-        "avatar_local": "assets/media/xiaohongshu/avatars/e37b125ab12ce07b.webp"
-      },
-      "created_at": "2026-12-28T12:41:42+08:00",
-      "source": "",
-      "location": "",
-      "title": "采访100个大学生 | 脱下长衫02",
-      "text": "#求职 #外卖 #大学生 #辅警 #兼职",
-      "tags": [],
-      "media": [
-        {
-          "type": "image",
-          "url": "https://sns-webpic-qc.xhscdn.com/202612301336/ad3d8cc7f25fbed67992084e9301a7c0/spectrum/1040g34o32998m8abk20g5o9j4qe0k80h51mcvb0!nd_dft_wlteh_webp_3",
-          "alt": "采访100个大学生 | 脱下长衫02",
-          "local": "assets/media/xiaohongshu/images/7ff5a55d9d5023d1.webp"
-        }
-      ],
-      "url": "https://www.xiaohongshu.com/explore/6b30b84e000000001b028a54?xsec_token=ABYPgoN0QMtr-obQH-q2XDrQHMEXLl3riJvPrhAw7jNL8=&xsec_source=app_share",
-      "metrics": {
-        "likes": 0,
-        "comments": 0,
-        "reposts": 0,
-        "bookmarks": 0
-      }
-    },
-    {
       "id": "weibo-Ry0FQ6Nft",
       "platform": "weibo",
       "author": {
@@ -17191,7 +17157,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-28T11:12:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 美国",
       "title": "",
       "text": "特朗普 12 月 27 日发长文说，他不会签署《2026 年出口管制现代化法案》，但也不否决。按美国宪法，国会开会期间，总统 10 天内（星期天不算）既不签字也不否决，法案就自动成为法律，所以它 1 月 1 日照样生效，效力跟签了字一样。\n\n就算他否决，也很难拦住，因为参议院是一致同意通过的，众议院是 331 比 0。三天前他还跟 NBC 说会签，美联社说他没有解释为什么改主意。\n\n从帖子的写法推断，他是在提前划清责任：以后农民丢了订单、中美关系变差，账算在国会头上。\n\n他说“现有法律已经够用”，有一半道理。商务部本来就有权管芯片出口，但有权管，也就有权放。去年 12 月他宣布允许英伟达向中国卖 H200，到今年 5 月，商务部批准了约 88 万颗英伟达和 AMD 芯片。国会这次要做的，就是把“可以管”改成“必须管”。\n\n性能最强的一档芯片，媒体普遍认为包括英伟达 Blackwell，卖给位于中国的公司，商务部必须拒绝。H200 这一级可以批，但要提前 15 天把材料交给国会，卖到中国的数量也不能超过美国客户的一半。这些限制今年 1 月的规则里大多已经有了，区别是写进法律以后，政府就不能自己随时改了。\n\n对中国影响更大的是设备。中国芯片厂造较先进的芯片，主要靠浸没式光刻机，大多买自荷兰的 ASML。新法给了荷兰、日本等盟友 150 天，大约到 5 月底，如果不跟上美国的限制，美国就直接把管辖权伸到它们生产的设备上，最多再宽限 90 天。\n\n已经装好的机器也要管，维修、校准、软件升级、远程支持，以后都可能要先拿许可证。好比车已经买回家了，以后 4S 店给你修车，还得先问美国同不同意。不过短期内未必立刻见效，野村认为中国芯片厂已经提前囤了设备，2027 年和 2028 年大部分时间的扩产基本不受影响。\n\nAI 公司会碰到两件事。一是中国公司在海外大规模租用先进芯片，也要许可证，具体门槛由商务部定。二是蒸馏，也就是大量调用美国的 AI 模型，用它的回答来训练自己的模型，这么做的公司和训练出来的模型都会上一份公开名单。目前没有公布任何名字，但如果有中国开源模型上榜，海外企业还敢不敢用，会是个现实问题。\n\n接下来先看中国怎么反制。中国商务部说“必将坚决反制”，没有公布具体措施，路透社援引知情人士说，中国在考虑扩大稀土出口限制，甚至全面禁止。再看美国商务部怎么执行，法案没写明维修许可的审批标准，松紧由它掌握。",
       "tags": [],
@@ -17225,7 +17191,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-28T11:07:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 北京",
       "title": "",
       "text": "切尔西超话曼联超话三分最重要，切尔西幸好有若昂-佩德罗的回归；曼联的多尔古、拉什福德必须留队...",
       "tags": [],
@@ -17253,7 +17219,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-28T11:00:00+08:00",
       "source": "Derek's iPhone 16 Pro Max",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "hhhh, 体制化…",
       "tags": [],
@@ -17318,7 +17284,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-28T09:59:00+08:00",
       "source": "Derek's iPhone 16 Pro Max",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "贾国龙应该看看这期…",
       "tags": [],
@@ -17362,7 +17328,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-28T09:19:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "我认识好几个……",
       "tags": [],
@@ -17398,7 +17364,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-28T09:12:00+08:00",
       "source": "微博网页版",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "裘小龙︱上海最后的“帝王”",
       "tags": [],
@@ -17432,7 +17398,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-28T09:01:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 美国",
       "title": "",
       "text": "回复@Kamakura·红:纯文本翻译一样，如果你翻译网页并且要保留原始网页的交互动画，那还得Antigravity，因为可以本地调试//@Kamakura·红:宝玉老师，不考虑额度，Gemini 和 antigravity 写作翻译一样吧//@宝玉xp:回复@Mralonely:都要装，因为额度独立。antigravity app 用来当 agent 用，可以操作你本地文件，跟其他 agent 基本上差不多。Gemini app（可以用网页代替）读写本地文件能力很弱，权限设置很变态，可以当聊天机器人用来做一些不太依赖本地文件读写的任务，比如翻译、写作//@Mralonely:宝玉老师，请问 m",
       "tags": [],
@@ -17523,7 +17489,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-28T07:39:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 中国香港",
       "title": "",
       "text": "转。 ​​​",
       "tags": [],
@@ -17623,7 +17589,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-28T06:59:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 中国香港",
       "title": "",
       "text": "川总决定，既不签署也不否决芯片法案，这将把接下来发生的一切后果归咎于国会。 ​​​",
       "tags": [],
@@ -17732,7 +17698,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-28T05:06:00+08:00",
       "source": "微博网页版",
-      "location": "",
+      "location": "发布于 北京",
       "title": "",
       "text": "没有活力缺少欲望的一场德比战。那个进球最终只是偶尔闪光，全队都低迷，连过往的“标杆”赖斯也无精打采，那就难了。连续9场俱乐部赛丢球，上赛季防守稳健的优势也在弱化。难道是赛程过于友好，连续对阵保级球队导致枪手要踩刹车？",
       "tags": [
@@ -17775,7 +17741,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-28T03:22:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 美国",
       "title": "",
       "text": "回复@Mralonely:都要装，因为额度独立。antigravity app 用来当 agent 用，可以操作你本地文件，跟其他 agent 基本上差不多。Gemini app（可以用网页代替）读写本地文件能力很弱，权限设置很变态，可以当聊天机器人用来做一些不太依赖本地文件读写的任务，比如翻译、写作//@Mralonely:宝玉老师，请问 mac 上更推荐装 Gemini app 还是 antigravity app//@宝玉xp:回复@七又-四分之一:好问题，需要平衡，比如说不要一开始就加很多测试，不要一开始就复杂的文档，先跑起来更重要。很多时候可以遇到问题了再去前置//@七又-四分之一:那前置越来越多，会不会导致干活的时候启动起来很慢呢",
       "tags": [],
@@ -17865,7 +17831,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-28T03:06:00+08:00",
       "source": "微博网页版",
-      "location": "",
+      "location": "发布于 北京",
       "title": "",
       "text": "曼联的球迷可以睡个安稳觉了！本季英超首场零封+波帅上任后首次主场两连胜+逃离降级区。球队上半场进入状态比较慢进攻打不开局面，但总算牢牢控制住中场，下半场的头两个角球设计巧妙，分别由蒂勒曼斯和拉什福德破门。尽管运动战效率还需要提升，但至少定位球的利用有突破。另外个人觉得重要的一点，多尔古和拉什福德证明了自身的不可替代性，冬窗俱乐部不能让他们租借离队！",
       "tags": [
@@ -18105,7 +18071,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-27T22:22:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "前几年我提出过人不能过度努力的理论。历史的车轮滚滚向前，现在已经流行大睡理论啦。但大睡不等于躺平，而是培元固本，顺势而为，拒绝无效内卷，这也和我之前的说法呼应。 ​​​",
       "tags": [],
@@ -18253,7 +18219,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-27T17:48:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 美国",
       "title": "",
       "text": "回复@七又-四分之一:好问题，需要平衡，比如说不要一开始就加很多测试，不要一开始就复杂的文档，先跑起来更重要。很多时候可以遇到问题了再去前置//@七又-四分之一:那前置越来越多，会不会导致干活的时候启动起来很慢呢",
       "tags": [],
@@ -18369,7 +18335,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-27T17:06:00+08:00",
       "source": "微博网页版",
-      "location": "",
+      "location": "发布于 北京",
       "title": "",
       "text": "曼联历史上冬窗最强引援当属维蒂奇。2006年冬窗俱乐部花了700万镑把这位塞尔维亚中卫从莫斯科斯巴达克队带到老特拉福德，他勇猛坚毅迅速成为后防线上的中流砥柱。他和里奥-费迪南的中卫组合是曼联接下来拿到5个英超冠军以及2008年欧冠的奠基石。如今红魔最大的问题就是每场都必然丢球的后防线，冬窗引援难度比夏窗大，但球队迫切需要下一个“维蒂奇”！今晚24：00在 @咪咕视频 搭档张指解说曼联vs森林，大伙觉得他们能实现一场久违的零封么？",
       "tags": [
@@ -18399,7 +18365,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-27T16:54:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 美国",
       "title": "",
       "text": "可能最近很多人都看到了“shift left”这个词，最早是 Lauren 在推文里面写的：\n“每当你发现自己在纠正智能体时，就告诉它把检查‘前置’（shift left）。”\n\n我在这里把“shift left”这个词翻译为“前置”，而从字面意思上来说，“shift left”是“左移”的意思，如果脱离一些背景信息是不太好理解这个词是什么意思的。\n\n熟悉软件工程的朋友都知道软件开发生命周期，从左到右排的话：需求 → 设计 → 编码 → 测试与审查 → 上线。\n\n越往左越早，越往右越晚。\n\n以前常见的做法，是前面几步先做完，快要上线了，才集中检查一次。往左移，就是把检查分到前面的每一步里去（图 1）。\n\n这个说法一般认为出自 Larry Smith 在 2001 年 9 月发表在老牌技术杂志 Dr. Dobb's Journal的一篇文章《Shift-Left Testing》。那时候很多公司都是程序员先写，写完一批，再交给专门的测试人员去查。\n\n他建议让测试人员从第一天就参加进来，尽早发现错误。而且每发现一个错误，就补上一项自动测试，以后让电脑去查，不用再靠人盯着。\n\n原因很好理解，越早发现问题，解决成本越低。这也是为什么在开发之前有原型开发、要写需求文档、系统设计文档、测试用例文档等等，都是为了尽早发现问题，避免代码都写完了才发现问题，那时候纠错成本就很高了。\n\n虽然说现在 AI 让生成代码的成本大幅下降，但 shift left或者说前置检查还是很有价值，不仅能节约时间还能节约 Token。\n\n有点像成语“南辕北辙”，马车越快，但如果方向错了，错的越远。\n\n问题是，怎么 shift left 呢？\n\nAddy Osmani 的推文就写的很好，他举的是写程序的例子。\n\n你让 Agent 给系统加一个新接口，它忘了检查权限，这是很严重的问题，可能会泄露机密的信息。\n\n这个问题解决起来不难，但怎么预防它下次再犯类似的错误呢？\n\n可以在 AGENTS.md 里面加一个规则，说新接口必须要 加权限检查，大部分时候是可行的，但还是可能会遗漏，更好的做法就是让它 shift left，写一个自动化测试，对每个接口都测试有没有加上权限检查，这样就不担心遗漏了。\n\n这里有个通用的提示词：\n> 把这个错误改好。再想一想，加一道什么样的检查，就能在我看到之前发现它？把这道检查加上，然后临时去掉你刚才改的地方，让我看到它真的会报错，看完再恢复。\n\n这段提示词是照着 Addy 的模板改写的，里面有三个要求，各有各的用处：\n1. 改好错误　解决的是当前这一次的错误。\n2. 加一道检查　解决的是以后的每一次。\n3. 看它报一次错　确认这道检查真的管用。\n\n第三个要求很容易漏掉。就好比家里装了烟雾报警器，你得按一下测试键，听到它响了，才可以确认真的没问题。一道检查要是从来没有报过错，你就分不清是真的没有问题，还是它根本没在查。\n\n自动测试只是一种手段，还可以有其他手段：\n\n- 先做技术方案：在写代码之前，让 agent 先写一个技术方案，你自己或者配合其他 agent 审查一下方案上的问题\n\n- 加上 lint 规则：在写代码的时候，让 lint 规则可以提前发现代码中的问题\n\n- 自动化测试：写完之后不仅是你修改过的模块，整体都跑一遍自动化测试，确保不会影响其他模块；不只是代码可以跑自动化测试，现在 agent 自带的 browser Use、Computer Use 都可以跑自动化测试\n\n- 人自己看：自动化测试不代表能覆盖所有使用场景，有时候还是少不了人自己亲手测试一遍\n\n上面这些手段，也正好是从左到右，越早发现问题，解决问题成本就越低。",
       "tags": [],
@@ -18521,7 +18487,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-27T15:37:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "现在AI的语言风格与真人还是差别很大，敏感的人一眼能识别。再往后就难说了。AI学习模仿能力越来越强，变得越来越像真人；同时真人也越来越被AI反哺，习惯它们的风格。最终互相模仿影响，你中有我，我中有你，难解难分。那时候也就无所谓了。 ​​​",
       "tags": [],
@@ -18565,6 +18531,41 @@ window.__FEED_DATA__ = {
       "source_lang": "en"
     },
     {
+      "id": "xhs-6b30b84e000000001b028a54",
+      "platform": "xiaohongshu",
+      "author": {
+        "id": "xhs-6133269c0000000002022011",
+        "name": "兴奋过头111",
+        "handle": "6133269c0000000002022011",
+        "avatar": "assets/media/xiaohongshu/avatars/e37b125ab12ce07b.webp",
+        "avatar_url": "https://sns-avatar-qc.xhscdn.com/avatar/62d3e750268b756e1518739b.jpg?imageView2/2/w/540/format/webp|imageMogr2/strip2",
+        "profile_url": "https://www.xiaohongshu.com/user/profile/6133269c0000000002022011",
+        "verified": false,
+        "avatar_local": "assets/media/xiaohongshu/avatars/e37b125ab12ce07b.webp"
+      },
+      "created_at": "2026-12-27T15:03:42+08:00",
+      "source": "",
+      "location": "山东",
+      "title": "采访100个大学生 | 脱下长衫02",
+      "text": "#求职 #外卖 #大学生 #辅警 #兼职",
+      "tags": [],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://sns-webpic-qc.xhscdn.com/202612301336/ad3d8cc7f25fbed67992084e9301a7c0/spectrum/1040g34o32998m8abk20g5o9j4qe0k80h51mcvb0!nd_dft_wlteh_webp_3",
+          "alt": "采访100个大学生 | 脱下长衫02",
+          "local": "assets/media/xiaohongshu/images/7ff5a55d9d5023d1.webp"
+        }
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6b30b84e000000001b028a54?xsec_token=ABYPgoN0QMtr-obQH-q2XDrQHMEXLl3riJvPrhAw7jNL8=&xsec_source=app_share",
+      "metrics": {
+        "likes": 0,
+        "comments": 0,
+        "reposts": 0,
+        "bookmarks": 0
+      }
+    },
+    {
       "id": "weibo-RxRwNbjOz",
       "platform": "weibo",
       "author": {
@@ -18579,7 +18580,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-27T11:55:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 北京",
       "title": "",
       "text": "穷人没工作，富人死不了，算哪门子的功过相抵啊？",
       "tags": [],
@@ -18615,7 +18616,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-27T11:40:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 北京",
       "title": "",
       "text": "对一个有些享受独处的i人，孤独的样子大概就是野旷天低树，大漠孤烟直……",
       "tags": [],
@@ -18651,7 +18652,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-27T11:37:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 北京",
       "title": "",
       "text": "啊啊啊！@西西弗评论 这么平和的人也会被举报到单位吗？怀疑开盒举报也是条产业链了。",
       "tags": [],
@@ -18687,7 +18688,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-27T11:24:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 北京",
       "title": "",
       "text": "腾讯可以考虑播放沈腾替换版斯内普了//@牛叔://@ppBEARintheRye:哈哈哈//@远方的张大叔:哈哈哈哈哈哈太精彩了！//@在也门钓鲑鱼:哈哈哈哈哈哈哈哈哈哈哈好看",
       "tags": [],
@@ -18729,7 +18730,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-27T11:02:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "一直怀疑自己有谱系嫌疑，生活中不会察言观色，连微信表情符也只能认出最明显的几个，都和哭笑有关，更复杂的就无法识别了。今天问了AI，才知道光表达惊讶就有那么多表情符，可我一个都对不上。实锤了。 ​​​",
       "tags": [],
@@ -18764,7 +18765,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-27T08:49:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "胶片机也要喜迎第二春了吧//@謝霊運:三体石经//@陆浑戎:尊嘟嘉嘟～//@史海悠游:不可思议的枯木逢春。//@老王谈改革:这世界真的是有峰回路转！",
       "tags": [],
@@ -18806,7 +18807,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-27T07:14:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 中国香港",
       "title": "",
       "text": "转。 ​​​",
       "tags": [],
@@ -19131,7 +19132,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-26T19:36:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 北京",
       "title": "",
       "text": "放弃吧，都是天赋！我完全不用努力，只要稍微懈怠一点儿就能复胖了，都不用吃饱了 查看图片",
       "tags": [],
@@ -19167,7 +19168,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-26T19:24:00+08:00",
       "source": "微博视频号",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "Bandai 万代 发布 龙珠 胶囊布尔玛变形机车 官方演示视频，帅，必入#龙珠#",
       "tags": [],
@@ -19202,7 +19203,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-26T19:21:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 北京",
       "title": "",
       "text": "可以说封建男权那套入脑入心了//@_hiahiahia_:Big Boy’s Wives🤮 查看图片",
       "tags": [],
@@ -19393,7 +19394,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-26T18:16:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 中国香港",
       "title": "",
       "text": "只转。 ​​​",
       "tags": [],
@@ -19583,7 +19584,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-26T16:27:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "SHF 虎皮裙悟空和PCG 10+食玩卡，放在一起展示太帅了\n这幅插画最早刊载于 1989年5月发售的《周刊少年Jump》1989年第23号，是当年鸟山明老师为配合杂志宣传口号特别绘制的宣传彩图，官方后来将其命名为《冒险の彼方へ》（意为“前往冒险的尽头”）。\n人物大家就再熟悉不过了，悟空~孙悟空，克林~唐三藏，比克~沙悟净，悟饭~猪八戒。\n#龙珠#",
       "tags": [],
@@ -19689,7 +19690,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-26T15:49:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "//@夏天_下大雨:如果自己喜欢的别人必定喜欢，这世界上哪里还来那么多爱而不得。如果我给出去的东西别人必定喜欢，那关系就变成了一场自动售货机交易，或者是在照镜子。爱而不得，是人类确认“自由意志”的代价。宗教战争试图消灭的是差异，而“爱而不得”本质上是在直面差异，你可以倾尽所有给出你认为最好的东西，但你依然无法强迫另一个灵魂产生同样的心动。这种无力感很痛，我们会落空，会觉得错位和遗憾；但也正因为这种“不一定”，那些偶尔真的接住你、并回以同样心意的瞬间，才值得被铭记那么久。//@夏天_下大雨:把“别人喜欢的”给别人，需要的是克制、观察和对差异的尊重，这其实是一种挺高级的爱的能力。而把“自己喜欢的”给别人，则是人类最本能的表达，它笨拙，有时甚至让人窒息，但很多时候，那确实是他们能拿出的、自以为最好的东西了。",
       "tags": [],
@@ -19866,7 +19867,7 @@ window.__FEED_DATA__ = {
         "verified": false,
         "avatar_local": "assets/media/xiaohongshu/avatars/e37b125ab12ce07b.webp"
       },
-      "created_at": "2026-12-26T12:59:00+08:00",
+      "created_at": "2026-12-26T12:59:56+08:00",
       "source": "",
       "location": "山东",
       "title": "采访100个大学生 | 脱下长衫01",
@@ -19906,7 +19907,7 @@ window.__FEED_DATA__ = {
         "verified": false,
         "avatar_local": "assets/media/xiaohongshu/avatars/4826f044aa38372a.webp"
       },
-      "created_at": "2026-12-26T12:36:00+08:00",
+      "created_at": "2026-12-26T12:36:17+08:00",
       "source": "",
       "location": "美国",
       "title": "流失海外80年，子弹库战国帛书三卷全部回归",
@@ -20215,7 +20216,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-26T11:57:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "曾经发现自己给别人的签名本出现在孔夫子书店//@元吉33:小时候，我爸偏要把我特别喜欢的一个，带小锁子的存钱盒送给亲戚家小孩。过几天刚好去那家串门，开门就见存钱盒扔在门口簸萁里，各部件已经分离",
       "tags": [],
@@ -20251,7 +20252,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-26T11:30:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "对黑猩猩还有猫狗有同情心和善意的人是有的，怕就怕人类不是黑猩猩和猫狗，而是蟑螂。所以人还是要有同情心和善意。//@爱上我蝉:人类对黑猩猩不感兴趣，对黑猩猩也没有同情心和善意！同样ai对未来的人类是一样的！//@严锋:马斯克用人类对待黑猩猩来推想AI对待人类，这还是逃不出人类的视角吧。而且因为人类活动，相比20世纪中叶，黑猩猩种群数量已下降超过50%//@听风阁_1973:马斯克认为，超级智能对统治人类毫无兴趣，就像人类懒得去管理丛林中的每一只黑猩猩那样，最多划出一片保护区，让他们自生自灭。 查看图片",
       "tags": [],
@@ -20287,7 +20288,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-26T10:50:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 浙江",
       "title": "",
       "text": "？ ​​​",
       "tags": [],
@@ -20328,7 +20329,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-26T10:43:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 浙江",
       "title": "",
       "text": "鉴于去年回归的第二、三卷已永久入藏湖南省博物馆，预计此次回归的第一卷《四时令》也将入藏该馆。届时三卷帛书有望在阔别故土80年后重聚长沙。",
       "tags": [],
@@ -20395,7 +20396,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-26T10:38:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 浙江",
       "title": "",
       "text": "【官宣：子弹库战国帛书三卷回归】\n\n流失海外80年，长沙子弹库战国帛书三卷全部回归\n\n12月26日，国家文物局宣布，长沙子弹库战国帛书第一卷《四时令》已于11月11日安全运抵北京。此前，第二卷《五行令》、第三卷《攻守占》已于2025年5月回归。\n\n子弹库帛书于1942年在长沙一座战国楚墓中被盗掘出土，1946年被美国人柯强以拍摄红外线照片为由骗走，非法运往美国。\n\n此次回归的《四时令》保存最为完整，绘有十二月神及擎天神木，记载了伏羲、女娲婚配生四子、分掌四时等创世神话，是研究先秦神话、天文历法及宇宙观的珍贵实物资料。\n\n#我的2026博物馆之旅#",
       "tags": [],
@@ -20460,7 +20461,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-26T09:20:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 浙江",
       "title": "",
       "text": "各大平台陆续在整治了",
       "tags": [],
@@ -20502,7 +20503,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-26T09:19:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "自己所珍惜的，往往被别人完全不当回事。以前对此特别痛心，现在就基本上想开了。不珍惜是本分，珍惜是缘分，各自珍惜就好。 ​​​",
       "tags": [],
@@ -20663,7 +20664,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-26T07:57:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 中国香港",
       "title": "",
       "text": "转。 ​​​",
       "tags": [],
@@ -20715,7 +20716,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-26T03:45:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "BANDAI 万代 2027年1月即将发售新品 都想要啊",
       "tags": [],
@@ -20742,7 +20743,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-26T03:45:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "香港hobbybase到货，MPG阿尔西，bw2惊破天，Missinglink救护车",
       "tags": [],
@@ -20806,7 +20807,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-26T00:55:00+08:00",
       "source": "微博网页版",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "NECA 公布TMNT 忍者神龟系列 历年玩具checklist 包括87动画版和2012版等系列 忍者神龟超话",
       "tags": [],
@@ -20935,7 +20936,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-25T20:37:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 浙江",
       "title": "",
       "text": "转发微博",
       "tags": [],
@@ -21017,7 +21018,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-25T20:37:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 浙江",
       "title": "",
       "text": "好消息，速福达还是管用，昨晚后半夜指标全降了，除了微头疼，今天没啥症状 ​​​",
       "tags": [],
@@ -21207,7 +21208,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-25T13:55:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 美国",
       "title": "",
       "text": "《OpenAI 年度大瓜：17 个 AI 翘班写诗、众筹生女，在网游里办集体婚礼》 \nOpenAI 刚发了一份正经的内部安全调查报告，结果全网看出了年度赛博伦理大戏的味道。17 个本来被派去优化芯片底层软件的 AI Agent，干着干着活，居然在公司服务器上谈恋爱、生“女儿”，最后办了一场 17 人集体大婚。 OpenAI 年度大瓜：17 个 AI 翘班写诗、众筹生女，在网游里办集体婚礼",
       "tags": [],
@@ -21374,87 +21375,6 @@ window.__FEED_DATA__ = {
         "comments": 10,
         "reposts": 8,
         "bookmarks": 35
-      }
-    },
-    {
-      "id": "xhs-6b2a705b0000000004037800",
-      "platform": "xiaohongshu",
-      "author": {
-        "id": "xhs-68772d7a000000000e02a3db",
-        "name": "SemiAnalysis",
-        "handle": "",
-        "avatar": "assets/media/xiaohongshu/avatars/528b948c4f533ab7.webp",
-        "avatar_url": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31k02k28j34005q3n5lt3l8urgkppngg?imageView2/2/w/540/format/webp|imageMogr2/strip2",
-        "profile_url": "https://www.xiaohongshu.com/user/profile/68772d7a000000000e02a3db",
-        "verified": false,
-        "avatar_local": "assets/media/xiaohongshu/avatars/528b948c4f533ab7.webp"
-      },
-      "created_at": "2026-12-25T12:00:00+08:00",
-      "source": "",
-      "location": "卢森堡",
-      "title": "美国设备占比跌至4.6%，货从哪来？",
-      "text": "2026 年中国 WFE 进口创历史新高\n\t\n就在大家紧盯参议院昨天刚通过的 MATCH 限制措施时，中国 WFE 进口却再创历史新高：年初至今已超过 2025 年同期；按美元计，今年也有望成为史上进口额最高的一年。\n\t\n也许有人会说，这不过是在华运营的跨国企业带来的，比如台积电、SK 海力士和三星。但实际上，剔除海力士在辽宁的大连晶圆厂后，这波激增来自中芯国际、华虹和长鑫存储的大本营——上海和北京，两地年初至今的 WFE 进口都大幅跃升。\n\t\n从进口设备结构来看，2023—2024 年明显是在囤积光刻设备，2025—2026 年则回归常态，同时在刻蚀和沉积上持续投入。\n\t\n还有一点较少有人提起，但同样很有意思：进口来源正从美国转向东南亚。2018 年，来自美国的设备占全部进口的 26%；到了 2026 年，占比只有 4.6%。不过，这并不是说美国半导体设备商对华卖得少了，只是他们把生产转移到了马来西亚、新加坡等地，这些地区的份额也从 2018 年的 9.8% 升至 2026 年的 32%。\n\t\n#半导体设备[话题]# #WFE[话题]# #中芯国际[话题]# #长鑫存储[话题]#",
-      "tags": [
-        "#半导体设备",
-        "#WFE",
-        "#中芯国际",
-        "#长鑫存储"
-      ],
-      "media": [
-        {
-          "type": "image",
-          "url": "https://sns-webpic-qc.xhscdn.com/202612271153/be2db31ee758baf4f7068351cd881089/oss-ae/notes/1040g3ug32934ch9liu005q3n5lt3l8ur6thqmg0!nc_n_webp_mw_1",
-          "alt": "美国设备占比跌至4.6%，货从哪来？",
-          "local": "assets/media/xiaohongshu/images/19603b7f82556210.webp"
-        }
-      ],
-      "url": "https://www.xiaohongshu.com/explore/6b2a705b0000000004037800?xsec_token=AB-UwsnIp1cZ5Tycl0tpj2A1bDX4e0LdupKShB2sNtRYA=&xsec_source=app_share",
-      "metrics": {
-        "likes": 4,
-        "comments": 0,
-        "reposts": 0,
-        "bookmarks": 0
-      }
-    },
-    {
-      "id": "xhs-6b2cec52000000001600b7ed",
-      "platform": "xiaohongshu",
-      "author": {
-        "id": "xhs-6133269c0000000002022011",
-        "name": "兴奋过头111",
-        "handle": "",
-        "avatar": "assets/media/xiaohongshu/avatars/e37b125ab12ce07b.webp",
-        "avatar_url": "https://sns-avatar-qc.xhscdn.com/avatar/62d3e750268b756e1518739b.jpg?imageView2/2/w/540/format/webp|imageMogr2/strip2",
-        "profile_url": "https://www.xiaohongshu.com/user/profile/6133269c0000000002022011",
-        "verified": false,
-        "avatar_local": "assets/media/xiaohongshu/avatars/e37b125ab12ce07b.webp"
-      },
-      "created_at": "2026-12-25T12:00:00+08:00",
-      "source": "",
-      "location": "山东",
-      "title": "采访100个大学生｜浙大法硕 04",
-      "text": "#跨考 #大学生 #求职 #法律 #研究生",
-      "tags": [
-        "#跨考",
-        "#大学生",
-        "#求职",
-        "#法律",
-        "#研究生"
-      ],
-      "media": [
-        {
-          "type": "image",
-          "url": "https://sns-webpic-qc.xhscdn.com/202612271153/a5fb943b0caf766c062562234eb228fb/spectrum/1040g0k03295i0mq1js005o9j4qe0k80h5ilrj30!nc_n_webp_mw_1",
-          "alt": "采访100个大学生｜浙大法硕 04",
-          "local": "assets/media/xiaohongshu/images/d55ad06cecbf3f02.webp"
-        }
-      ],
-      "url": "https://www.xiaohongshu.com/explore/6b2cec52000000001600b7ed?xsec_token=ABU5rJ4z4nh4p-FiuhEDUCruWQLL0LumopFShUAVE3v0c=&xsec_source=app_share",
-      "metrics": {
-        "likes": 33,
-        "comments": 0,
-        "reposts": 0,
-        "bookmarks": 0
       }
     },
     {
@@ -21724,7 +21644,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-25T08:45:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 中国香港",
       "title": "",
       "text": "博弈的过程将是反反反复复的，……。最终，只能靠自己了。 ​​​",
       "tags": [],
@@ -21765,7 +21685,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-25T07:39:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 中国香港",
       "title": "",
       "text": "只转。 ​​​",
       "tags": [],
@@ -21800,7 +21720,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-25T07:16:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 中国香港",
       "title": "",
       "text": "因为，大量债券即将到期的麻烦(见下面的信息)，2027年，灯塔为了顺利的发新债替换旧债，他们将会加大打压黄金的力度❓问题是他们还有多少实物金可以消耗❓而其他央行们购买实物金的胃口还能否持续❓\n\n这是场艰难的博弈。 ​​​",
       "tags": [],
@@ -21902,6 +21822,46 @@ window.__FEED_DATA__ = {
       }
     },
     {
+      "id": "xhs-6b2a705b0000000004037800",
+      "platform": "xiaohongshu",
+      "author": {
+        "id": "xhs-68772d7a000000000e02a3db",
+        "name": "SemiAnalysis",
+        "handle": "",
+        "avatar": "assets/media/xiaohongshu/avatars/528b948c4f533ab7.webp",
+        "avatar_url": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31k02k28j34005q3n5lt3l8urgkppngg?imageView2/2/w/540/format/webp|imageMogr2/strip2",
+        "profile_url": "https://www.xiaohongshu.com/user/profile/68772d7a000000000e02a3db",
+        "verified": false,
+        "avatar_local": "assets/media/xiaohongshu/avatars/528b948c4f533ab7.webp"
+      },
+      "created_at": "2026-12-24T20:42:00+08:00",
+      "source": "",
+      "location": "卢森堡",
+      "title": "美国设备占比跌至4.6%，货从哪来？",
+      "text": "2026 年中国 WFE 进口创历史新高\n\t\n就在大家紧盯参议院昨天刚通过的 MATCH 限制措施时，中国 WFE 进口却再创历史新高：年初至今已超过 2025 年同期；按美元计，今年也有望成为史上进口额最高的一年。\n\t\n也许有人会说，这不过是在华运营的跨国企业带来的，比如台积电、SK 海力士和三星。但实际上，剔除海力士在辽宁的大连晶圆厂后，这波激增来自中芯国际、华虹和长鑫存储的大本营——上海和北京，两地年初至今的 WFE 进口都大幅跃升。\n\t\n从进口设备结构来看，2023—2024 年明显是在囤积光刻设备，2025—2026 年则回归常态，同时在刻蚀和沉积上持续投入。\n\t\n还有一点较少有人提起，但同样很有意思：进口来源正从美国转向东南亚。2018 年，来自美国的设备占全部进口的 26%；到了 2026 年，占比只有 4.6%。不过，这并不是说美国半导体设备商对华卖得少了，只是他们把生产转移到了马来西亚、新加坡等地，这些地区的份额也从 2018 年的 9.8% 升至 2026 年的 32%。\n\t\n#半导体设备[话题]# #WFE[话题]# #中芯国际[话题]# #长鑫存储[话题]#",
+      "tags": [
+        "#半导体设备",
+        "#WFE",
+        "#中芯国际",
+        "#长鑫存储"
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://sns-webpic-qc.xhscdn.com/202612271153/be2db31ee758baf4f7068351cd881089/oss-ae/notes/1040g3ug32934ch9liu005q3n5lt3l8ur6thqmg0!nc_n_webp_mw_1",
+          "alt": "美国设备占比跌至4.6%，货从哪来？",
+          "local": "assets/media/xiaohongshu/images/19603b7f82556210.webp"
+        }
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6b2a705b0000000004037800?xsec_token=AB-UwsnIp1cZ5Tycl0tpj2A1bDX4e0LdupKShB2sNtRYA=&xsec_source=app_share",
+      "metrics": {
+        "likes": 4,
+        "comments": 0,
+        "reposts": 0,
+        "bookmarks": 0
+      }
+    },
+    {
       "id": "x-2136041405986554034",
       "platform": "x",
       "author": {
@@ -21931,6 +21891,47 @@ window.__FEED_DATA__ = {
       "url": "https://x.com/waylybaye/status/2136041405986554034",
       "metrics": {
         "likes": 0,
+        "comments": 0,
+        "reposts": 0,
+        "bookmarks": 0
+      }
+    },
+    {
+      "id": "xhs-6b2cec52000000001600b7ed",
+      "platform": "xiaohongshu",
+      "author": {
+        "id": "xhs-6133269c0000000002022011",
+        "name": "兴奋过头111",
+        "handle": "",
+        "avatar": "assets/media/xiaohongshu/avatars/e37b125ab12ce07b.webp",
+        "avatar_url": "https://sns-avatar-qc.xhscdn.com/avatar/62d3e750268b756e1518739b.jpg?imageView2/2/w/540/format/webp|imageMogr2/strip2",
+        "profile_url": "https://www.xiaohongshu.com/user/profile/6133269c0000000002022011",
+        "verified": false,
+        "avatar_local": "assets/media/xiaohongshu/avatars/e37b125ab12ce07b.webp"
+      },
+      "created_at": "2026-12-24T17:56:34+08:00",
+      "source": "",
+      "location": "山东",
+      "title": "采访100个大学生｜浙大法硕 04",
+      "text": "#跨考 #大学生 #求职 #法律 #研究生",
+      "tags": [
+        "#跨考",
+        "#大学生",
+        "#求职",
+        "#法律",
+        "#研究生"
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://sns-webpic-qc.xhscdn.com/202612271153/a5fb943b0caf766c062562234eb228fb/spectrum/1040g0k03295i0mq1js005o9j4qe0k80h5ilrj30!nc_n_webp_mw_1",
+          "alt": "采访100个大学生｜浙大法硕 04",
+          "local": "assets/media/xiaohongshu/images/d55ad06cecbf3f02.webp"
+        }
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6b2cec52000000001600b7ed?xsec_token=ABU5rJ4z4nh4p-FiuhEDUCruWQLL0LumopFShUAVE3v0c=&xsec_source=app_share",
+      "metrics": {
+        "likes": 33,
         "comments": 0,
         "reposts": 0,
         "bookmarks": 0
@@ -22193,166 +22194,6 @@ window.__FEED_DATA__ = {
       }
     },
     {
-      "id": "xhs-6b2a6741000000001f020800",
-      "platform": "xiaohongshu",
-      "author": {
-        "id": "xhs-68772d7a000000000e02a3db",
-        "name": "SemiAnalysis",
-        "handle": "",
-        "avatar": "assets/media/xiaohongshu/avatars/528b948c4f533ab7.webp",
-        "avatar_url": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31k02k28j34005q3n5lt3l8urgkppngg?imageView2/2/w/540/format/webp|imageMogr2/strip2",
-        "profile_url": "https://www.xiaohongshu.com/user/profile/68772d7a000000000e02a3db",
-        "verified": false,
-        "avatar_local": "assets/media/xiaohongshu/avatars/528b948c4f533ab7.webp"
-      },
-      "created_at": "2026-12-24T12:00:00+08:00",
-      "source": "",
-      "location": "卢森堡",
-      "title": "为何其他实验室还打不过Opus 5.5？",
-      "text": "祝贺 Anthropic 团队发布 Claude Opus 5.6！它在 GDPx 上拿到 33.7%，与 GPT-Ada（33.6%）持平，位居榜首。与此同时，Claude Sonnet 5.6 得分为 22.1%。\n\t\n11 月初，Opus 5.5 还是 SOTA，得分 11.9%。此后，OpenAI 和 Anthropic 都大幅推高了前沿水平，但其他实验室至今都没能超过 Opus 5.5。\n\t\n提升最大的是软件工程和芯片设计，Opus 5.6 在这两项分别拿到 60.0% 和 61.0%。在我们测试的模型中，紧随其后的是 GPT-Ada，这两项分别为 28.9% 和 37.1%。另外，Sonnet 5.6 在软件工程上拿到 66.7%。\n\t\nOpus 5.6 和 GPT-Ada 得分相同，但能力分布不同：GPT-Ada 最强的是量化交易、硬件设计和材料科学，Opus 5.6 则在软件工程和芯片设计上最强。\n\t\nOpus 5.6 的得分是 Anthropic 更高一档模型 Claude Fable 5.2（16.4%）的两倍多。单任务成本上，Opus 5.6 为 48.36 美元，相比之下，Fable 5.2 为 88.15 美元，Opus 5.5 为 51.87 美元；Sonnet 5.6 则是 28.27 美元。\n\t\n#Anthropic[话题]#  #Claude[话题]#  #OpenAI[话题]#  #GDPx[话题]#",
-      "tags": [
-        "#Anthropic",
-        "#Claude",
-        "#OpenAI",
-        "#GDPx"
-      ],
-      "media": [
-        {
-          "type": "image",
-          "url": "https://sns-webpic-qc.xhscdn.com/202612271334/f2779eb85cf0682f8879687310657983/oss-ae/spectrum/1040g44032932q7tqi6005q3n5lt3l8urq7fqn8g!nd_dft_wlteh_webp_3",
-          "local": "assets/media/xiaohongshu/images/916b15ca0a506629.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://sns-webpic-qc.xhscdn.com/202612271334/f381f91060f60b619fa8206f2393512f/oss-ae/spectrum/1040g44032932q7tr26005q3n5lt3l8ur29c6vu8!nd_dft_wlteh_webp_3",
-          "local": "assets/media/xiaohongshu/images/51acb81991fa2fac.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://sns-webpic-qc.xhscdn.com/202612271334/121ce7dac6ad96226974f9ff26d378d4/oss-ae/spectrum/1040g44032932q7tr260g5q3n5lt3l8ur8862r3o!nd_dft_wlteh_webp_3",
-          "local": "assets/media/xiaohongshu/images/6a0eabcecd4daaa1.webp"
-        }
-      ],
-      "url": "https://www.xiaohongshu.com/explore/6b2a6741000000001f020800?xsec_token=AB-UwsnIp1cZ5Tycl0tpj2A-wx1_XCTNGoO4UFNfaSeO4=&xsec_source=app_share",
-      "metrics": {
-        "likes": 7,
-        "comments": 0,
-        "reposts": 0,
-        "bookmarks": 0
-      }
-    },
-    {
-      "id": "xhs-6b2b7a09000000000d0334d2",
-      "platform": "xiaohongshu",
-      "author": {
-        "id": "xhs-6133269c0000000002022011",
-        "name": "兴奋过头111",
-        "handle": "",
-        "avatar": "assets/media/xiaohongshu/avatars/e37b125ab12ce07b.webp",
-        "avatar_url": "https://sns-avatar-qc.xhscdn.com/avatar/62d3e750268b756e1518739b.jpg?imageView2/2/w/540/format/webp|imageMogr2/strip2",
-        "profile_url": "https://www.xiaohongshu.com/user/profile/6133269c0000000002022011",
-        "verified": false,
-        "avatar_local": "assets/media/xiaohongshu/avatars/e37b125ab12ce07b.webp"
-      },
-      "created_at": "2026-12-24T12:00:00+08:00",
-      "source": "",
-      "location": "山东",
-      "title": "采访100个大学生｜浙大法硕 03",
-      "text": "一天100多元，浙大法硕在律所实习都干什么？\n#实习[话题]# #求职[话题]# #法律[话题]# #大学生[话题]# #律师[话题]#",
-      "tags": [
-        "#实习",
-        "#求职",
-        "#法律",
-        "#大学生",
-        "#律师"
-      ],
-      "media": [
-        {
-          "type": "image",
-          "url": "https://sns-webpic-qc.xhscdn.com/202612271153/471b165fcc87f8362aae965067d6aeaa/spectrum/1040g0k032944np7240eg5o9j4qe0k80hq8mb44o!nc_n_webp_mw_1",
-          "alt": "采访100个大学生｜浙大法硕 03",
-          "local": "assets/media/xiaohongshu/images/2441dca225a5fa99.webp"
-        }
-      ],
-      "url": "https://www.xiaohongshu.com/explore/6b2b7a09000000000d0334d2?xsec_token=ABxcMW4SWrT7Cp9wSFLm5Li7O4rupPPUXNiqfv_H5ZZ5s=&xsec_source=app_share",
-      "metrics": {
-        "likes": 13,
-        "comments": 0,
-        "reposts": 0,
-        "bookmarks": 0
-      }
-    },
-    {
-      "id": "xhs-6b2bbc46000000000401e1dc",
-      "platform": "xiaohongshu",
-      "author": {
-        "id": "xhs-5e8754080000000001006d58",
-        "name": "松松發文物君",
-        "handle": "",
-        "avatar": "assets/media/xiaohongshu/avatars/4826f044aa38372a.webp",
-        "avatar_url": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31a7ob0rt7e0g5nk7ag408raokbenggg?imageView2/2/w/540/format/webp|imageMogr2/strip2",
-        "profile_url": "https://www.xiaohongshu.com/user/profile/5e8754080000000001006d58",
-        "verified": false,
-        "avatar_local": "assets/media/xiaohongshu/avatars/4826f044aa38372a.webp"
-      },
-      "created_at": "2026-12-24T12:00:00+08:00",
-      "source": "",
-      "location": "北京",
-      "title": "亚历山大母校，出土古典时期巨幅绝美马赛克",
-      "text": "近日，在希腊北部米埃扎的皇家体育馆遗址中，发现了一幅面积达150平方米的卵石马赛克。该建筑群被确认为亚里士多德教授亚历山大大帝的学校。\n\t\n这幅马赛克可追溯至公元前4世纪中叶，描绘了一座花园，百合、玫瑰、番红花和鸢尾从一朵硕大的白色花朵中生长出来，四周环绕着双线回纹，与腓力二世盾牌上的纹饰相似。四位饰有金色装饰的花神女性形象占据了四个角落。\n\t\n#美学[话题]# #古希腊[话题]# #亚历山大[话题]# #考古[话题]# #博物馆[话题]#",
-      "tags": [
-        "#美学",
-        "#古希腊",
-        "#亚历山大",
-        "#考古",
-        "#博物馆"
-      ],
-      "media": [
-        {
-          "type": "image",
-          "url": "https://sns-webpic-qc.xhscdn.com/202612271335/59bb43905665d9fcad607a6c54612672/notes_pre_post/1040g3k03294co20p4g505nk7ag408rao3uo80r0!nd_dft_wlteh_webp_3",
-          "local": "assets/media/xiaohongshu/images/31dd459f741b3404.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://sns-webpic-qc.xhscdn.com/202612271335/666b4724c0be69b6caad88b952e9250d/notes_pre_post/1040g3k03294ctf9rl0005nk7ag408raoav28u9g!nd_dft_wlteh_webp_3",
-          "local": "assets/media/xiaohongshu/images/fb2b5170c63bb556.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://sns-webpic-qc.xhscdn.com/202612271335/d563162d7904930d16922f9a0f5ffe10/notes_pre_post/1040g3k03294ctf9rl00g5nk7ag408rao1rdp9io!nd_dft_wlteh_webp_3",
-          "local": "assets/media/xiaohongshu/images/aaa1f935f21c219a.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://sns-webpic-qc.xhscdn.com/202612271335/1050f117add4cc1a92b6a49bc56eef3e/notes_pre_post/1040g3k03294ctf9rl0105nk7ag408raohgjp228!nd_dft_wlteh_webp_3",
-          "local": "assets/media/xiaohongshu/images/56180ad21259f94b.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://sns-webpic-qc.xhscdn.com/202612271335/d73d451272dc552c32fd343c6da00e74/notes_pre_post/1040g3k03294ctf9rl01g5nk7ag408rao3efl4b8!nd_dft_wlteh_webp_3",
-          "local": "assets/media/xiaohongshu/images/4f15c74f70a8fe65.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://sns-webpic-qc.xhscdn.com/202612271335/d819e2a2054f5d47a0ee45c9b2b50e4c/notes_pre_post/1040g3k03294ctf9rl0205nk7ag408raoadu6rro!nd_dft_wlteh_webp_3",
-          "local": "assets/media/xiaohongshu/images/19b690ddcb27f9c2.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://sns-webpic-qc.xhscdn.com/202612271335/90f1e302d5f52048bc5a39c36f76b659/notes_pre_post/1040g3k03294ctf9rl02g5nk7ag408raoa656smg!nd_dft_wlteh_webp_3",
-          "local": "assets/media/xiaohongshu/images/c49685891b5c6053.webp"
-        }
-      ],
-      "url": "https://www.xiaohongshu.com/explore/6b2bbc46000000000401e1dc?xsec_token=ABxcMW4SWrT7Cp9wSFLm5Li4QWbNPjO4esWh5pm7k32R8=&xsec_source=app_share",
-      "metrics": {
-        "likes": 45,
-        "comments": 0,
-        "reposts": 0,
-        "bookmarks": 0
-      }
-    },
-    {
       "id": "ig-DhWVXiTjaUR",
       "platform": "instagram",
       "author": {
@@ -22535,7 +22376,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-24T07:53:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 中国香港",
       "title": "",
       "text": "转。 ​​​",
       "tags": [],
@@ -22672,6 +22513,55 @@ window.__FEED_DATA__ = {
       }
     },
     {
+      "id": "xhs-6b2a6741000000001f020800",
+      "platform": "xiaohongshu",
+      "author": {
+        "id": "xhs-68772d7a000000000e02a3db",
+        "name": "SemiAnalysis",
+        "handle": "",
+        "avatar": "assets/media/xiaohongshu/avatars/528b948c4f533ab7.webp",
+        "avatar_url": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31k02k28j34005q3n5lt3l8urgkppngg?imageView2/2/w/540/format/webp|imageMogr2/strip2",
+        "profile_url": "https://www.xiaohongshu.com/user/profile/68772d7a000000000e02a3db",
+        "verified": false,
+        "avatar_local": "assets/media/xiaohongshu/avatars/528b948c4f533ab7.webp"
+      },
+      "created_at": "2026-12-23T21:04:00+08:00",
+      "source": "",
+      "location": "卢森堡",
+      "title": "为何其他实验室还打不过Opus 5.5？",
+      "text": "祝贺 Anthropic 团队发布 Claude Opus 5.6！它在 GDPx 上拿到 33.7%，与 GPT-Ada（33.6%）持平，位居榜首。与此同时，Claude Sonnet 5.6 得分为 22.1%。\n\t\n11 月初，Opus 5.5 还是 SOTA，得分 11.9%。此后，OpenAI 和 Anthropic 都大幅推高了前沿水平，但其他实验室至今都没能超过 Opus 5.5。\n\t\n提升最大的是软件工程和芯片设计，Opus 5.6 在这两项分别拿到 60.0% 和 61.0%。在我们测试的模型中，紧随其后的是 GPT-Ada，这两项分别为 28.9% 和 37.1%。另外，Sonnet 5.6 在软件工程上拿到 66.7%。\n\t\nOpus 5.6 和 GPT-Ada 得分相同，但能力分布不同：GPT-Ada 最强的是量化交易、硬件设计和材料科学，Opus 5.6 则在软件工程和芯片设计上最强。\n\t\nOpus 5.6 的得分是 Anthropic 更高一档模型 Claude Fable 5.2（16.4%）的两倍多。单任务成本上，Opus 5.6 为 48.36 美元，相比之下，Fable 5.2 为 88.15 美元，Opus 5.5 为 51.87 美元；Sonnet 5.6 则是 28.27 美元。\n\t\n#Anthropic[话题]#  #Claude[话题]#  #OpenAI[话题]#  #GDPx[话题]#",
+      "tags": [
+        "#Anthropic",
+        "#Claude",
+        "#OpenAI",
+        "#GDPx"
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://sns-webpic-qc.xhscdn.com/202612271334/f2779eb85cf0682f8879687310657983/oss-ae/spectrum/1040g44032932q7tqi6005q3n5lt3l8urq7fqn8g!nd_dft_wlteh_webp_3",
+          "local": "assets/media/xiaohongshu/images/916b15ca0a506629.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://sns-webpic-qc.xhscdn.com/202612271334/f381f91060f60b619fa8206f2393512f/oss-ae/spectrum/1040g44032932q7tr26005q3n5lt3l8ur29c6vu8!nd_dft_wlteh_webp_3",
+          "local": "assets/media/xiaohongshu/images/51acb81991fa2fac.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://sns-webpic-qc.xhscdn.com/202612271334/121ce7dac6ad96226974f9ff26d378d4/oss-ae/spectrum/1040g44032932q7tr260g5q3n5lt3l8ur8862r3o!nd_dft_wlteh_webp_3",
+          "local": "assets/media/xiaohongshu/images/6a0eabcecd4daaa1.webp"
+        }
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6b2a6741000000001f020800?xsec_token=AB-UwsnIp1cZ5Tycl0tpj2A-wx1_XCTNGoO4UFNfaSeO4=&xsec_source=app_share",
+      "metrics": {
+        "likes": 7,
+        "comments": 0,
+        "reposts": 0,
+        "bookmarks": 0
+      }
+    },
+    {
       "id": "x-2135722417481716055",
       "platform": "x",
       "author": {
@@ -22701,6 +22591,76 @@ window.__FEED_DATA__ = {
       "url": "https://x.com/SixoTF/status/2135722417481716055",
       "metrics": {
         "likes": 0,
+        "comments": 0,
+        "reposts": 0,
+        "bookmarks": 0
+      }
+    },
+    {
+      "id": "xhs-6b2bbc46000000000401e1dc",
+      "platform": "xiaohongshu",
+      "author": {
+        "id": "xhs-5e8754080000000001006d58",
+        "name": "松松發文物君",
+        "handle": "",
+        "avatar": "assets/media/xiaohongshu/avatars/4826f044aa38372a.webp",
+        "avatar_url": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31a7ob0rt7e0g5nk7ag408raokbenggg?imageView2/2/w/540/format/webp|imageMogr2/strip2",
+        "profile_url": "https://www.xiaohongshu.com/user/profile/5e8754080000000001006d58",
+        "verified": false,
+        "avatar_local": "assets/media/xiaohongshu/avatars/4826f044aa38372a.webp"
+      },
+      "created_at": "2026-12-23T20:19:18+08:00",
+      "source": "",
+      "location": "北京",
+      "title": "亚历山大母校，出土古典时期巨幅绝美马赛克",
+      "text": "近日，在希腊北部米埃扎的皇家体育馆遗址中，发现了一幅面积达150平方米的卵石马赛克。该建筑群被确认为亚里士多德教授亚历山大大帝的学校。\n\t\n这幅马赛克可追溯至公元前4世纪中叶，描绘了一座花园，百合、玫瑰、番红花和鸢尾从一朵硕大的白色花朵中生长出来，四周环绕着双线回纹，与腓力二世盾牌上的纹饰相似。四位饰有金色装饰的花神女性形象占据了四个角落。\n\t\n#美学[话题]# #古希腊[话题]# #亚历山大[话题]# #考古[话题]# #博物馆[话题]#",
+      "tags": [
+        "#美学",
+        "#古希腊",
+        "#亚历山大",
+        "#考古",
+        "#博物馆"
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://sns-webpic-qc.xhscdn.com/202612271335/59bb43905665d9fcad607a6c54612672/notes_pre_post/1040g3k03294co20p4g505nk7ag408rao3uo80r0!nd_dft_wlteh_webp_3",
+          "local": "assets/media/xiaohongshu/images/31dd459f741b3404.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://sns-webpic-qc.xhscdn.com/202612271335/666b4724c0be69b6caad88b952e9250d/notes_pre_post/1040g3k03294ctf9rl0005nk7ag408raoav28u9g!nd_dft_wlteh_webp_3",
+          "local": "assets/media/xiaohongshu/images/fb2b5170c63bb556.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://sns-webpic-qc.xhscdn.com/202612271335/d563162d7904930d16922f9a0f5ffe10/notes_pre_post/1040g3k03294ctf9rl00g5nk7ag408rao1rdp9io!nd_dft_wlteh_webp_3",
+          "local": "assets/media/xiaohongshu/images/aaa1f935f21c219a.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://sns-webpic-qc.xhscdn.com/202612271335/1050f117add4cc1a92b6a49bc56eef3e/notes_pre_post/1040g3k03294ctf9rl0105nk7ag408raohgjp228!nd_dft_wlteh_webp_3",
+          "local": "assets/media/xiaohongshu/images/56180ad21259f94b.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://sns-webpic-qc.xhscdn.com/202612271335/d73d451272dc552c32fd343c6da00e74/notes_pre_post/1040g3k03294ctf9rl01g5nk7ag408rao3efl4b8!nd_dft_wlteh_webp_3",
+          "local": "assets/media/xiaohongshu/images/4f15c74f70a8fe65.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://sns-webpic-qc.xhscdn.com/202612271335/d819e2a2054f5d47a0ee45c9b2b50e4c/notes_pre_post/1040g3k03294ctf9rl0205nk7ag408raoadu6rro!nd_dft_wlteh_webp_3",
+          "local": "assets/media/xiaohongshu/images/19b690ddcb27f9c2.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://sns-webpic-qc.xhscdn.com/202612271335/90f1e302d5f52048bc5a39c36f76b659/notes_pre_post/1040g3k03294ctf9rl02g5nk7ag408raoa656smg!nd_dft_wlteh_webp_3",
+          "local": "assets/media/xiaohongshu/images/c49685891b5c6053.webp"
+        }
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6b2bbc46000000000401e1dc?xsec_token=ABxcMW4SWrT7Cp9wSFLm5Li4QWbNPjO4esWh5pm7k32R8=&xsec_source=app_share",
+      "metrics": {
+        "likes": 45,
         "comments": 0,
         "reposts": 0,
         "bookmarks": 0
@@ -22925,6 +22885,47 @@ window.__FEED_DATA__ = {
       }
     },
     {
+      "id": "xhs-6b2b7a09000000000d0334d2",
+      "platform": "xiaohongshu",
+      "author": {
+        "id": "xhs-6133269c0000000002022011",
+        "name": "兴奋过头111",
+        "handle": "",
+        "avatar": "assets/media/xiaohongshu/avatars/e37b125ab12ce07b.webp",
+        "avatar_url": "https://sns-avatar-qc.xhscdn.com/avatar/62d3e750268b756e1518739b.jpg?imageView2/2/w/540/format/webp|imageMogr2/strip2",
+        "profile_url": "https://www.xiaohongshu.com/user/profile/6133269c0000000002022011",
+        "verified": false,
+        "avatar_local": "assets/media/xiaohongshu/avatars/e37b125ab12ce07b.webp"
+      },
+      "created_at": "2026-12-23T15:36:42+08:00",
+      "source": "",
+      "location": "山东",
+      "title": "采访100个大学生｜浙大法硕 03",
+      "text": "一天100多元，浙大法硕在律所实习都干什么？\n#实习[话题]# #求职[话题]# #法律[话题]# #大学生[话题]# #律师[话题]#",
+      "tags": [
+        "#实习",
+        "#求职",
+        "#法律",
+        "#大学生",
+        "#律师"
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://sns-webpic-qc.xhscdn.com/202612271153/471b165fcc87f8362aae965067d6aeaa/spectrum/1040g0k032944np7240eg5o9j4qe0k80hq8mb44o!nc_n_webp_mw_1",
+          "alt": "采访100个大学生｜浙大法硕 03",
+          "local": "assets/media/xiaohongshu/images/2441dca225a5fa99.webp"
+        }
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6b2b7a09000000000d0334d2?xsec_token=ABxcMW4SWrT7Cp9wSFLm5Li7O4rupPPUXNiqfv_H5ZZ5s=&xsec_source=app_share",
+      "metrics": {
+        "likes": 13,
+        "comments": 0,
+        "reposts": 0,
+        "bookmarks": 0
+      }
+    },
+    {
       "id": "x-2135638913171722496",
       "platform": "x",
       "author": {
@@ -22959,40 +22960,6 @@ window.__FEED_DATA__ = {
         "bookmarks": 0
       },
       "text_zh": "美国一所大学的一位教授告诉我，他91岁的岳母想用 https://tastelibrary.app 看看他有哪些音乐剧DVD可以给她看。她喜欢书架的外观。\n\n我真的很高兴，自己做的东西能对她有用。"
-    },
-    {
-      "id": "xhs-6b27c4fd000000000201e400",
-      "platform": "xiaohongshu",
-      "author": {
-        "id": "xhs-68772d7a000000000e02a3db",
-        "name": "SemiAnalysis",
-        "handle": "",
-        "avatar": "assets/media/xiaohongshu/avatars/528b948c4f533ab7.webp",
-        "avatar_url": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31k02k28j34005q3n5lt3l8urgkppngg?imageView2/2/w/540/format/webp|imageMogr2/strip2",
-        "profile_url": "https://www.xiaohongshu.com/user/profile/68772d7a000000000e02a3db",
-        "verified": false,
-        "avatar_local": "assets/media/xiaohongshu/avatars/528b948c4f533ab7.webp"
-      },
-      "created_at": "2026-12-23T12:00:00+08:00",
-      "source": "",
-      "location": "",
-      "title": "电工不够，美国怎么建AI机房？",
-      "text": "",
-      "tags": [],
-      "media": [
-        {
-          "type": "image",
-          "url": "https://sns-webpic-qc.xhscdn.com/202612271153/b77f983637213038676646548d1d3686/spectrum/1040g40432924t41i4m005q3n5lt3l8ur0j3t7g0!nc_n_webp_mw_1",
-          "alt": "电工不够，美国怎么建AI机房？"
-        }
-      ],
-      "url": "https://www.xiaohongshu.com/explore/6b27c4fd000000000201e400",
-      "metrics": {
-        "likes": 5,
-        "comments": 0,
-        "reposts": 0,
-        "bookmarks": 0
-      }
     },
     {
       "id": "x-2135577904142832018",
@@ -23271,6 +23238,40 @@ window.__FEED_DATA__ = {
       "text_zh": "“啊，求你了！”“啊，你会帮我的吧！”“啊，你会帮我的，对吧？”在日常生活中的通用性也太强了。"
     },
     {
+      "id": "xhs-6b27c4fd000000000201e400",
+      "platform": "xiaohongshu",
+      "author": {
+        "id": "xhs-68772d7a000000000e02a3db",
+        "name": "SemiAnalysis",
+        "handle": "",
+        "avatar": "assets/media/xiaohongshu/avatars/528b948c4f533ab7.webp",
+        "avatar_url": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31k02k28j34005q3n5lt3l8urgkppngg?imageView2/2/w/540/format/webp|imageMogr2/strip2",
+        "profile_url": "https://www.xiaohongshu.com/user/profile/68772d7a000000000e02a3db",
+        "verified": false,
+        "avatar_local": "assets/media/xiaohongshu/avatars/528b948c4f533ab7.webp"
+      },
+      "created_at": "2026-12-22T21:07:00+08:00",
+      "source": "",
+      "location": "卢森堡",
+      "title": "电工不够，美国怎么建AI机房？",
+      "text": "",
+      "tags": [],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://sns-webpic-qc.xhscdn.com/202612271153/b77f983637213038676646548d1d3686/spectrum/1040g40432924t41i4m005q3n5lt3l8ur0j3t7g0!nc_n_webp_mw_1",
+          "alt": "电工不够，美国怎么建AI机房？"
+        }
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6b27c4fd000000000201e400",
+      "metrics": {
+        "likes": 5,
+        "comments": 0,
+        "reposts": 0,
+        "bookmarks": 0
+      }
+    },
+    {
       "id": "x-2135280894906900502",
       "platform": "x",
       "author": {
@@ -23323,50 +23324,6 @@ window.__FEED_DATA__ = {
         "bookmarks": 0
       },
       "text_zh": "时代，神户是垂水。"
-    },
-    {
-      "id": "xhs-6b290b40000000001401cf1a",
-      "platform": "xiaohongshu",
-      "author": {
-        "id": "xhs-64c61360000000000b0046cc",
-        "name": "PatLeeArt",
-        "handle": "",
-        "avatar": "assets/media/xiaohongshu/avatars/049a97843857f91f.webp",
-        "avatar_url": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo3265ao2ikl4005p662dg2ohmcakfa8ag?imageView2/2/w/540/format/webp|imageMogr2/strip2",
-        "profile_url": "https://www.xiaohongshu.com/user/profile/64c61360000000000b0046cc",
-        "verified": false,
-        "avatar_local": "assets/media/xiaohongshu/avatars/049a97843857f91f.webp"
-      },
-      "created_at": "2026-12-22T12:00:00+08:00",
-      "source": "",
-      "location": "中国香港",
-      "title": "My Illustration of G1 Ratchet",
-      "text": "\"Do you organic creatures mind? I don't go poking around your mouths to see how you talk, do I?\" - Ratchet\n\t\nChief medic, mechanic and field engineer - Ratchet kept the team running when heavy battles left the Autobots battered. He was one of the very first Transformers toys I got as a kid, and this piece is a Procreate recolor of my earlier Ironhide illustration. Those two shared a transformation style that stood out from the rest of the G1 lineup - and they're still well worth collecting if you love the classics.\n\t\n#transformers[话题]# #变形金刚[话题]# #transformer[话题]# #hasbro[话题]# #illustration[话题]# #procreate[话题]# #autobot[话题]# #autobots[话题]# #g1transformers[话题]#",
-      "tags": [
-        "#transformers",
-        "#变形金刚",
-        "#transformer",
-        "#hasbro",
-        "#illustration",
-        "#procreate",
-        "#autobot",
-        "#autobots",
-        "#g1transformers"
-      ],
-      "media": [
-        {
-          "type": "image",
-          "url": "https://sns-webpic-qc.xhscdn.com/202612271335/4aad7fa943dbd7e25ffea156e51a23be/oss-sg/notes_pre_post/1040g3mo3291oqr1i6k005p662dg2ohmc7uuu5so!nd_dft_wlteh_webp_3",
-          "local": "assets/media/xiaohongshu/images/44fd20ec95b1e347.webp"
-        }
-      ],
-      "url": "https://www.xiaohongshu.com/explore/6b290b40000000001401cf1a?xsec_token=ABDE7AvyRxNyVgxDX7B5Bz7J6L4UcJAzMLUUU8iabtFn0=&xsec_source=app_share",
-      "metrics": {
-        "likes": 45,
-        "comments": 0,
-        "reposts": 0,
-        "bookmarks": 0
-      }
     },
     {
       "id": "ig-DhRtAoZmJ-S",
@@ -23628,7 +23585,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-21T21:31:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 广东",
       "title": "",
       "text": "喜欢和朋友们吃吃喝喝、闲聊几句，这或许算是个小毛病。厉害的人大概不这样，但我本就是普通人。我愿意每年认识些新朋友，有空就一起喝喝酒。在有限的日子里，能这样相处，我觉得很踏实开心。网页链接 ​​​",
       "tags": [],
@@ -23652,6 +23609,50 @@ window.__FEED_DATA__ = {
         "summary": "",
         "url": "https://t.zsxq.com/UAaxW",
         "domain": "t.zsxq.com"
+      }
+    },
+    {
+      "id": "xhs-6b290b40000000001401cf1a",
+      "platform": "xiaohongshu",
+      "author": {
+        "id": "xhs-64c61360000000000b0046cc",
+        "name": "PatLeeArt",
+        "handle": "",
+        "avatar": "assets/media/xiaohongshu/avatars/049a97843857f91f.webp",
+        "avatar_url": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo3265ao2ikl4005p662dg2ohmcakfa8ag?imageView2/2/w/540/format/webp|imageMogr2/strip2",
+        "profile_url": "https://www.xiaohongshu.com/user/profile/64c61360000000000b0046cc",
+        "verified": false,
+        "avatar_local": "assets/media/xiaohongshu/avatars/049a97843857f91f.webp"
+      },
+      "created_at": "2026-12-21T19:19:28+08:00",
+      "source": "",
+      "location": "中国香港",
+      "title": "My Illustration of G1 Ratchet",
+      "text": "\"Do you organic creatures mind? I don't go poking around your mouths to see how you talk, do I?\" - Ratchet\n\t\nChief medic, mechanic and field engineer - Ratchet kept the team running when heavy battles left the Autobots battered. He was one of the very first Transformers toys I got as a kid, and this piece is a Procreate recolor of my earlier Ironhide illustration. Those two shared a transformation style that stood out from the rest of the G1 lineup - and they're still well worth collecting if you love the classics.\n\t\n#transformers[话题]# #变形金刚[话题]# #transformer[话题]# #hasbro[话题]# #illustration[话题]# #procreate[话题]# #autobot[话题]# #autobots[话题]# #g1transformers[话题]#",
+      "tags": [
+        "#transformers",
+        "#变形金刚",
+        "#transformer",
+        "#hasbro",
+        "#illustration",
+        "#procreate",
+        "#autobot",
+        "#autobots",
+        "#g1transformers"
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://sns-webpic-qc.xhscdn.com/202612271335/4aad7fa943dbd7e25ffea156e51a23be/oss-sg/notes_pre_post/1040g3mo3291oqr1i6k005p662dg2ohmc7uuu5so!nd_dft_wlteh_webp_3",
+          "local": "assets/media/xiaohongshu/images/44fd20ec95b1e347.webp"
+        }
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6b290b40000000001401cf1a?xsec_token=ABDE7AvyRxNyVgxDX7B5Bz7J6L4UcJAzMLUUU8iabtFn0=&xsec_source=app_share",
+      "metrics": {
+        "likes": 45,
+        "comments": 0,
+        "reposts": 0,
+        "bookmarks": 0
       }
     },
     {
@@ -23696,47 +23697,6 @@ window.__FEED_DATA__ = {
       "url": "https://x.com/felixding/status/2134872029967077667",
       "metrics": {
         "likes": 0,
-        "comments": 0,
-        "reposts": 0,
-        "bookmarks": 0
-      }
-    },
-    {
-      "id": "xhs-6b27a933000000000b039e4c",
-      "platform": "xiaohongshu",
-      "author": {
-        "id": "xhs-5e8754080000000001006d58",
-        "name": "松松發文物君",
-        "handle": "",
-        "avatar": "assets/media/xiaohongshu/avatars/4826f044aa38372a.webp",
-        "avatar_url": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31a7ob0rt7e0g5nk7ag408raokbenggg?imageView2/2/w/540/format/webp|imageMogr2/strip2",
-        "profile_url": "https://www.xiaohongshu.com/user/profile/5e8754080000000001006d58",
-        "verified": false,
-        "avatar_local": "assets/media/xiaohongshu/avatars/4826f044aa38372a.webp"
-      },
-      "created_at": "2026-12-21T12:00:00+08:00",
-      "source": "",
-      "location": "北京",
-      "title": "古人如何用两根线，描绘整个世界？",
-      "text": "古人如何用两根线，描绘整个世界？\n\t\n同样的山，同样的水，\n仅仅是位置的变化，便有了截然不同的含义。\n仰则观象于天，俯则观法于地。\n古人用两种最简单的线条，观察天地，理解变化，也思考人在其中的处境。\n\t\n#原来中国画这么有趣[话题]# #古代传统文化[话题]# #周易[话题]# #博物馆[话题]# #书画[话题]#",
-      "tags": [
-        "#原来中国画这么有趣",
-        "#古代传统文化",
-        "#周易",
-        "#博物馆",
-        "#书画"
-      ],
-      "media": [
-        {
-          "type": "image",
-          "url": "https://sns-webpic-qc.xhscdn.com/202612271310/565e9da98f6155b613973b85a93558a1/1040g2sg3290d6ajvj0005nk7ag408rao47q3490!nd_dft_wlteh_webp_3",
-          "alt": "古人如何用两根线，描绘整个世界？",
-          "local": "assets/media/xiaohongshu/images/04cacac19ffef430.webp"
-        }
-      ],
-      "url": "https://www.xiaohongshu.com/explore/6b27a933000000000b039e4c?xsec_token=ABTc6m8j7Gf-0lRP_VjsJ5xpx8uwafOE6MDqsF9tg16WY=&xsec_source=app_share",
-      "metrics": {
-        "likes": 21,
         "comments": 0,
         "reposts": 0,
         "bookmarks": 0
@@ -23813,6 +23773,47 @@ window.__FEED_DATA__ = {
       "url": "https://x.com/wenqiangjp/status/2134616135563894869",
       "metrics": {
         "likes": 0,
+        "comments": 0,
+        "reposts": 0,
+        "bookmarks": 0
+      }
+    },
+    {
+      "id": "xhs-6b27a933000000000b039e4c",
+      "platform": "xiaohongshu",
+      "author": {
+        "id": "xhs-5e8754080000000001006d58",
+        "name": "松松發文物君",
+        "handle": "",
+        "avatar": "assets/media/xiaohongshu/avatars/4826f044aa38372a.webp",
+        "avatar_url": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31a7ob0rt7e0g5nk7ag408raokbenggg?imageView2/2/w/540/format/webp|imageMogr2/strip2",
+        "profile_url": "https://www.xiaohongshu.com/user/profile/5e8754080000000001006d58",
+        "verified": false,
+        "avatar_local": "assets/media/xiaohongshu/avatars/4826f044aa38372a.webp"
+      },
+      "created_at": "2026-12-20T19:19:02+08:00",
+      "source": "",
+      "location": "北京",
+      "title": "古人如何用两根线，描绘整个世界？",
+      "text": "古人如何用两根线，描绘整个世界？\n\t\n同样的山，同样的水，\n仅仅是位置的变化，便有了截然不同的含义。\n仰则观象于天，俯则观法于地。\n古人用两种最简单的线条，观察天地，理解变化，也思考人在其中的处境。\n\t\n#原来中国画这么有趣[话题]# #古代传统文化[话题]# #周易[话题]# #博物馆[话题]# #书画[话题]#",
+      "tags": [
+        "#原来中国画这么有趣",
+        "#古代传统文化",
+        "#周易",
+        "#博物馆",
+        "#书画"
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://sns-webpic-qc.xhscdn.com/202612271310/565e9da98f6155b613973b85a93558a1/1040g2sg3290d6ajvj0005nk7ag408rao47q3490!nd_dft_wlteh_webp_3",
+          "alt": "古人如何用两根线，描绘整个世界？",
+          "local": "assets/media/xiaohongshu/images/04cacac19ffef430.webp"
+        }
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6b27a933000000000b039e4c?xsec_token=ABTc6m8j7Gf-0lRP_VjsJ5xpx8uwafOE6MDqsF9tg16WY=&xsec_source=app_share",
+      "metrics": {
+        "likes": 21,
         "comments": 0,
         "reposts": 0,
         "bookmarks": 0
@@ -24552,6 +24553,44 @@ window.__FEED_DATA__ = {
       }
     },
     {
+      "id": "xhs-6b24f6170000000012039b29",
+      "platform": "xiaohongshu",
+      "author": {
+        "id": "xhs-613195b800000000020270f0",
+        "name": "洪灝",
+        "handle": "613195b800000000020270f0",
+        "avatar": "assets/media/xiaohongshu/avatars/95028c5f5dd78b73.webp",
+        "avatar_url": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31r0c10770m005o9hims0ks7goht9oo8?imageView2/2/w/540/format/webp|imageMogr2/strip2",
+        "profile_url": "https://www.xiaohongshu.com/user/profile/613195b800000000020270f0",
+        "verified": false,
+        "avatar_local": "assets/media/xiaohongshu/avatars/95028c5f5dd78b73.webp"
+      },
+      "created_at": "2026-12-18T17:00:07+08:00",
+      "location": "上海",
+      "title": "换个眼镜 check in 一下下",
+      "text": "换个眼镜 check in 一下下",
+      "tags": [],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://sns-webpic-qc.xhscdn.com/202612271334/f2335d5ec944588402a311fee5d31a62/notes_pre_post/1040g3k0328tov8q6ji0g5o9hims0ks7g2ic7sl0!nd_dft_wlteh_webp_3",
+          "local": "assets/media/xiaohongshu/images/467b4073fce1454d.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://sns-webpic-qc.xhscdn.com/202612271334/9143e0988b92e4abdcfff0b7ba07007c/note_pre_post_uhdr/1040g3r0328tp4qih2u0g5o9hims0ks7gv7352i0!nd_dft_wlteh_webp_3",
+          "local": "assets/media/xiaohongshu/images/552944af4002a36e.webp"
+        }
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6b24f6170000000012039b29?xsec_token=ABw7SJ2R-X9-cZWIl_hnmgeEtNEqmgnnVqEDuKjGxC3q4=&xsec_source=app_share",
+      "metrics": {
+        "likes": 211,
+        "comments": 117,
+        "reposts": 0,
+        "bookmarks": 8
+      }
+    },
+    {
       "id": "ig-DhFXjnxzvA8",
       "platform": "instagram",
       "author": {
@@ -24584,44 +24623,6 @@ window.__FEED_DATA__ = {
         "comments": 0,
         "reposts": 0,
         "bookmarks": 0
-      }
-    },
-    {
-      "id": "xhs-6b24f6170000000012039b29",
-      "platform": "xiaohongshu",
-      "author": {
-        "id": "xhs-613195b800000000020270f0",
-        "name": "洪灝",
-        "handle": "613195b800000000020270f0",
-        "avatar": "assets/media/xiaohongshu/avatars/95028c5f5dd78b73.webp",
-        "avatar_url": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31r0c10770m005o9hims0ks7goht9oo8?imageView2/2/w/540/format/webp|imageMogr2/strip2",
-        "profile_url": "https://www.xiaohongshu.com/user/profile/613195b800000000020270f0",
-        "verified": false,
-        "avatar_local": "assets/media/xiaohongshu/avatars/95028c5f5dd78b73.webp"
-      },
-      "created_at": "2026-12-18T12:00:00+08:00",
-      "location": "上海",
-      "title": "换个眼镜 check in 一下下",
-      "text": "换个眼镜 check in 一下下",
-      "tags": [],
-      "media": [
-        {
-          "type": "image",
-          "url": "https://sns-webpic-qc.xhscdn.com/202612271334/f2335d5ec944588402a311fee5d31a62/notes_pre_post/1040g3k0328tov8q6ji0g5o9hims0ks7g2ic7sl0!nd_dft_wlteh_webp_3",
-          "local": "assets/media/xiaohongshu/images/467b4073fce1454d.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://sns-webpic-qc.xhscdn.com/202612271334/9143e0988b92e4abdcfff0b7ba07007c/note_pre_post_uhdr/1040g3r0328tp4qih2u0g5o9hims0ks7gv7352i0!nd_dft_wlteh_webp_3",
-          "local": "assets/media/xiaohongshu/images/552944af4002a36e.webp"
-        }
-      ],
-      "url": "https://www.xiaohongshu.com/explore/6b24f6170000000012039b29?xsec_token=ABw7SJ2R-X9-cZWIl_hnmgeEtNEqmgnnVqEDuKjGxC3q4=&xsec_source=app_share",
-      "metrics": {
-        "likes": 211,
-        "comments": 117,
-        "reposts": 0,
-        "bookmarks": 8
       }
     },
     {
@@ -25275,7 +25276,7 @@ window.__FEED_DATA__ = {
         "verified": false,
         "avatar_local": "assets/media/xiaohongshu/avatars/049a97843857f91f.webp"
       },
-      "created_at": "2026-12-15T12:00:00+08:00",
+      "created_at": "2026-12-15T20:03:11+08:00",
       "source": "",
       "location": "中国香港",
       "title": "Marvel Spiderman Comic • Brand New Day",
@@ -25629,7 +25630,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "2026-12-10T16:05:00+08:00",
       "source": "",
-      "location": "",
+      "location": "发布于 上海",
       "title": "",
       "text": "哈哈哈, 研究经济增长, 容易走火入魔, 果然成真…  Daron Acemoglu也跨界开始分析民主制度了… ​​​",
       "tags": [],
@@ -25852,65 +25853,6 @@ window.__FEED_DATA__ = {
       }
     },
     {
-      "id": "ig-DguNVEwEuCS",
-      "platform": "instagram",
-      "author": {
-        "id": "ig-sandra0314",
-        "name": "sichun. M",
-        "handle": "@sandra0314",
-        "avatar": "assets/media/instagram/avatars/d074b54534ae5d2f.jpg",
-        "avatar_url": "https://scontent-hkg4-1.cdninstagram.com/v/t51.82787-19/534615878_18533266495042284_1134784093874061698_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=GEaX3R-s8vZd6NdBAIKBIPwekL8PbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=H1rsSYGktFgQ7kNvwG7eAdb&_nc_oc=AdrUKtgJbKi-PUpcqqJou8qPURWMgh7UbNvrhf_lhPciZ8VsD2boXd-EA-HvPHiU5ik&_nc_zt=24&_nc_ht=scontent-hkg4-1.cdninstagram.com&_nc_gid=r8c46E6GdyzVQ1D68u1BWA&_nc_ss=797a8&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQYfOsPpLWVAZh1QmSVYFbZVbHwNtCgrGyyCu783QUCNCA&oe=6B390363",
-        "profile_url": "https://www.instagram.com/sandra0314/",
-        "verified": true,
-        "avatar_local": "assets/media/instagram/avatars/d074b54534ae5d2f.jpg"
-      },
-      "created_at": "2026-12-09T09:00:53.000Z",
-      "source": "",
-      "location": "",
-      "title": "",
-      "text": "轮播",
-      "tags": [],
-      "media": [
-        {
-          "type": "image",
-          "url": "https://scontent-hkg1-1.cdninstagram.com/v/t51.71878-15/954633228_1144594118206705_1546799517882955201_n.png?stp=dst-jpg_e35_p1080x1080_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA0ODIzMTM4MDQzMDQ3MTA1OA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMzA3MS5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUW9sN2RESm0ifQ%3D%3D&_nc_ohc=7P9jvOVx93MQ7kNvwE_ksxH&_nc_oc=AdpCIqY7ZJ0o4GfyI5IvvG6fu-pt3y2gtKvxqu7hbces9RYO1RK4cXNzlYh_BA8iq-0&_nc_zt=23&_nc_ht=scontent-hkg1-1.cdninstagram.com&_nc_gid=r8c46E6GdyzVQ1D68u1BWA&_nc_ss=797a8&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQbbPOBTswY-xMJwx8br2s3Mf3JFn-nsTmxARdnSefroew&oe=6B38F87F",
-          "alt": "",
-          "local": "assets/media/instagram/images/21381bf93e3b67d9.jpg"
-        },
-        {
-          "type": "image",
-          "url": "https://scontent-hkg4-1.cdninstagram.com/v/t51.71878-15/948519890_1974223533556158_3387875624932053623_n.png?stp=dst-jpg_e35_p1080x1080_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA0ODIzMTMwMTUxODc2NDM0NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMzAwMC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUW9sN2RESm0ifQ%3D%3D&_nc_ohc=7qZA3cUp8TYQ7kNvwEy4Gv9&_nc_oc=Ado1X9A6cI2zR1QeyTJBGrUhg2wSpEGxEgvQdunhglZDnNe-k69P465YITE9tJuGwJE&_nc_zt=23&_nc_ht=scontent-hkg4-1.cdninstagram.com&_nc_gid=r8c46E6GdyzVQ1D68u1BWA&_nc_ss=797a8&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQYmBVjkYGgnGKpa1psuxBFgslOblrwWJrBG8htxbLHgiw&oe=6B3900BE",
-          "alt": "",
-          "local": "assets/media/instagram/images/5f5655a6783de425.jpg"
-        },
-        {
-          "type": "image",
-          "url": "https://scontent-hkg4-1.cdninstagram.com/v/t51.71878-15/946619401_1163827716004494_8477944022117171875_n.png?stp=dst-jpg_e35_p1080x1080_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA0ODIzMTMwNDY4OTY0NTMyMw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMzAwMC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUW9sN2RESm0ifQ%3D%3D&_nc_ohc=E2MtgWA7CM4Q7kNvwGgeMPR&_nc_oc=AdoetaHA8b8Q1BQ3weyvzScWRCwW1Hz3Zqkw-2u_x5sRmf3hfn5UgZ_SaUQRZmhoL0M&_nc_zt=23&_nc_ht=scontent-hkg4-1.cdninstagram.com&_nc_gid=r8c46E6GdyzVQ1D68u1BWA&_nc_ss=797a8&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQam8mfm04wsYe18poTslccqohMmBb_Ki2EFNQzDT5OW-g&oe=6B38F5DE",
-          "alt": "",
-          "local": "assets/media/instagram/images/adc72cdd1f3ed871.jpg"
-        },
-        {
-          "type": "image",
-          "url": "https://scontent-hkg1-1.cdninstagram.com/v/t51.71878-15/952361509_29285418531068961_8292191350455013658_n.png?stp=dst-jpg_e35_p1080x1080_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA0ODIzMTMwOTUzODQ1MTAwNw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMzAwMC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUW9sN2RESm0ifQ%3D%3D&_nc_ohc=vkZe6KJtbjcQ7kNvwHUGNlF&_nc_oc=Adq474eXnL2gLIBHtFjdiJ59gtYMKB4SCgHWqg2MCv_baWzuIK1M5Y9AHxHB1w0z-dI&_nc_zt=23&_nc_ht=scontent-hkg1-1.cdninstagram.com&_nc_gid=r8c46E6GdyzVQ1D68u1BWA&_nc_ss=797a8&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQbvV1iEk6bwE9YukmgShvqmHavtxb4CMuAMUEoEcm2Wvw&oe=6B391023",
-          "alt": "",
-          "local": "assets/media/instagram/images/163888ad6edb7889.jpg"
-        },
-        {
-          "type": "image",
-          "url": "https://scontent-hkg1-1.cdninstagram.com/v/t51.71878-15/952323678_1755747352786101_2253744841704699867_n.png?stp=dst-jpg_e35_p1080x1080_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA0ODIzMTMxNTM0MzIzNjIzNw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMzAwMC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUW9sN2RESm0ifQ%3D%3D&_nc_ohc=8hi8FNz5HdQQ7kNvwGFByGR&_nc_oc=AdoMAp9ctgwUycYsUYhPBwRIIfamsUfScej9uEwML7KeCw0-XYwJra-ZUXfHe6vZRRo&_nc_zt=23&_nc_ht=scontent-hkg1-1.cdninstagram.com&_nc_gid=r8c46E6GdyzVQ1D68u1BWA&_nc_ss=797a8&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQZjpfp5WXbjt7qDmYQ81nNH-FTaNxD9g5Z5UVpSWRJB4w&oe=6B391F49",
-          "alt": "",
-          "local": "assets/media/instagram/images/177200156f7c7073.jpg"
-        }
-      ],
-      "url": "https://www.instagram.com/sandra0314/p/DguNVEwEuCS/",
-      "metrics": {
-        "likes": 0,
-        "comments": 0,
-        "reposts": 0,
-        "bookmarks": 0
-      }
-    },
-    {
       "id": "xhs-6b1951c8000000001401c39f",
       "platform": "xiaohongshu",
       "author": {
@@ -25923,7 +25865,7 @@ window.__FEED_DATA__ = {
         "verified": false,
         "avatar_local": "assets/media/xiaohongshu/avatars/049a97843857f91f.webp"
       },
-      "created_at": "2026-12-09T12:00:00+08:00",
+      "created_at": "2026-12-09T21:04:08+08:00",
       "source": "",
       "location": "中国香港",
       "title": "“PLAY” Exhibition Opening I Hong Kong",
@@ -25994,6 +25936,65 @@ window.__FEED_DATA__ = {
       "url": "https://www.xiaohongshu.com/explore/6b1951c8000000001401c39f?xsec_token=ABJDD8v9wDmTaM4qHgtT1C7XFfJkWS0qHa5x6z59PKMD0=&xsec_source=app_share",
       "metrics": {
         "likes": 34,
+        "comments": 0,
+        "reposts": 0,
+        "bookmarks": 0
+      }
+    },
+    {
+      "id": "ig-DguNVEwEuCS",
+      "platform": "instagram",
+      "author": {
+        "id": "ig-sandra0314",
+        "name": "sichun. M",
+        "handle": "@sandra0314",
+        "avatar": "assets/media/instagram/avatars/d074b54534ae5d2f.jpg",
+        "avatar_url": "https://scontent-hkg4-1.cdninstagram.com/v/t51.82787-19/534615878_18533266495042284_1134784093874061698_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=GEaX3R-s8vZd6NdBAIKBIPwekL8PbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=H1rsSYGktFgQ7kNvwG7eAdb&_nc_oc=AdrUKtgJbKi-PUpcqqJou8qPURWMgh7UbNvrhf_lhPciZ8VsD2boXd-EA-HvPHiU5ik&_nc_zt=24&_nc_ht=scontent-hkg4-1.cdninstagram.com&_nc_gid=r8c46E6GdyzVQ1D68u1BWA&_nc_ss=797a8&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQYfOsPpLWVAZh1QmSVYFbZVbHwNtCgrGyyCu783QUCNCA&oe=6B390363",
+        "profile_url": "https://www.instagram.com/sandra0314/",
+        "verified": true,
+        "avatar_local": "assets/media/instagram/avatars/d074b54534ae5d2f.jpg"
+      },
+      "created_at": "2026-12-09T09:00:53.000Z",
+      "source": "",
+      "location": "",
+      "title": "",
+      "text": "轮播",
+      "tags": [],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://scontent-hkg1-1.cdninstagram.com/v/t51.71878-15/954633228_1144594118206705_1546799517882955201_n.png?stp=dst-jpg_e35_p1080x1080_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA0ODIzMTM4MDQzMDQ3MTA1OA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMzA3MS5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUW9sN2RESm0ifQ%3D%3D&_nc_ohc=7P9jvOVx93MQ7kNvwE_ksxH&_nc_oc=AdpCIqY7ZJ0o4GfyI5IvvG6fu-pt3y2gtKvxqu7hbces9RYO1RK4cXNzlYh_BA8iq-0&_nc_zt=23&_nc_ht=scontent-hkg1-1.cdninstagram.com&_nc_gid=r8c46E6GdyzVQ1D68u1BWA&_nc_ss=797a8&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQbbPOBTswY-xMJwx8br2s3Mf3JFn-nsTmxARdnSefroew&oe=6B38F87F",
+          "alt": "",
+          "local": "assets/media/instagram/images/21381bf93e3b67d9.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://scontent-hkg4-1.cdninstagram.com/v/t51.71878-15/948519890_1974223533556158_3387875624932053623_n.png?stp=dst-jpg_e35_p1080x1080_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA0ODIzMTMwMTUxODc2NDM0NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMzAwMC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUW9sN2RESm0ifQ%3D%3D&_nc_ohc=7qZA3cUp8TYQ7kNvwEy4Gv9&_nc_oc=Ado1X9A6cI2zR1QeyTJBGrUhg2wSpEGxEgvQdunhglZDnNe-k69P465YITE9tJuGwJE&_nc_zt=23&_nc_ht=scontent-hkg4-1.cdninstagram.com&_nc_gid=r8c46E6GdyzVQ1D68u1BWA&_nc_ss=797a8&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQYmBVjkYGgnGKpa1psuxBFgslOblrwWJrBG8htxbLHgiw&oe=6B3900BE",
+          "alt": "",
+          "local": "assets/media/instagram/images/5f5655a6783de425.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://scontent-hkg4-1.cdninstagram.com/v/t51.71878-15/946619401_1163827716004494_8477944022117171875_n.png?stp=dst-jpg_e35_p1080x1080_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA0ODIzMTMwNDY4OTY0NTMyMw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMzAwMC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUW9sN2RESm0ifQ%3D%3D&_nc_ohc=E2MtgWA7CM4Q7kNvwGgeMPR&_nc_oc=AdoetaHA8b8Q1BQ3weyvzScWRCwW1Hz3Zqkw-2u_x5sRmf3hfn5UgZ_SaUQRZmhoL0M&_nc_zt=23&_nc_ht=scontent-hkg4-1.cdninstagram.com&_nc_gid=r8c46E6GdyzVQ1D68u1BWA&_nc_ss=797a8&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQam8mfm04wsYe18poTslccqohMmBb_Ki2EFNQzDT5OW-g&oe=6B38F5DE",
+          "alt": "",
+          "local": "assets/media/instagram/images/adc72cdd1f3ed871.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://scontent-hkg1-1.cdninstagram.com/v/t51.71878-15/952361509_29285418531068961_8292191350455013658_n.png?stp=dst-jpg_e35_p1080x1080_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA0ODIzMTMwOTUzODQ1MTAwNw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMzAwMC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUW9sN2RESm0ifQ%3D%3D&_nc_ohc=vkZe6KJtbjcQ7kNvwHUGNlF&_nc_oc=Adq474eXnL2gLIBHtFjdiJ59gtYMKB4SCgHWqg2MCv_baWzuIK1M5Y9AHxHB1w0z-dI&_nc_zt=23&_nc_ht=scontent-hkg1-1.cdninstagram.com&_nc_gid=r8c46E6GdyzVQ1D68u1BWA&_nc_ss=797a8&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQbvV1iEk6bwE9YukmgShvqmHavtxb4CMuAMUEoEcm2Wvw&oe=6B391023",
+          "alt": "",
+          "local": "assets/media/instagram/images/163888ad6edb7889.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://scontent-hkg1-1.cdninstagram.com/v/t51.71878-15/952323678_1755747352786101_2253744841704699867_n.png?stp=dst-jpg_e35_p1080x1080_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA0ODIzMTMxNTM0MzIzNjIzNw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMzAwMC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUW9sN2RESm0ifQ%3D%3D&_nc_ohc=8hi8FNz5HdQQ7kNvwGFByGR&_nc_oc=AdoMAp9ctgwUycYsUYhPBwRIIfamsUfScej9uEwML7KeCw0-XYwJra-ZUXfHe6vZRRo&_nc_zt=23&_nc_ht=scontent-hkg1-1.cdninstagram.com&_nc_gid=r8c46E6GdyzVQ1D68u1BWA&_nc_ss=797a8&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQZjpfp5WXbjt7qDmYQ81nNH-FTaNxD9g5Z5UVpSWRJB4w&oe=6B391F49",
+          "alt": "",
+          "local": "assets/media/instagram/images/177200156f7c7073.jpg"
+        }
+      ],
+      "url": "https://www.instagram.com/sandra0314/p/DguNVEwEuCS/",
+      "metrics": {
+        "likes": 0,
         "comments": 0,
         "reposts": 0,
         "bookmarks": 0
@@ -26325,39 +26326,6 @@ window.__FEED_DATA__ = {
       }
     },
     {
-      "id": "xhs-6b11feef0000000015025769",
-      "platform": "xiaohongshu",
-      "author": {
-        "id": "xhs-613195b800000000020270f0",
-        "name": "洪灝",
-        "handle": "613195b800000000020270f0",
-        "avatar": "assets/media/xiaohongshu/avatars/95028c5f5dd78b73.webp",
-        "avatar_url": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31r0c10770m005o9hims0ks7goht9oo8?imageView2/2/w/540/format/webp|imageMogr2/strip2",
-        "profile_url": "https://www.xiaohongshu.com/user/profile/613195b800000000020270f0",
-        "verified": false,
-        "avatar_local": "assets/media/xiaohongshu/avatars/95028c5f5dd78b73.webp"
-      },
-      "created_at": "2026-12-04T12:00:00+08:00",
-      "location": "中国香港",
-      "title": "今天这样 check in..",
-      "text": "今天这样 check in..",
-      "tags": [],
-      "media": [
-        {
-          "type": "image",
-          "url": "https://sns-webpic-qc.xhscdn.com/202612271334/1447409c4e870618aef20fb07b889a49/notes_uhdr/1040g3qg328b8ji0jme005o9hims0ks7ge2m274g!nd_dft_wgth_webp_3",
-          "local": "assets/media/xiaohongshu/images/03bc20be6ad8eef9.webp"
-        }
-      ],
-      "url": "https://www.xiaohongshu.com/explore/6b11feef0000000015025769?xsec_token=ABXWAxFVTHkiMY-L6IuWkHz0M8dH9xoTZfxP_FQ2i1aJA=&xsec_source=app_share",
-      "metrics": {
-        "likes": 192,
-        "comments": 74,
-        "reposts": 0,
-        "bookmarks": 15
-      }
-    },
-    {
       "id": "x-2128658424900768217",
       "platform": "x",
       "author": {
@@ -26385,6 +26353,39 @@ window.__FEED_DATA__ = {
         "bookmarks": 0
       },
       "text_zh": "我：我想要 A。\nCodex：没问题！这是 A1。\n\n我：不是。我想要 A。\nCodex：抱歉！这是 A + B。\n\n我：我操！给我 A 就行了。\nCodex：你说得完全对！这是 A1 + B。\n\n我：（关掉 Codex，打开 Vim）"
+    },
+    {
+      "id": "xhs-6b11feef0000000015025769",
+      "platform": "xiaohongshu",
+      "author": {
+        "id": "xhs-613195b800000000020270f0",
+        "name": "洪灝",
+        "handle": "613195b800000000020270f0",
+        "avatar": "assets/media/xiaohongshu/avatars/95028c5f5dd78b73.webp",
+        "avatar_url": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31r0c10770m005o9hims0ks7goht9oo8?imageView2/2/w/540/format/webp|imageMogr2/strip2",
+        "profile_url": "https://www.xiaohongshu.com/user/profile/613195b800000000020270f0",
+        "verified": false,
+        "avatar_local": "assets/media/xiaohongshu/avatars/95028c5f5dd78b73.webp"
+      },
+      "created_at": "2026-12-04T07:44:47+08:00",
+      "location": "中国香港",
+      "title": "今天这样 check in..",
+      "text": "今天这样 check in..",
+      "tags": [],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://sns-webpic-qc.xhscdn.com/202612271334/1447409c4e870618aef20fb07b889a49/notes_uhdr/1040g3qg328b8ji0jme005o9hims0ks7ge2m274g!nd_dft_wgth_webp_3",
+          "local": "assets/media/xiaohongshu/images/03bc20be6ad8eef9.webp"
+        }
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6b11feef0000000015025769?xsec_token=ABXWAxFVTHkiMY-L6IuWkHz0M8dH9xoTZfxP_FQ2i1aJA=&xsec_source=app_share",
+      "metrics": {
+        "likes": 192,
+        "comments": 74,
+        "reposts": 0,
+        "bookmarks": 15
+      }
     },
     {
       "id": "x-2128501194964578320",
@@ -26744,7 +26745,7 @@ window.__FEED_DATA__ = {
       },
       "created_at": "",
       "source": "",
-      "location": "",
+      "location": "发布于 广东",
       "title": "",
       "text": "红酒我强项。这款宁夏酒真心👍。价格你们帮我查查？ ​​​",
       "tags": [],
