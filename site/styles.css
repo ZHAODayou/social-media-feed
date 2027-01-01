@@ -1041,6 +1041,60 @@ a {
   font-size: 14px;
 }
 
+.x-identity, .x-meta {
+  display: contents;
+}
+
+@media (min-width: 601px) {
+  .feed-masonry .x-layout {
+    column-gap: 9px;
+  }
+  .feed-masonry .x-layout > .avatar {
+    width: 38px;
+    height: 38px;
+  }
+  .feed-masonry .x-header {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 1px 6px;
+    line-height: 1.3;
+  }
+  .feed-masonry .x-author-line {
+    display: contents;
+  }
+  .feed-masonry .x-identity,
+  .feed-masonry .x-meta {
+    display: flex;
+    align-items: center;
+    min-width: 0;
+    gap: 4px;
+    white-space: nowrap;
+  }
+  .feed-masonry .x-meta {
+    grid-area: 2 / 1 / 3 / -1;
+    font-size: 13px;
+  }
+  .feed-masonry .x-name,
+  .feed-masonry .x-meta .x-handle {
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
+
+@media (min-width: 601px) and (max-width: 720px),
+       (min-width: 901px) and (max-width: 1080px) {
+  .feed-masonry .card-x {
+    padding-inline: 10px;
+  }
+  .feed-masonry .x-meta {
+    font-size: 12px;
+  }
+  .feed-masonry .x-layout > .avatar {
+    width: 34px;
+    height: 34px;
+  }
+}
+
 .x-name {
   font-weight: 700;
 }

@@ -82,6 +82,10 @@ def download_image(url: str, platform: str, subdir: str) -> str | None:
     try:
         with urlopen(req, timeout=20) as resp:
             data = resp.read()
+            if platform == "weibo" and subdir == "images" and not data.startswith(
+                (b"\xff\xd8", b"GIF8", b"\x89PNG", b"RIFF")
+            ):
+                return None
             if not data:
                 return None
             ext = guess_extension(url, resp.headers.get("Content-Type"))
@@ -224,6 +228,22 @@ def enrich_x_posts(posts: list[dict[str, Any]]) -> int:
     return enriched
 
 
+def upgrade_weibo_image(item: dict[str, Any]) -> bool:
+    """Use the higher-resolution feed image, falling back to the source on failure."""
+    url = item.get("url") or ""
+    preferred = re.sub(
+        r"^(https?://wx\d+\.sinaimg\.cn/)(?:orj360|orj480|thumb150|bmiddle)/",
+        r"\g<1>mw690/", url, flags=re.I,
+    )
+    if preferred == url:
+        return False
+    local = download_image(preferred, "weibo", "images")
+    if not local:
+        return False
+    item.update(url=preferred, local=local)
+    return True
+
+
 def mirror_posts() -> None:
     if not POSTS_PATH.exists():
         print("No data/posts.json found.")
@@ -268,6 +288,9 @@ def mirror_posts() -> None:
             remote_url = item.get("url") or ""
             if not remote_url.startswith(("http://", "https://")):
                 continue
+            if platform == "weibo" and upgrade_weibo_image(item):
+                downloaded += 1
+                continue
             local_existing = item.get("local") or ""
             if local_existing and (ROOT / "site" / local_existing).exists():
                 skipped += 1
@@ -291,6 +314,9 @@ def mirror_posts() -> None:
                     continue
                 remote_url = q_item.get("url") or ""
                 if not remote_url.startswith(("http://", "https://")):
+                    continue
+                if platform == "weibo" and upgrade_weibo_image(q_item):
+                    downloaded += 1
                     continue
                 local_existing = q_item.get("local") or ""
                 if local_existing and (ROOT / "site" / local_existing).exists():
