@@ -755,16 +755,6 @@ a {
   max-height: 360px;
 }
 
-.weibo-footer {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  border-top: 1px solid var(--border);
-  padding-top: 8px;
-  text-align: center;
-  font-size: 13px;
-  color: var(--text-muted);
-}
-
 /* ==================== XIAOHONGSHU ==================== */
 .card-xiaohongshu {
   border-radius: 16px;
@@ -858,12 +848,6 @@ a {
   width: 22px;
   height: 22px;
   font-size: 11px;
-}
-
-.xhs-likes {
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
 }
 
 /* ==================== INSTAGRAM ==================== */
@@ -965,27 +949,9 @@ a {
   background: #fff;
 }
 
-.ig-actions {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 10px 14px 4px;
-  color: var(--text);
-}
-
-.ig-actions-left {
-  display: flex;
-  gap: 14px;
-}
-
 .ig-body {
-  padding: 0 14px 14px;
+  padding: 10px 14px 14px;
   font-size: 14px;
-}
-
-.ig-likes {
-  font-weight: 700;
-  margin: 0 0 4px;
 }
 
 .ig-caption {
@@ -1221,20 +1187,6 @@ a {
   align-items: center;
   justify-content: center;
   pointer-events: none;
-}
-
-.x-footer {
-  display: flex;
-  justify-content: space-between;
-  max-width: 420px;
-  color: var(--text-muted);
-  font-size: 12px;
-}
-
-.x-footer span {
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
 }
 
 /* Modals */

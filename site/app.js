@@ -152,14 +152,6 @@
       return out;
     };
 
-  const formatCount = (n) => {
-    const num = Number(n || 0);
-    if (!num) return "0";
-    if (num >= 10000) return (num / 10000).toFixed(1).replace(/\.0$/, "") + "万";
-    if (num >= 1000) return (num / 1000).toFixed(1).replace(/\.0$/, "") + "k";
-    return String(num);
-  };
-
   const formatTime = (iso) => {
     if (!iso) return "";
     const d = new Date(iso);
@@ -201,7 +193,6 @@
 
   const renderWeiboCard = (post) => {
     const a = post.author || {};
-    const m = post.metrics || {};
     const imgs = (post.media || []).filter((x) => (x.type || "image") === "image");
     const gridHtml = imgs.length
       ? `<div class="weibo-grid count-${Math.min(imgs.length, 9)}" data-gallery="outer">
@@ -305,18 +296,12 @@
         ${quoteHtml}
         ${linkCardsHtml}
         ${gridHtml}
-        <div class="weibo-footer">
-          <span>↗ 转发 ${formatCount(m.reposts)}</span>
-          <span>💬 评论 ${formatCount(m.comments)}</span>
-          <span>👍 赞 ${formatCount(m.likes)}</span>
-        </div>
       </article>
     `;
   };
 
   const renderXhsCard = (post) => {
     const a = post.author || {};
-    const m = post.metrics || {};
     const imgs = (post.media || []).filter((x) => (x.type || "image") === "image");
     const coverHtml = imgs.length
       ? `<div class="xhs-cover">
@@ -345,7 +330,6 @@
               ${renderAvatar(a, "xhs")}
               <a class="author-link" href="${escapeHtml(a.profile_url || post.url || "#")}" target="_blank" rel="noopener noreferrer" data-author-link="1">${escapeHtml(a.name || "小红书用户")}</a>
             </span>
-            <span class="xhs-likes">♥ ${formatCount(m.likes)}</span>
           </div>
         </div>
       </article>
@@ -354,7 +338,6 @@
 
   const renderIgCard = (post) => {
     const a = post.author || {};
-    const m = post.metrics || {};
     const imgs = (post.media || []).filter((x) => (x.type || "image") === "image");
     const mediaHtml = imgs.length
       ? `<div class="ig-media" data-carousel-idx="0" data-media-count="${imgs.length}">
@@ -385,18 +368,9 @@
           </div>
         </div>
         ${mediaHtml}
-        <div class="ig-actions">
-          <div class="ig-actions-left">
-            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
-            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
-            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 2 11 13"></path><path d="m22 2-7 20-4-9-9-4 20-7z"></path></svg>
-          </div>
-          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m19 21-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>
-        </div>
         <div class="ig-body">
-          <p class="ig-likes">${formatCount(m.likes)} 次赞</p>
           ${imgs.length ? `<p class="ig-caption"><strong>${escapeHtml(a.name || "")}</strong> ${formatRichText(post.text || "")}</p>` : ""}
-          <div class="ig-time">${[formatTime(post.created_at), `评论 ${formatCount(m.comments)}`].filter(Boolean).map(escapeHtml).join(" · ")}</div>
+          <div class="ig-time">${escapeHtml(formatTime(post.created_at))}</div>
         </div>
       </article>
     `;
@@ -404,7 +378,6 @@
 
   const renderXCard = (post) => {
     const a = post.author || {};
-    const m = post.metrics || {};
     const imgs = (post.media || []).filter((x) => (x.type || "image") === "image");
     const renderXMediaGrid = (list, galleryName, extraClass = "") => {
       if (!list.length) return "";
@@ -492,12 +465,6 @@
             ${renderXTextBlock(post.text || "", post.text_zh || "", post.source_lang || "")}
             ${quoteHtml}
             ${gridHtml}
-            <div class="x-footer">
-              <span>💬 ${formatCount(m.comments)}</span>
-              <span>↻ ${formatCount(m.reposts)}</span>
-              <span>♡ ${formatCount(m.likes)}</span>
-              <span>🔖 ${formatCount(m.bookmarks)}</span>
-            </div>
           </div>
         </div>
       </article>
@@ -688,7 +655,6 @@
     const modal = document.getElementById("xhs-modal");
     const content = document.getElementById("xhs-dialog-content");
     const a = post.author || {};
-    const m = post.metrics || {};
     const imgs = (post.media || []).filter((x) => (x.type || "image") === "image");
     xhsCarouselState = { imgs, idx: 0 };
 
@@ -741,11 +707,6 @@
         <h2>${escapeHtml(post.title || "小红书笔记")}</h2>
         <div class="xhs-dialog-text">${formatRichText(post.text || "")}</div>
         ${tagsHtml ? `<div class="xhs-dialog-tags">${tagsHtml}</div>` : ""}
-        <div style="margin-top:auto;padding-top:12px;border-top:1px solid var(--border);display:flex;gap:18px;font-size:13px;color:var(--text-muted);">
-          <span>♥ 赞 ${formatCount(m.likes)}</span>
-          <span>★ 收藏 ${formatCount(m.bookmarks)}</span>
-          <span>💬 评论 ${formatCount(m.comments)}</span>
-        </div>
       </div>
     `;
     modal.hidden = false;
