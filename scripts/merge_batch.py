@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import base64
 import json
 import re
 import sys
@@ -10,12 +11,16 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
+if __package__:
+    from .build import RETENTION_DAYS
+else:
+    from build import RETENTION_DAYS
+
 ROOT = Path(__file__).resolve().parent.parent
 BLOGGERS_PATH = ROOT / "data" / "bloggers.json"
 POSTS_PATH = ROOT / "data" / "posts.json"
 CST = timezone(timedelta(hours=8))
 NOW = datetime.now(CST)
-RETENTION_DAYS = 30
 
 
 def normalize_xhs_url(url: str) -> str:
@@ -243,17 +248,20 @@ def merge_batch(batch_path: Path) -> None:
             created_iso = normalize_time(str(raw_post.get("created_at") or ""), warn_context=pid)
             if not created_iso and existing and existing.get("created_at"):
                 created_iso = existing["created_at"]
-            if not created_iso:
-                print(f"[WARN] Post {pid} has no original publish time (created_at left empty).", file=sys.stderr)
-            else:
-                try:
-                    created_dt = datetime.fromisoformat(created_iso.replace("Z", "+00:00"))
-                    if created_dt.tzinfo is None:
-                        created_dt = created_dt.replace(tzinfo=CST)
-                    if created_dt < NOW - timedelta(days=RETENTION_DAYS):
-                        continue
-                except ValueError:
-                    pass
+            if not created_iso and re.fullmatch(r"ig-[A-Za-z0-9_-]{11}", pid):
+                # Instagram media IDs encode milliseconds since their custom epoch.
+                media_id = int.from_bytes(base64.urlsafe_b64decode("A" + pid[3:]), "big")
+                timestamp_ms = (media_id >> 23) + 1314220021721
+                created_iso = datetime.fromtimestamp(timestamp_ms / 1000, CST).isoformat()
+            try:
+                created_dt = datetime.fromisoformat(created_iso.replace("Z", "+00:00"))
+            except ValueError:
+                print(f"[WARN] Skipping {pid} without publish time", file=sys.stderr)
+                continue
+            if created_dt.tzinfo is None:
+                created_dt = created_dt.replace(tzinfo=CST)
+            if created_dt < NOW - timedelta(days=RETENTION_DAYS):
+                continue
 
             norm_post: dict[str, Any] = {
                 "id": pid,

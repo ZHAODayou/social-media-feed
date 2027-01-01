@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import argparse
 import html
 import json
 from datetime import datetime, timedelta, timezone
@@ -179,7 +180,7 @@ def generate_rss(site_cfg: dict[str, Any], posts: list[dict[str, Any]]) -> str:
     return '<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(rss, encoding="unicode") + "\n"
 
 
-RETENTION_DAYS = 30
+RETENTION_DAYS = 14
 
 
 def update_seen_ids(pruned: list[dict[str, Any]], max_per_blogger: int = 20) -> None:
@@ -207,7 +208,7 @@ def prune_old_posts_and_media(
     pruned: list[dict[str, Any]] = []
     for p in posts:
         dt = parse_iso_dt(p.get("created_at", ""))
-        if dt is None or dt >= cutoff:
+        if dt is not None and dt >= cutoff:
             kept.append(p)
         else:
             pruned.append(p)
@@ -216,46 +217,33 @@ def prune_old_posts_and_media(
 
     # Collect still-referenced local media paths (relative to SITE_DIR)
     referenced: set[Path] = set()
-    for b in bloggers:
-        for key in ("avatar", "avatar_local"):
-            val = b.get(key) or ""
-            if val.startswith("assets/media/"):
-                referenced.add((SITE_DIR / val).resolve())
-    for p in kept:
-        thumb = (p.get("link_card") or {}).get("thumbnail_local") or ""
-        if thumb.startswith("assets/media/"):
-            referenced.add((SITE_DIR / thumb).resolve())
-        a = p.get("author") or {}
-        for key in ("avatar", "avatar_local"):
-            val = a.get(key) or ""
-            if val.startswith("assets/media/"):
-                referenced.add((SITE_DIR / val).resolve())
-        quoted = p.get("quoted") or {}
-        for item in (p.get("media") or []) + (quoted.get("images") or []):
-            if isinstance(item, dict):
-                for key in ("local", "preview_local"):
-                    val = item.get(key) or ""
-                    if val.startswith("assets/media/"):
-                        referenced.add((SITE_DIR / val).resolve())
+    def collect(value: Any) -> None:
+        if isinstance(value, dict):
+            for item in value.values():
+                collect(item)
+        elif isinstance(value, list):
+            for item in value:
+                collect(item)
+        elif isinstance(value, str) and value.startswith("assets/media/"):
+            referenced.add((SITE_DIR / value).resolve())
 
+    collect(bloggers)
+    collect(kept)
     pruned_media = 0
     media_root = SITE_DIR / "assets" / "media"
-    if media_root.exists():
-        for img_dir in media_root.glob("*/images"):
-            if not img_dir.is_dir():
-                continue
-            for f in img_dir.iterdir():
-                if f.is_file() and f.resolve() not in referenced:
-                    f.unlink()
-                    pruned_media += 1
+    for folder in ("images", "avatars"):
+        for f in media_root.glob(f"*/{folder}/*"):
+            if f.is_file() and f.resolve() not in referenced:
+                f.unlink()
+                pruned_media += 1
 
     return kept, pruned_posts, pruned_media
 
 
-def main() -> None:
+def main(prune_only: bool = False) -> None:
     SITE_DIR.mkdir(parents=True, exist_ok=True)
     bloggers_cfg = load_json(DATA_DIR / "bloggers.json", {"site": {}, "bloggers": []})
-    posts = load_json(DATA_DIR / "posts.json", [])
+    posts = json.loads((DATA_DIR / "posts.json").read_text(encoding="utf-8"))
 
     posts, pruned_posts, pruned_media = prune_old_posts_and_media(
         posts, bloggers_cfg.get("bloggers", [])
@@ -265,7 +253,10 @@ def main() -> None:
             json.dumps(posts, ensure_ascii=False, indent=2) + "\n",
             encoding="utf-8",
         )
-        print(f"Pruned {pruned_posts} posts older than {RETENTION_DAYS} days (removed {pruned_media} orphaned media files)")
+    if pruned_posts or pruned_media:
+        print(f"Removed {pruned_posts} posts and {pruned_media} unreferenced media files")
+    elif prune_only:
+        return
 
     # Sort newest first; posts without original publish time sort to the bottom
     epoch_min = datetime.min.replace(tzinfo=timezone.utc)
@@ -300,4 +291,6 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--prune-only", action="store_true")
+    main(parser.parse_args().prune_only)

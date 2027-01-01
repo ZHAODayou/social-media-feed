@@ -3,7 +3,7 @@
 
 Runs directly from the scheduled sidecar without spawning an LLM conversation:
 1. Fetch new posts incrementally via Playwright (persistent Chrome profile).
-2. If 0 new posts, exit cleanly without touching git.
+2. Always check for expired posts, even when the batch is empty.
 3. Merge batch -> mirror media -> rebuild site/feed -> syntax check -> git commit & push.
 """
 
@@ -88,13 +88,14 @@ def main() -> int:
 
     batch = json.loads(BATCH_PATH.read_text(encoding="utf-8"))
     new_count = sum(len(acc.get("posts") or []) for acc in batch)
-    if new_count == 0:
-        log("No new posts found; skipping merge, build, and git push.")
-        return 0
-
-    run_step([py, "scripts/merge_batch.py", str(BATCH_PATH)])
-    run_step([py, "scripts/mirror_media.py"])
-    run_step([py, "scripts/build.py"])
+    if new_count:
+        run_step([py, "scripts/merge_batch.py", str(BATCH_PATH)])
+        run_step([py, "scripts/mirror_media.py"])
+    BATCH_PATH.unlink()
+    build = [py, "scripts/build.py"]
+    if not new_count:
+        build.append("--prune-only")
+    run_step(build)
     run_step(["node", "--check", "site/app.js"])
 
     status = run_step(["git", "status", "--porcelain"])
